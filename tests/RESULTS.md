@@ -1,5 +1,13 @@
 # Validation evidence
 
+## 1.0.15 Markdown clipboard repair — November 28, 2026
+
+All 543 assertions passed across three fresh CLI runs per suite against the exact 1.0.15 manifest, skill, and helper. The original, Markdown, and fragment suite captures passed all three actual source/final execution checks. Twelve actual GFM renders preserved literal payloads and full bold quotations using the new character-reference presentation. The independent fragment reviewer matched all six blind calibration examples before grading. The three initial salutation captures were excluded after their host configuration changed during execution. Fresh runs 4–6 passed all 132 salutation assertions. [Execution panel](trials/v1015-panel-2026-11-28.json) · [GFM proof](trials/v1015-markdown-render-2026-11-28.json) · [Attempt dispositions](trials/v1015-attempts-2026-11-28.json) · [Calibration](trials/v1015-fragment-calibration-2026-11-28.json)
+
+Four actual Chrome Copy code observations passed across Chat/Instant and Work/GPT-6.2 Sol Light. Copy message verified the submitted source before comparison. The multiline output matched the expected text exactly in both modes, including original escapes, single-backslash paths, links, tags/entities, paragraphs, and the inner fence. All seven installed Codex runtime files matched the built 1.0.15 archive. Host build and activated instruction bytes remain unobservable. These are targeted known-case checks. [Native observations](trials/native-markdown-chrome-1.0.15-2026-11-28.json)
+
+Earlier paste-based browser diagnostics had pre-escaped the submitted source. Their apparent added backslashes cannot establish an output-copy defect. A separate request to exclude the outer delimiter produced raw content and did not exercise a complete-result Copy code control. The corrected input and explicit code-block variant above retain their actual source and copied text. Native character/letter calculation remains open under the standing non-blocking EPP-001 policy. [Known issues](../KNOWN_ISSUES.md)
+
 ## 1.0.12 release candidate — November 28, 2026
 
 All 543 assertions passed across three fresh runs per suite against the exact 1.0.12 manifest, skill, and helper. All three execution receipts and all twelve actual GFM renders passed. The fragment reviewer reused the six-example blind calibration with the byte-identical fixture and rubric. [Execution panel](trials/v1012-panel-2026-11-28.json) · [GFM proof](trials/v1012-markdown-render-2026-11-28.json) · [Salutation evidence](README.md)

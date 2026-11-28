@@ -83,6 +83,51 @@ class RenderEvidenceTests(unittest.TestCase):
             "v1012-markdown-sol", "2026-11-28",
         )
 
+    def test_v1015_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1015-markdown-render-2026-11-28.json",
+            "v1015-markdown-sol", "2026-11-28",
+        )
+
+    def test_native_chrome_clipboard_evidence_preserves_actual_source(self) -> None:
+        proof = evaluate.load_json(
+            ROOT / "tests/trials/native-markdown-chrome-1.0.15-2026-11-28.json", "native copy evidence")
+        self.assertEqual(proof["kind"], "native-markdown-clipboard-observations")
+        fixture_path = ROOT / proof["fixture_path"]
+        self.assertEqual(hashlib.sha256(fixture_path.read_bytes()).hexdigest(), proof["fixture_sha256"])
+        fixtures = {case["id"]: case for case in evaluate.load_json(fixture_path, "native fixtures")["cases"]}
+        seen = set()
+        for observation in proof["observations"]:
+            identity = observation["mode"], observation["case_id"]
+            with self.subTest(mode=identity[0], case=identity[1]):
+                self.assertNotIn(identity, seen)
+                seen.add(identity)
+                self.assertTrue(observation["plugin_explicitly_selected"])
+                self.assertEqual(observation["source_copy_control"], "Copy message")
+                self.assertEqual(observation["result_copy_control"], "Copy code")
+                self.assertEqual(observation["outcome"], "passed")
+                for field in ("submitted_prompt", "source", "copied_text"):
+                    value = observation["source_text" if field == "source" else field]
+                    self.assertEqual(evaluate.sha256(value), observation[field + "_sha256"])
+                fixture = fixtures[identity[1]]
+                copied = observation["copied_text"]
+                if "expected_copied_text" in fixture:
+                    self.assertEqual(observation["submitted_prompt"], fixture["input"])
+                    self.assertEqual(copied, fixture["expected_copied_text"])
+                else:
+                    source = fixture["input"].split("Source:\n", 1)[1]
+                    self.assertEqual(observation["source_text"], source)
+                    self.assertEqual(observation["submitted_prompt"].split("Source: ", 1)[1], source)
+                    for span in fixture["required_literal_spans"]:
+                        self.assertIn(span, copied)
+                    self.assertEqual(copied.count("\\"), source.count("\\"))
+                    self.assertNotIn("&#", copied)
+                before = observation["source_text"].split("\n", 1)[0]
+                after = copied.split("\n", 1)[0]
+                self.assertIn('"' + before + '"', observation["rendered_bold_spans"])
+                self.assertIn('"' + after + '"', observation["rendered_bold_spans"])
+        self.assertEqual(seen, {(mode, case_id) for mode in ("chat", "work") for case_id in fixtures})
+
     def check_render_evidence(self, proof_name: str, record_prefix: str, capture_date: str,
                               *, numbers: tuple[int, ...] = (1, 2, 3)) -> None:
         proof = evaluate.load_json(ROOT / "tests/trials" / proof_name, "render evidence")

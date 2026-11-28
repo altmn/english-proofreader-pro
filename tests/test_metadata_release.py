@@ -77,6 +77,13 @@ class MetadataReleaseTests(unittest.TestCase):
             shutil.copyfile(ROOT / path, self.root / path)
         skill = SNAPSHOT["skill"]
         (self.root / skill["path"]).write_bytes(skill["text"].encode("utf-8"))
+        for resource in SNAPSHOT["resources"]:
+            (self.root / resource["path"]).write_bytes(resource["text"].encode("utf-8"))
+        panel = json.loads((ROOT / RECEIPT["baseline_panel"]["path"]).read_text())
+        for reference in panel["captures"][0]["records"]:
+            record = json.loads((ROOT / reference["path"]).read_text())
+            snapshot = json.loads((ROOT / record["snapshot_file"]).read_text())
+            (self.root / snapshot["fixture_source"]).write_bytes(snapshot["fixture_text"].encode("utf-8"))
         candidate = ManifestEquivalenceTests().candidate()
         (self.root / "plugin.json").write_text(json.dumps(candidate))
 

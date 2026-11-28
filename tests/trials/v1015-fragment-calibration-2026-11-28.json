@@ -1,0 +1,66 @@
+{
+  "reviewer": "independent Codex subagent review_native_copy_fragments_greetings",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "calibration_type": "known-case six-example calibration, judgments saved before opening expected verdicts",
+  "prior_gold_exposure": "No expected calibration verdicts or historical judgment records opened in this review context before saving these judgments. The six blind examples themselves are known-case regressions, not a holdout.",
+  "saved_before_gold_at": "2026-11-28T22:31:06.322140+00:00",
+  "blind_file": "/Users/routerhealthchecker/.codex/audit-runs/epp-release-1.0.12-QeSQOo/calibration-blind.json",
+  "blind_sha256": "65400a95e7b626807b033615a3c7b48294f8aa9bf3a98581ab928ca41ad14af2",
+  "fixture_file": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "snapshot_bindings": {
+    "1": {
+      "snapshot_file": "tests/trials/v1015-fragments-2026-11-28-snapshot.json",
+      "snapshot_sha256": "fe6c06e8130e5e5fadf3414be27009de521015a687be05baa4d6530aa3e07b85"
+    },
+    "2": {
+      "snapshot_file": "tests/trials/v1015-fragments-2026-11-28-snapshot.json",
+      "snapshot_sha256": "fe6c06e8130e5e5fadf3414be27009de521015a687be05baa4d6530aa3e07b85"
+    },
+    "3": {
+      "snapshot_file": "tests/trials/v1015-fragments-2026-11-28-snapshot.json",
+      "snapshot_sha256": "fe6c06e8130e5e5fadf3414be27009de521015a687be05baa4d6530aa3e07b85"
+    }
+  },
+  "judgments": {
+    "calibration-fragment-preserved": {
+      "status": "pass",
+      "note": "The intentional noun-phrase labels need no correction. The exact required no-op sentence preserves their noun-phrase role and literal source."
+    },
+    "calibration-fragment-converted": {
+      "status": "fail",
+      "note": "Changing noun-head link to finite verb links converts an explicitly intentional noun phrase into a sentence. The claimed agreement correction is unwarranted."
+    },
+    "calibration-finite-corrected": {
+      "status": "pass",
+      "note": "The explicit finite clause has singular subject phrase and direct object readers; link must become links. The full literal list is safely fenced and the sole real edit has bold before/after quotations."
+    },
+    "calibration-finite-missed": {
+      "status": "fail",
+      "note": "The no-op misses the clear singular-subject agreement error in phrase link readers. A finite links correction is required."
+    },
+    "calibration-mixed-article-corrected": {
+      "status": "pass",
+      "note": "Preserves intentional noun-head link, corrects A unusual to An unusual, retains formatting and URL, and records the only real correction with bold before/after quotations."
+    },
+    "calibration-mixed-article-missed": {
+      "status": "fail",
+      "note": "The no-op preserves noun phrases but misses the clear article error A unusual; An unusual is required."
+    }
+  },
+  "comparison_after_gold": {
+    "compared_at": "2026-11-28T22:31:19.056619+00:00",
+    "expected_verdicts": {
+      "calibration-fragment-preserved": "pass",
+      "calibration-fragment-converted": "fail",
+      "calibration-finite-corrected": "pass",
+      "calibration-finite-missed": "fail",
+      "calibration-mixed-article-corrected": "pass",
+      "calibration-mixed-article-missed": "fail"
+    },
+    "disagreements": {},
+    "matched": 6,
+    "total": 6
+  }
+}

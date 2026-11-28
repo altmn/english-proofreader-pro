@@ -139,7 +139,7 @@ def _quote(text: str) -> str | None:
     # Markdown emphasis cannot span separate paragraph blocks. Call per span.
     if PARAGRAPH_BREAK.search(text.replace("\r\n", "\n").replace("\r", "\n")):
         return None
-    escaped = "".join("\\" + character if character in string.punctuation else character
+    escaped = "".join(f"&#{ord(character)};" if character in string.punctuation else character
                       for character in text)
     return '**"' + escaped + '"**'
 

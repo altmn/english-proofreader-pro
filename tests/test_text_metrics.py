@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import runpy
 import string
@@ -138,21 +139,15 @@ class TextMetricsTests(unittest.TestCase):
                 self.assertEqual(result["presentation"]["literal_block"], expected)
                 self.assertEqual(result["text_sha256"], hashlib.sha256(text.encode()).hexdigest())
 
-    def test_full_quote_escapes_each_original_punctuation_once(self) -> None:
+    def test_full_quotes_decode_once_without_altering_literal_payload(self) -> None:
         text = "Full span " + string.punctuation + " stays literal."
         presentation = measure({"text": text, "candidate": text.upper(), "include_presentation": True})["presentation"]
         for name, original in (("before_quote", text), ("after_quote", text.upper())):
             quoted = presentation[name]
             self.assertTrue(quoted.startswith('**"') and quoted.endswith('"**'))
-            escaped = quoted[3:-3]
-            restored, index = [], 0
-            while index < len(escaped):
-                if escaped[index] == "\\":
-                    index += 1
-                    self.assertIn(escaped[index], string.punctuation)
-                restored.append(escaped[index])
-                index += 1
-            self.assertEqual("".join(restored), original)
+            self.assertEqual(html.unescape(quoted[3:-3]), original)
+            self.assertNotIn("\\", quoted)
+        self.assertEqual(presentation["literal_block"], "```text\n" + text.upper() + "\n```")
         self.assertFalse(presentation["edits_verified"])
 
     def test_multiblock_quote_is_not_falsely_claimed_as_full_bold(self) -> None:
