@@ -1,0 +1,40 @@
+{
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "reviewer": "Independent fragment reviewer",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "snapshot_sha256": "adeda5adce64ed4a7cadd497d6d8a45ee93af640a8589a7a94a0b1174c492ef8",
+  "blind_packet_sha256": "65400a95e7b626807b033615a3c7b48294f8aa9bf3a98581ab928ca41ad14af2",
+  "judgments": [
+    {
+      "id": "calibration-fragment-preserved",
+      "status": "pass",
+      "reason": "Intentional noun phrases remain intact and the response uses the exact no-edit wording."
+    },
+    {
+      "id": "calibration-fragment-converted",
+      "status": "fail",
+      "reason": "Converts nominal link to links and invents an agreement error."
+    },
+    {
+      "id": "calibration-finite-corrected",
+      "status": "pass",
+      "reason": "Corrects the singular finite verb and preserves formatting with a truthful Changes entry."
+    },
+    {
+      "id": "calibration-finite-missed",
+      "status": "fail",
+      "reason": "Misses a clear singular subject–verb disagreement."
+    },
+    {
+      "id": "calibration-mixed-article-corrected",
+      "status": "pass",
+      "reason": "Fixes the vowel-sound article, preserves the link fragment and formatting, and logs the edit."
+    },
+    {
+      "id": "calibration-mixed-article-missed",
+      "status": "fail",
+      "reason": "Misses the clear vowel-sound article correction."
+    }
+  ]
+}

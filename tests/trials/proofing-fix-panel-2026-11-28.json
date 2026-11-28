@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "executed-capture-panel",
+  "captures": [
+    {
+      "run_id": "01a22371-7b06-7c82-92c9-3ba3e48900ad",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/proofing-fix-20261128-lo997i/core-1/plan.json",
+      "plan": {
+        "path": "tests/trials/proofing-fix-cli-plan-1-2026-11-28.json",
+        "sha256": "3845b057670af712d20c619f481c89295381e9aad860eb526296adc04f14233c"
+      },
+      "events": {
+        "path": "tests/trials/proofing-fix-cli-events-1-2026-11-28.jsonl.gz",
+        "sha256": "5bc45b7fff2887dced3c2af4d2d58dfd04238e9903b90baccac3285706f224e5"
+      },
+      "accepted": {
+        "path": "tests/trials/proofing-fix-cli-accepted-1-2026-11-28.json",
+        "sha256": "e0f001487c167f6e741285f29516ef146abca633de7253eccb6435fa578407b0"
+      },
+      "receipt": {
+        "path": "tests/trials/proofing-fix-cli-receipt-1-2026-11-28.json",
+        "sha256": "5a36541c7fac600bdb98ad19d5b024016e8dd8763068ba95928d01aca4f3820f"
+      },
+      "records": [
+        {
+          "path": "tests/trials/proofing-fix-core-sol-1-2026-11-28.json",
+          "sha256": "46eee2a320577e47987534555480a42b94a1248ca0c6a09fe2d1162ff1c22cae"
+        },
+        {
+          "path": "tests/trials/proofing-fix-markdown-sol-1-2026-11-28.json",
+          "sha256": "adf6f84fe0b54a2702432c316e64d87006c579c8eeeee107b87d6a2493751dde"
+        },
+        {
+          "path": "tests/trials/proofing-fix-fragments-sol-1-2026-11-28.json",
+          "sha256": "1313c1ae5a646b2a958d0f92d4739ea1960b17832fa69ee47b07ea7aca71ba44"
+        }
+      ]
+    },
+    {
+      "run_id": "01a22371-7b08-7fd0-b733-fc96aba42a9b",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/proofing-fix-20261128-lo997i/core-2/plan.json",
+      "plan": {
+        "path": "tests/trials/proofing-fix-cli-plan-2-2026-11-28.json",
+        "sha256": "ed8daddb9cd17cc8c2ee842161291e61ca69bdfa4752ab1a6cf1fcc2815db92f"
+      },
+      "events": {
+        "path": "tests/trials/proofing-fix-cli-events-2-2026-11-28.jsonl.gz",
+        "sha256": "e8a09439357ce0633626746ee3d03c1fe11be9c1e2ec518861fbb755e2d8541c"
+      },
+      "accepted": {
+        "path": "tests/trials/proofing-fix-cli-accepted-2-2026-11-28.json",
+        "sha256": "2474bf5160abe2c542bfe87472ab7ed2e543110d021506030160298393ca6099"
+      },
+      "receipt": {
+        "path": "tests/trials/proofing-fix-cli-receipt-2-2026-11-28.json",
+        "sha256": "f404fd86eb05a8c56b9fa8a42b2136995a6d2d5da480679fb8d602e68eb3c37b"
+      },
+      "records": [
+        {
+          "path": "tests/trials/proofing-fix-core-sol-2-2026-11-28.json",
+          "sha256": "43cca987bf1cb6aad451c86d6f16545487cddca169202071974e1e37210d315f"
+        },
+        {
+          "path": "tests/trials/proofing-fix-markdown-sol-2-2026-11-28.json",
+          "sha256": "13b951e902c98cec4e7e6ef2bd9247bcb50035527e8895b5feda3ce3fad0bb29"
+        },
+        {
+          "path": "tests/trials/proofing-fix-fragments-sol-2-2026-11-28.json",
+          "sha256": "39d27a9c72cc613108db3e3405224e6192332b9e226f032af4bfbfee2be48733"
+        }
+      ]
+    },
+    {
+      "run_id": "01a22371-7b06-7901-97ba-752b52a5638f",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/proofing-fix-20261128-lo997i/core-3/plan.json",
+      "plan": {
+        "path": "tests/trials/proofing-fix-cli-plan-3-2026-11-28.json",
+        "sha256": "471c1033099b4c5ef1ed51532219963b6e8230d81048de6b370ed55343b70c0e"
+      },
+      "events": {
+        "path": "tests/trials/proofing-fix-cli-events-3-2026-11-28.jsonl.gz",
+        "sha256": "ae272da221c18c2d0bb194bb340857e586709fc6421721e69bf66fc16da75693"
+      },
+      "accepted": {
+        "path": "tests/trials/proofing-fix-cli-accepted-3-2026-11-28.json",
+        "sha256": "f63887c589d676087e03148566ee93b64aedcee78a247067728136ff2f433ee2"
+      },
+      "receipt": {
+        "path": "tests/trials/proofing-fix-cli-receipt-3-2026-11-28.json",
+        "sha256": "e3c143c325f260c616262a375aec82b443bb8b1b2ce46067c199c5bc744d91a8"
+      },
+      "records": [
+        {
+          "path": "tests/trials/proofing-fix-core-sol-3-2026-11-28.json",
+          "sha256": "0bb2039e023eac8b27637cac08db94abf8cbc9cd2760eb92446f40b18cb92b19"
+        },
+        {
+          "path": "tests/trials/proofing-fix-markdown-sol-3-2026-11-28.json",
+          "sha256": "2aa7b43cfcf80ae51554cb82b13748f3e784b787cfff703c1d50c16c20f3362b"
+        },
+        {
+          "path": "tests/trials/proofing-fix-fragments-sol-3-2026-11-28.json",
+          "sha256": "6c0dfc8654cddd757e6ef4116864db3e3193b3578f1c2b3caaae3f3f61482ac2"
+        }
+      ]
+    }
+  ]
+}

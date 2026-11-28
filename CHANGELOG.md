@@ -2,6 +2,14 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.12] - 2026-11-28
+
+### Fixed
+
+- Add missing vocative commas and choose context-appropriate punctuation for standalone greetings.
+- Preserve literal backslashes and other Markdown characters through rendering.
+- Explain every independent deletion in Changes, including redundant wording visible in the quoted comparison.
+
 ## [1.0.11] - 2026-11-27
 
 ### Documentation

@@ -62,6 +62,11 @@ class WorkflowEvidenceTests(unittest.TestCase):
         for command in commands:
             arguments = shlex.split(command)
             self.assertTrue({"--require-current", "--require-complete", "--require-pass"} <= set(arguments))
+            self.assertEqual(arguments[arguments.index("--model") + 1], "gpt-6.1-sol")
+            self.assertEqual(arguments[arguments.index("--reasoning-effort") + 1], "high")
+            self.assertEqual(arguments[arguments.index("--invocation-mode") + 1],
+                             "independent-agent-simulation")
+            self.assertGreaterEqual(int(arguments[arguments.index("--min-runs") + 1]), 3)
             first_option = next(index for index, value in enumerate(arguments) if value.startswith("--"))
             records = [path for token in arguments[:first_option] for path in expand_record_paths(token)]
             self.assertGreaterEqual(len(records), 3)
@@ -73,7 +78,7 @@ class WorkflowEvidenceTests(unittest.TestCase):
                     self.assertTrue(path.is_relative_to(ROOT))
                     self.assertTrue(path.is_file(), f"missing workflow evidence: {relative}")
         self.assertEqual(fixtures, {"tests/cases.json", "tests/changes-markdown-cases.json",
-                                    "tests/fragment-calibration-cases.json"})
+                                    "tests/fragment-calibration-cases.json", "tests/salutation-cases.json"})
         self.assertEqual(len(workflow_panels), 1)
         self.assertEqual(documented_panels, workflow_panels)
         self.assertTrue((ROOT / workflow_panels[0]).is_file())

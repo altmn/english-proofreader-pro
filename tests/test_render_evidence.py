@@ -71,6 +71,18 @@ class RenderEvidenceTests(unittest.TestCase):
             "resource-execution-v4-markdown-sol", "2026-11-25",
         )
 
+    def test_proofing_fix_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "proofing-fix-markdown-render-2026-11-28.json",
+            "proofing-fix-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1012_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1012-markdown-render-2026-11-28.json",
+            "v1012-markdown-sol", "2026-11-28",
+        )
+
     def check_render_evidence(self, proof_name: str, record_prefix: str, capture_date: str,
                               *, numbers: tuple[int, ...] = (1, 2, 3)) -> None:
         proof = evaluate.load_json(ROOT / "tests/trials" / proof_name, "render evidence")
