@@ -8,6 +8,8 @@
 
 `salutation-cases.json` tests direct-address commas, standalone greeting endings, sentence capitalization, tone, and preservation of dialogue and literal text. Freeze it with `--fixtures tests/salutation-cases.json` and grade the complete fenced payload, no-op responses, and Changes lists. The supplemental suite uses the same model profile as the original regression suites.
 
+All 132 salutation assertions passed across three independent Codex CLI simulations using `gpt-6.1-sol` at high effort. [Frozen inputs](trials/vocative-salutations-2026-11-28-snapshot.json) · [Run 1](trials/vocative-salutations-sol-1-2026-11-28.json) · [Run 2](trials/vocative-salutations-sol-2-2026-11-28.json) · [Run 3](trials/vocative-salutations-sol-3-2026-11-28.json)
+
 ## Fragment and agreement calibration
 
 [The supplemental calibration fixture](fragment-calibration-cases.json) separates explicit noun-phrase labels from an explicit finite clause. It also pairs fragment preservation with a clear article error, so a blanket no-op cannot pass. The oracle comes from the user directions and grammatical roles; it does not treat the ambiguous original fixture as proof of a failure or a necessary correction.

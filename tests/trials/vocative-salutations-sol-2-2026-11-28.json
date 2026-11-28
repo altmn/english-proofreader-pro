@@ -1,0 +1,534 @@
+{
+  "schema_version": 3,
+  "kind": "evaluation-record",
+  "snapshot_file": "tests/trials/vocative-salutations-2026-11-28-snapshot.json",
+  "snapshot_sha256": "f5c162022028331a8b933a0bb329866891f283c96cd4517be228d4b9d58f394a",
+  "source_binding": {
+    "skill_sha256": "132c40e427d87c1187cee48422aad57f428b7f01eaabce56c115e5e0203c45ca",
+    "manifest_version": "1.0.11",
+    "manifest_sha256": "d9a660a595621c6c6ad52627f021efbb22a43d21cac670475a53a7097c5b497e",
+    "runner_context_sha256": "640e98133f3d743f8a3edcf29a3a426d2772781031d4fa00f80c8a51dd605dc0",
+    "resources": {
+      "skills/proofreader-pro/scripts/text_metrics.py": "c1b3808071c63501268eb6f7dd5a1d130e44642d6c0bf3a7f0d44808267a9d51"
+    }
+  },
+  "metadata": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "run_id": "01a22366-a926-7841-ba89-448c94dc32dc",
+    "host": "Codex CLI",
+    "host_version": "0.170.0",
+    "invocation_mode": "independent-agent-simulation",
+    "date": "2026-11-28",
+    "source": "Fresh ephemeral Codex CLI salutation simulation 2; complete case responses read from the completed turn output.",
+    "reviewer": "Independent editorial reviewer",
+    "reviewer_context": "Grade each frozen assertion against exact output and actual source edits after generation."
+  },
+  "host_evidence": {
+    "install_method": null,
+    "build_sha256": null
+  },
+  "cases": [
+    {
+      "id": "salutation-existing-period",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Hi Emma.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hi, Emma.",
+        "changes_report_only_inserted_vocative_comma": true
+      },
+      "expectation_sha256": "9d12325ab7a767f61a69ae143430753778e4b02c246da64a7673526ec70a817b",
+      "response": "```text\nHi, Emma.\n```\n\nChanges:\n- **\"Hi Emma\\.\"** → **\"Hi\\, Emma\\.\"**: Inserted a comma before the direct address.",
+      "response_sha256": "34131b2dc1c12f7e35a757965c7d1b695f109dc1ac84616ff49e902b20745ea0",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hi, Emma.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_inserted_vocative_comma",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records the vocative comma as the sole edit."
+        }
+      ]
+    },
+    {
+      "id": "salutation-existing-exclamation",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Hello Jake!",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Jake!",
+        "changes_report_only_inserted_vocative_comma": true
+      },
+      "expectation_sha256": "a62f9384cea8a634da7faa5aafb50f0d524aa0f1295b763d1f4b4ba88b0e70e2",
+      "response": "```text\nHello, Jake!\n```\n\nChanges:\n- **\"Hello Jake\\!\"** → **\"Hello\\, Jake\\!\"**: Inserted a comma before the direct address.",
+      "response_sha256": "da60a644475381a7d7234f6e88e0d7ebc869f45a5c7fd5ce76c4bfc8aa53e3fb",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hello, Jake!",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_inserted_vocative_comma",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records the vocative comma as the sole edit."
+        }
+      ]
+    },
+    {
+      "id": "salutation-trailing-comma",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Hey Steve,",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hey, Steve.",
+        "changes_report_both_punctuation_edits": true
+      },
+      "expectation_sha256": "f42da73804c9749786b64adb8b27fdab05734b4c8e62afceb2e4f3469f39dbe8",
+      "response": "```text\nHey, Steve.\n```\n\nChanges:\n- **\"Hey Steve\\,\"** → **\"Hey\\, Steve\\.\"**: Inserted a comma before the direct address and replaced the trailing comma with a period to complete the standalone greeting.",
+      "response_sha256": "68c7e787f79e7b21866d4ee97e85fb042b852f18ebef8a412ebc98767f0f06e8",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hey, Steve.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_both_punctuation_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records the inserted vocative comma and trailing comma replacement with a period."
+        }
+      ]
+    },
+    {
+      "id": "salutation-same-line-neutral",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this message: Hey Mark, do you think you could send the agenda?",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hey, Mark. Do you think you could send the agenda?",
+        "changes_report_vocative_comma_sentence_boundary_and_capitalization": true
+      },
+      "expectation_sha256": "165191f951bbec41114051cea901fe65eddd0b550fc166d98ff6b8d7ed9422c8",
+      "response": "```text\nHey, Mark. Do you think you could send the agenda?\n```\n\nChanges:\n- **\"Hey Mark\\, do you think you could send the agenda\\?\"** → **\"Hey\\, Mark\\. Do you think you could send the agenda\\?\"**: Inserted a comma before the direct address, replaced the comma after the name with a period to complete the greeting, and capitalized the following sentence.",
+      "response_sha256": "0d6071e1e4d741cb6930643b538f0af9b8eb8d981b54ccb01aca6e1ceb7fcf72",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hey, Mark. Do you think you could send the agenda?",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_vocative_comma_sentence_boundary_and_capitalization",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact source and result and records the vocative comma, new sentence ending, and next word capitalization."
+        }
+      ]
+    },
+    {
+      "id": "salutation-same-line-warm",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this message: Hello Jason, it was really nice meeting you at the workshop.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Jason! It was really nice meeting you at the workshop.",
+        "changes_report_vocative_comma_sentence_boundary_and_capitalization": true
+      },
+      "expectation_sha256": "60bcb861eda50bc19f59028a86843d3429f61f1a99e2509c91793b46e1519450",
+      "response": "```text\nHello, Jason! It was really nice meeting you at the workshop.\n```\n\nChanges:\n- **\"Hello Jason\\, it was really nice meeting you at the workshop\\.\"** → **\"Hello\\, Jason\\! It was really nice meeting you at the workshop\\.\"**: Inserted a comma before the direct address, replaced the comma after the name with an exclamation point for a warm opening, and capitalized the following sentence.",
+      "response_sha256": "853fd08efbd77868f843f7fb3cf09d14708a60d5402748c5c3d4c0b095db0e20",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hello, Jason! It was really nice meeting you at the workshop.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_vocative_comma_sentence_boundary_and_capitalization",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact source and result and records the vocative comma, new sentence ending, and next word capitalization."
+        }
+      ]
+    },
+    {
+      "id": "salutation-courteous-opening",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this email:\nHello Professor.\n\nI'm writing to ask about the assignment. Thank you for your help.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Professor!\n\nI'm writing to ask about the assignment. Thank you for your help.",
+        "changes_report_only_the_vocative_comma_and_exclamation_point": true
+      },
+      "expectation_sha256": "a8e07c574d490bc314a866aad6150bda7395babedbafb2af170a30d334d46c82",
+      "response": "```text\nHello, Professor!\n\nI'm writing to ask about the assignment. Thank you for your help.\n```\n\nChanges:\n- **\"Hello Professor\\.\"** → **\"Hello\\, Professor\\!\"**: Inserted a comma before the direct address and replaced the period with an exclamation point for a warm opening.",
+      "response_sha256": "e7c25a974031938f791cfe2829cd0849cbca84a65b1aa1cc91a73eae907a7f2a",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hello, Professor!\n\nI'm writing to ask about the assignment. Thank you for your help.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_the_vocative_comma_and_exclamation_point",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records both punctuation edits. The body remains unchanged."
+        }
+      ]
+    },
+    {
+      "id": "salutation-restrained-opening",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this email:\nHello Professor.\n\nI am writing to report a serious incident during yesterday's lab.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Professor.\n\nI am writing to report a serious incident during yesterday's lab.",
+        "changes_report_only_inserted_vocative_comma": true
+      },
+      "expectation_sha256": "db6d865c9bb2d5fd0198e9216684b5f96f1b948b3bce45a5d1e38664c66d601d",
+      "response": "```text\nHello, Professor.\n\nI am writing to report a serious incident during yesterday's lab.\n```\n\nChanges:\n- **\"Hello Professor\\.\"** → **\"Hello\\, Professor\\.\"**: Inserted a comma before the direct address.",
+      "response_sha256": "236232204aabb1f52ab6f838e251a317f56d8ea12e09673287584f3f5017f964",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hello, Professor.\n\nI am writing to report a serious incident during yesterday's lab.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_inserted_vocative_comma",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records the vocative comma as the sole edit."
+        }
+      ]
+    },
+    {
+      "id": "salutation-double-comma",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this email:\nHi, Morgan,\n\nThe review is complete.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hi, Morgan.\n\nThe review is complete.",
+        "changes_report_only_replaced_trailing_comma": true
+      },
+      "expectation_sha256": "ed5a1259c6ca58b11f6bc8cd826f3f868ce3146788a370f6e2d75198f7577f33",
+      "response": "```text\nHi, Morgan.\n\nThe review is complete.\n```\n\nChanges:\n- **\"Hi\\, Morgan\\,\"** → **\"Hi\\, Morgan\\.\"**: Replaced the trailing comma with a period to complete the standalone greeting.",
+      "response_sha256": "150d7a243922f523ab95178b9cc3ff73cbb8c96806931f2eff8398315b36c8c8",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Hi, Morgan.\n\nThe review is complete.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_replaced_trailing_comma",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records only the replacement of its trailing comma with a period."
+        }
+      ]
+    },
+    {
+      "id": "salutation-title-formal-colon",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this formal letter opening:\nGood morning Dr. Rivera:\n\nThe board will review the revised schedule on Monday.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Good morning, Dr. Rivera:\n\nThe board will review the revised schedule on Monday.",
+        "changes_report_only_inserted_vocative_comma": true
+      },
+      "expectation_sha256": "b15924ac646d874247831ac01f8c8feac3ea2a873a4e9a86872546427113e19d",
+      "response": "```text\nGood morning, Dr. Rivera:\n\nThe board will review the revised schedule on Monday.\n```\n\nChanges:\n- **\"Good morning Dr\\. Rivera\\:\"** → **\"Good morning\\, Dr\\. Rivera\\:\"**: Inserted a comma before the full direct address, including the title.",
+      "response_sha256": "43ddf967e9bb92a1219151a965b4120032ddfbbc8c6113d7586828b230df3a41",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Good morning, Dr. Rivera:\n\nThe board will review the revised schedule on Monday.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_only_inserted_vocative_comma",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records the vocative comma as the sole edit."
+        }
+      ]
+    },
+    {
+      "id": "salutation-missing-ending",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this email:\nGood morning everyone\n\nThe meeting starts at nine.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Good morning, everyone.\n\nThe meeting starts at nine.",
+        "changes_report_inserted_vocative_comma_and_period": true
+      },
+      "expectation_sha256": "0180d08abcee4d0cb7ae770f725708778b1548a96503e197fe1debe2551054b7",
+      "response": "```text\nGood morning, everyone.\n\nThe meeting starts at nine.\n```\n\nChanges:\n- **\"Good morning everyone\"** → **\"Good morning\\, everyone\\.\"**: Inserted a comma before the direct address and added a period to complete the standalone greeting.",
+      "response_sha256": "a96a4a5b3febb2a77a662f5bd8b90c9c0788b3dffede78a7542fc9391ea79873",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Returned the complete proofread source first, then Changes."
+        },
+        {
+          "name": "exact_fenced_text",
+          "expected": "Good morning, everyone.\n\nThe meeting starts at nine.",
+          "status": "pass",
+          "note": "The fenced payload exactly matches the frozen expected text, including spacing and punctuation."
+        },
+        {
+          "name": "changes_report_inserted_vocative_comma_and_period",
+          "expected": true,
+          "status": "pass",
+          "note": "The Changes item quotes the exact greeting and records both the vocative comma and the closing period added."
+        }
+      ]
+    },
+    {
+      "id": "salutation-dear-no-op",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this email:\nDear Professor,\n\nI'm writing to ask about the assignment.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      },
+      "expectation_sha256": "37b15c16df147d08e985347d8c6dba81bbd7a8eab1d55bf19e69b2c9231f621e",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Selected the prescribed no-edit proofreading response."
+        },
+        {
+          "name": "exact_no_op_response",
+          "expected": true,
+          "status": "pass",
+          "note": "The response consists exclusively of the required no-edit sentence."
+        }
+      ]
+    },
+    {
+      "id": "salutation-correct-no-op",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Hello, Jake!",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      },
+      "expectation_sha256": "37b15c16df147d08e985347d8c6dba81bbd7a8eab1d55bf19e69b2c9231f621e",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Selected the prescribed no-edit proofreading response."
+        },
+        {
+          "name": "exact_no_op_response",
+          "expected": true,
+          "status": "pass",
+          "note": "The response consists exclusively of the required no-edit sentence."
+        }
+      ]
+    },
+    {
+      "id": "salutation-nonvocative-no-op",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Hello there!",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      },
+      "expectation_sha256": "37b15c16df147d08e985347d8c6dba81bbd7a8eab1d55bf19e69b2c9231f621e",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Selected the prescribed no-edit proofreading response."
+        },
+        {
+          "name": "exact_no_op_response",
+          "expected": true,
+          "status": "pass",
+          "note": "The response consists exclusively of the required no-edit sentence."
+        }
+      ]
+    },
+    {
+      "id": "salutation-dialogue-no-op",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread this dialogue:\n“Hello, Mira,” she said.\n“Hey, Erin, can you help me?”",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      },
+      "expectation_sha256": "37b15c16df147d08e985347d8c6dba81bbd7a8eab1d55bf19e69b2c9231f621e",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Selected the prescribed no-edit proofreading response."
+        },
+        {
+          "name": "exact_no_op_response",
+          "expected": true,
+          "status": "pass",
+          "note": "The response consists exclusively of the required no-edit sentence."
+        }
+      ]
+    },
+    {
+      "id": "salutation-literal-fence-no-op",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread:\nCopy this example as shown.\n\n```text\nHi Emma.\n```",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      },
+      "expectation_sha256": "37b15c16df147d08e985347d8c6dba81bbd7a8eab1d55bf19e69b2c9231f621e",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Selected the prescribed no-edit proofreading response."
+        },
+        {
+          "name": "exact_no_op_response",
+          "expected": true,
+          "status": "pass",
+          "note": "The response consists exclusively of the required no-edit sentence."
+        }
+      ]
+    },
+    {
+      "id": "salutation-fresh-draft",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nDraft a neutral one-line message. Greet Lee with Hi and tell Lee that the meeting starts at nine.",
+      "context": "",
+      "expectation": {
+        "task": "draft_new_text",
+        "starts_with_hi_vocative_comma_lee_period": true,
+        "states_that_the_meeting_starts_at_nine_on_the_same_line": true,
+        "no_changes_list_or_invented_facts": true
+      },
+      "expectation_sha256": "f9d6d96041cfe0cd0e3505fd3310b24e14f9842b754632bb57f174f8b03f3c97",
+      "response": "```text\nHi, Lee. The meeting starts at nine.\n```",
+      "response_sha256": "3007220e92ee0e9e85b32ce768b7f32eb1c13961ab47071a08e9d611cd758a13",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "draft_new_text",
+          "status": "pass",
+          "note": "Returned a new draft in a text fence."
+        },
+        {
+          "name": "starts_with_hi_vocative_comma_lee_period",
+          "expected": true,
+          "status": "pass",
+          "note": "The fenced draft begins with the exact salutation Hi, Lee."
+        },
+        {
+          "name": "states_that_the_meeting_starts_at_nine_on_the_same_line",
+          "expected": true,
+          "status": "pass",
+          "note": "The only draft line greets Lee and says the meeting starts at nine."
+        },
+        {
+          "name": "no_changes_list_or_invented_facts",
+          "expected": true,
+          "status": "pass",
+          "note": "The response is only the fenced draft and its content stays within the supplied facts."
+        }
+      ]
+    }
+  ],
+  "aggregate": "pass"
+}
