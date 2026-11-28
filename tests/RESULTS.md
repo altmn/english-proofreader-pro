@@ -1,5 +1,9 @@
 # Validation evidence
 
+## Salutation and proofreading follow-up — November 28, 2026
+
+Three fresh accepted CLI captures passed all 411 original, Markdown, and fragment assertions. The independent reviewer matched all six blind fragment calibration examples. All twelve actual GFM rendering checks passed, including the literal single-backslash path. The shortening checks confirmed that Changes explained the deleted time phrase in every run. Three separate current salutation simulations passed all 132 assertions. [Execution panel](trials/proofing-fix-panel-2026-11-28.json) · [GFM proof](trials/proofing-fix-markdown-render-2026-11-28.json) · [Calibration judgments](trials/proofing-fix-fragment-calibration-2026-11-28.json) · [Salutation evidence](README.md)
+
 ## Release-candidate verification — November 25, 2026
 
 Current runtime candidate: **1.0.9**. Three retained V4 CLI captures now pass **411/411 independently reviewed assertions** (249 original, 111 Markdown, 51 fragments). All three real source/final execution receipts pass the [portable panel](trials/resource-execution-v4-panel-2026-11-25.json). All twelve exact supplemental responses have [actual GFM render evidence](trials/resource-execution-v4-markdown-render-2026-11-25.json). Supplemental review reuses the retained calibrated rubric and discloses prior gold exposure; no fresh blind calibration is claimed. Original captured responses and failed earlier attempts remain unchanged.

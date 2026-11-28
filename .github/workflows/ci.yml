@@ -50,13 +50,19 @@ jobs:
           for record in tests/trials/behavior-final-{luna,sol}-{1,2,3}-2026-10-12.json tests/trials/behavior-max-luna-2026-10-12.json tests/trials/behavior-max-luna-{2,3}-2026-10-12.json tests/trials/review-{fixes,markdown}-sol-{1,2,3}-2026-11-16.json tests/trials/host-behavior-{core,markdown}-sol-{1,2,3}-2026-11-16.json tests/trials/host-facts-{core,markdown}-sol-{1,2,3}-2026-11-16.json tests/trials/audit-fixes-{core,markdown,fragments}-sol-{1,2,3}-2026-11-25.json tests/trials/count-routing-{core,markdown,fragments}-sol-{1,2,3}-2026-11-25.json; do
             python scripts/evaluate.py validate "$record" --require-complete
           done
+          for record in tests/trials/resource-execution-v4-{core,markdown,fragments}-sol-{1,2,3}-2026-11-25.json tests/trials/vocative-salutations-sol-{1,2,3}-2026-11-28.json; do
+            python scripts/evaluate.py validate "$record" --require-complete
+          done
 
-      - name: Verify unchanged behavior for the metadata-only 1.0.11 release
-        # The reviewed receipt permits only version/release_notes changes.
-        # Existing strict suites and execution checks run with their exact frozen
-        # baseline manifest in isolation; old captures stay historical for 1.0.11.
-        # A future behavior release must switch to fresh current evidence.
-        run: python scripts/check_metadata_release.py tests/metadata-release-1.0.11.json
+      - name: Require current simulation profile and distinct run evidence
+        run: |
+          python scripts/evaluate.py validate-suite tests/trials/proofing-fix-core-sol-{1,2,3}-2026-11-28.json --fixtures tests/cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          python scripts/evaluate.py validate-suite tests/trials/proofing-fix-markdown-sol-{1,2,3}-2026-11-28.json --fixtures tests/changes-markdown-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          python scripts/evaluate.py validate-suite tests/trials/proofing-fix-fragments-sol-{1,2,3}-2026-11-28.json --fixtures tests/fragment-calibration-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          python scripts/evaluate.py validate-suite tests/trials/proofing-fix-salutations-sol-{1,2,3}-2026-11-28.json --fixtures tests/salutation-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+
+      - name: Require executed source and final measurements
+        run: python scripts/check_capture_evidence.py tests/trials/proofing-fix-panel-2026-11-28.json
 
       - name: Install asset verification decoder
         run: |
