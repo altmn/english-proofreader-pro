@@ -1,5 +1,9 @@
 # Validation evidence
 
+## 1.0.12 release candidate — November 28, 2026
+
+All 543 assertions passed across three fresh runs per suite against the exact 1.0.12 manifest, skill, and helper. All three execution receipts and all twelve actual GFM renders passed. The fragment reviewer reused the six-example blind calibration with the byte-identical fixture and rubric. [Execution panel](trials/v1012-panel-2026-11-28.json) · [GFM proof](trials/v1012-markdown-render-2026-11-28.json) · [Salutation evidence](README.md)
+
 ## Salutation and proofreading follow-up — November 28, 2026
 
 Three fresh accepted CLI captures passed all 411 original, Markdown, and fragment assertions. The independent reviewer matched all six blind fragment calibration examples. All twelve actual GFM rendering checks passed, including the literal single-backslash path. The shortening checks confirmed that Changes explained the deleted time phrase in every run. Three separate current salutation simulations passed all 132 assertions. [Execution panel](trials/proofing-fix-panel-2026-11-28.json) · [GFM proof](trials/proofing-fix-markdown-render-2026-11-28.json) · [Calibration judgments](trials/proofing-fix-fragment-calibration-2026-11-28.json) · [Salutation evidence](README.md)

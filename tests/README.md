@@ -8,7 +8,7 @@
 
 `salutation-cases.json` tests direct-address commas, standalone greeting endings, sentence capitalization, tone, and preservation of dialogue and literal text. Freeze it with `--fixtures tests/salutation-cases.json` and grade the complete fenced payload, no-op responses, and Changes lists. The supplemental suite uses the same model profile as the original regression suites.
 
-All 132 salutation assertions passed again after the Markdown and Changes fixes, across three independent Codex CLI simulations using `gpt-6.1-sol` at high effort. [Frozen inputs](trials/proofing-fix-salutations-2026-11-28-snapshot.json) · [Run 1](trials/proofing-fix-salutations-sol-1-2026-11-28.json) · [Run 2](trials/proofing-fix-salutations-sol-2-2026-11-28.json) · [Run 3](trials/proofing-fix-salutations-sol-3-2026-11-28.json)
+All 132 salutation assertions passed again after the Markdown and Changes fixes, across three independent Codex CLI simulations using `gpt-6.1-sol` at high effort. [Frozen inputs](trials/v1012-salutations-2026-11-28-snapshot.json) · [Run 1](trials/v1012-salutations-sol-1-2026-11-28.json) · [Run 2](trials/v1012-salutations-sol-2-2026-11-28.json) · [Run 3](trials/v1012-salutations-sol-3-2026-11-28.json)
 
 ## Fragment and agreement calibration
 
@@ -87,7 +87,7 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-python3 scripts/check_capture_evidence.py tests/trials/proofing-fix-panel-2026-11-28.json
+python3 scripts/check_capture_evidence.py tests/trials/v1012-panel-2026-11-28.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.
@@ -98,7 +98,7 @@ Changing helper/resource bytes invalidates current execution evidence and requir
 
 The historical [count-routing GFM proof](trials/count-routing-markdown-render-2026-11-25.json) retains exact HTML for its twelve supplemental responses. Earlier proofs remain intact. `test_render_evidence.py` checks response and HTML hashes, case coverage, literal fenced content, and full bold quotations for the retained proofs. Those checks do not establish a fresh rendering-service call or resource-assisted/native acceptance. New captures need their own actual-response render evidence; never substitute ideal synthetic quotations for generated responses.
 
-The [current GFM proof](trials/proofing-fix-markdown-render-2026-11-28.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. The [V4 GFM proof](trials/resource-execution-v4-markdown-render-2026-11-25.json) remains available for the earlier candidate. Native rendering and clipboard behavior require their own acceptance checks.
+The [current GFM proof](trials/v1012-markdown-render-2026-11-28.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. The [V4 GFM proof](trials/resource-execution-v4-markdown-render-2026-11-25.json) remains available for the earlier candidate. Native rendering and clipboard behavior require their own acceptance checks.
 
 `supplemental-facts.json` separately preregisters the known fresh-draft gap: watering plants does not establish that the writer was away. Supplemental records bind the rubric, source snapshot, graded response record, and response hashes. They add a check without replacing or changing any of the original 83 assertions. This is a known-case regression check, not a holdout evaluation.
 
