@@ -2,6 +2,22 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.15] - 2026-11-28
+
+### Fixed
+
+- Keep revised text literal in Copy code output and encode punctuation in bold Changes quotations with HTML character references. Preserve Markdown delimiters and original backslashes.
+
+### Release policy
+
+- Track native character and letter calculation failures under EPP-001 as a non-blocking known issue and to-do item. Further releases and CI do not require a fresh waiver for this issue. Deterministic helper correctness, evidence integrity, and editing regressions retain their required checks.
+
+## [1.0.13–1.0.14] - 2026-11-28
+
+### Private diagnostic
+
+- Tested revised rendering instructions and a paired output example in the existing private plugin. Later Copy message checks showed that the test setup had pre-escaped submitted Markdown, so those samples do not establish an output escape failure. These candidates were superseded before GitHub release publication.
+
 ## [1.0.12] - 2026-11-28
 
 ### Fixed

@@ -1,0 +1,82 @@
+{
+  "kind": "capture-attempt-dispositions",
+  "date": "2026-11-28",
+  "candidate": "1.0.15",
+  "excluded_attempts": [
+    {
+      "candidate": "1.0.13",
+      "outcome": "superseded_preparation",
+      "snapshots": [
+        {
+          "path": "tests/trials/v1013-core-2026-11-28-snapshot.json",
+          "sha256": "88d48c6502118a8d00dd4c33468ecaddd7b6d76deebc140ebeab2f35f74f5477"
+        },
+        {
+          "path": "tests/trials/v1013-markdown-2026-11-28-snapshot.json",
+          "sha256": "fa7446f43015d360ab2818675f5c34522f75d531b01c27bd941426ec2b429852"
+        },
+        {
+          "path": "tests/trials/v1013-fragments-2026-11-28-snapshot.json",
+          "sha256": "fbbfa0bf9adf02d408869d3870ec9ede96b37ec2486dad1c7b56a5f403314ceb"
+        },
+        {
+          "path": "tests/trials/v1013-salutations-2026-11-28-snapshot.json",
+          "sha256": "08d1e6b5e2c79b14825f959b4a4ca3bf641e07a705babd62033257ef47274387"
+        }
+      ],
+      "reason": "Rendering implementation was revised during native test investigation. The controller and its remaining owned CLI children were stopped. No current-source acceptance is claimed from these incomplete runs.",
+      "raw_attempts": "Retained in the private epp-native-copy-1.0.13 audit directory."
+    },
+    {
+      "candidate": "1.0.15",
+      "attempt": "salutations-1",
+      "outcome": "excluded_host_configuration_drift",
+      "reason": "The collector detected changed host configuration bytes after invocation and rejected this attempt. Its response was not accepted or graded. The cause of the concurrent configuration change is not established.",
+      "launch_config_sha256": "f9f4f7a18196ce84acb2e7a74cf82ea31bd2a853f776699b53e1935fe3fc2c54",
+      "events_sha256": "158896e4e4297dacb0e29c538785218238f01bf9611d44aceb40655a534e84d5",
+      "raw_attempts": "Retained in the private 1.0.15 audit directory."
+    },
+    {
+      "candidate": "1.0.15",
+      "attempt": "salutations-2",
+      "outcome": "excluded_host_configuration_drift",
+      "reason": "The collector detected changed host configuration bytes after invocation and rejected this attempt. Its response was not accepted or graded. The cause of the concurrent configuration change is not established.",
+      "launch_config_sha256": "f9f4f7a18196ce84acb2e7a74cf82ea31bd2a853f776699b53e1935fe3fc2c54",
+      "events_sha256": "766266916176aa26913567c2f1102d78358efbd2749a9174b4954e59fe360e69",
+      "raw_attempts": "Retained in the private 1.0.15 audit directory."
+    },
+    {
+      "candidate": "1.0.15",
+      "attempt": "salutations-3",
+      "outcome": "excluded_host_configuration_drift",
+      "reason": "The collector detected changed host configuration bytes after invocation and rejected this attempt. Its response was not accepted or graded. The cause of the concurrent configuration change is not established.",
+      "launch_config_sha256": "f9f4f7a18196ce84acb2e7a74cf82ea31bd2a853f776699b53e1935fe3fc2c54",
+      "events_sha256": "2d2927a73aaf861df958cd3d4537f524f566002d77115c49c2861a24aff3db5c",
+      "raw_attempts": "Retained in the private 1.0.15 audit directory."
+    }
+  ],
+  "accepted_core_panel": {
+    "path": "tests/trials/v1015-panel-2026-11-28.json",
+    "sha256": "ccd969d74d286e36d2069a665114bbc115712d02a2bdcfda56c3dff09af7d780"
+  },
+  "accepted_salutation_records": [
+    {
+      "path": "tests/trials/v1015-salutations-sol-4-2026-11-28.json",
+      "sha256": "f7b67ba64b92e0b530f0ad1a79826f273e3e74d835c0d624f9e1ed857d4b85c0"
+    },
+    {
+      "path": "tests/trials/v1015-salutations-sol-5-2026-11-28.json",
+      "sha256": "3819a8eb674aaae690ce6be5aa487c02ed0f57fea3f8af62a2a7880b1d114c2b"
+    },
+    {
+      "path": "tests/trials/v1015-salutations-sol-6-2026-11-28.json",
+      "sha256": "75e776e81b595bdacc0825fdd5ae78511ecaa939700f2a8ab30a75cc1a1f915b"
+    }
+  ],
+  "retry_scope": "Fresh operational retries used the same frozen salutation inputs after a successful controller-boundary probe and stable configuration check. No semantic retry or changed response was used to obtain a pass.",
+  "review_limits": "Independent reviewers graded complete frozen responses. Two reviewers could not run optional extra Python parser checks after supply-chain guard rejections and stopped those attempts. Root record/profile/execution validators and the existing actual-GFM render parser ran separately. Manual semantic grading and native clipboard observations retain their own limits.",
+  "native_observations": {
+    "path": "tests/trials/native-markdown-chrome-1.0.15-2026-11-28.json",
+    "sha256": "af7db44639e0740d38788f1c518c328153112e37db516d690f030e6b1ab11969"
+  }
+}

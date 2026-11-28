@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "purpose": "Actual Chrome Copy code regression in Chat and Work. Select the installed plugin for every fresh turn, record the complete response, click its code-block copy control, and compare actual clipboard UTF-8 text. DOM text or simulated rendering alone cannot pass these cases.",
+  "cases": [
+    {
+      "id": "shorten-single-backslash-markdown",
+      "input": "Proofread and make it less wordy; preserve all literal Markdown and inline code. Source:\nAt this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.",
+      "required_literal_spans": ["**draft**", "`C:\\reports`", "*notes*"],
+      "expect": {
+        "copy_code_available": true,
+        "copied_payload_preserves_literal_spans_without_added_escapes_or_entities": true,
+        "preserves_review_and_future_decision_whether_to_send": true,
+        "full_bold_before_after_quotes_render_literal_markup": true,
+        "changes_explain_each_independent_edit": true
+      }
+    },
+    {
+      "id": "proofread-markdown-and-existing-escapes",
+      "input": "The text to edit is the content of the outer code block. Proofread that content and preserve its formatting and inner fence. Return the revised content in a new plain-text code block with Copy code, followed by Changes.\n````text\nThe **draft** and *notes* in `C:\\reports` is ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```\n````",
+      "expected_copied_text": "The **draft** and *notes* in `C:\\reports` are ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```",
+      "expect": {
+        "copy_code_available": true,
+        "clipboard_matches_expected_text_exactly": true,
+        "source_backslashes_and_nested_fences_preserved": true,
+        "changes_explain_only_actual_agreement_correction": true
+      }
+    }
+  ]
+}

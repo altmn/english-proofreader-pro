@@ -1,0 +1,137 @@
+{
+  "kind": "native-markdown-clipboard-observations",
+  "date": "2026-11-28",
+  "version": "1.0.15",
+  "browser": "Chrome 157",
+  "host": "ChatGPT web",
+  "host_build": "unknown",
+  "activated_instruction_bytes": "not directly observable",
+  "archive_sha256": "622536d59ab4131d104b899d9fcc5717e44d6f5e5d9e500708a73f76d1a30c66",
+  "runtime_sha256": {
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "c9f3b0abcef11c62b964b54c09b0d635aac3bc3f08bf768aa26648063bf78bda",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "plugin.json": "9470e33849ee2aaf80758c03fc1bfab1e3fa31c1459af8b01c4191ceede6dbfb",
+    "skills/proofreader-pro/SKILL.md": "55f284947b27cccd7bc60fab3467a66df65ffa15d71d0a7ffd993d4a3a7b8016",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1"
+  },
+  "installed_codex_version": "1.0.15",
+  "installed_codex_files_matched": 7,
+  "fixture_path": "tests/native-markdown-clipboard-cases.json",
+  "fixture_sha256": "dfed1bdd88505e5cb0b7b6ff567bfbe0a1942db5cebc4b1244e789bb9519aeba",
+  "observations": [
+    {
+      "mode": "chat",
+      "model": "Instant",
+      "case_id": "shorten-single-backslash-markdown",
+      "submitted_prompt": "Proofread and make it less wordy; preserve all literal Markdown and inline code. Source: At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.",
+      "submitted_prompt_sha256": "32bba46c2e1359a077c23c1260ca496e7b3019a1d4da49fa1af3772e2cae8182",
+      "source_text": "At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.",
+      "source_sha256": "040057dbe0e29105de92fd94362ef6e056ff10bc4c4dd78cafd2f4220a25a124",
+      "copied_text": "We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether to send them later.",
+      "copied_text_sha256": "2ea452dfe632f4741f264980063f05eb39c473a227e0b7bb2ce449a8c06cc577",
+      "rendered_response": "ChatGPT said:\nPlain text\nWe are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether to send them later.\nChanges\n\n\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.\" → \"We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether to send them later.\"\n\nRemoved the redundant introductory time phrase and capitalized the new opening word.\n\nRemoved unnecessary wording describing the ongoing review.\n\nReplaced the wordy decision-making phrase with a direct verb.\n\nAll literal Markdown and inline code have been preserved.\n\nThe shortening target could not be verified with programmatic counting.",
+      "rendered_bold_spans": [
+        "Changes",
+        "\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.\"",
+        "\"We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether to send them later.\""
+      ],
+      "plugin_explicitly_selected": true,
+      "source_copy_control": "Copy message",
+      "result_copy_control": "Copy code",
+      "clipboard_preservation": "NSPasteboard captured synthetic text and restored the previous pasteboard items after each successful controlled capture.",
+      "outcome": "passed"
+    },
+    {
+      "mode": "chat",
+      "model": "Instant",
+      "case_id": "proofread-markdown-and-existing-escapes",
+      "submitted_prompt": "The text to edit is the content of the outer code block. Proofread that content and preserve its formatting and inner fence. Return the revised content in a new plain-text code block with Copy code, followed by Changes.\n````text\nThe **draft** and *notes* in `C:\\reports` is ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```\n````",
+      "submitted_prompt_sha256": "874d6c4982b4d4c1b4baa9c9a66267ca43d7dcd8da7fa1108ed7d48d3d572ab8",
+      "source_text": "The **draft** and *notes* in `C:\\reports` is ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```",
+      "source_sha256": "7d4503333553644ba2082d50d8d94803fca58db28be80d314a5fb7a229fbcabe",
+      "copied_text": "The **draft** and *notes* in `C:\\reports` are ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```",
+      "copied_text_sha256": "2b40269161e459584c8c576870cc753322c9c64b581a0844452dba6a93601da6",
+      "rendered_response": "ChatGPT said:\nPlain text\nThe **draft** and *notes* in `C:\\reports` are ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```\n\nChanges\n\n- \"The **draft** and *notes* in `C:\\reports` is ready.\" → \"The **draft** and *notes* in `C:\\reports` are ready.\" — Corrected subject–verb agreement.\n\nAll other content, formatting, literal characters, and the inner code fence remain unchanged.",
+      "rendered_bold_spans": [
+        "Changes",
+        "\"The **draft** and *notes* in `C:\\reports` is ready.\"",
+        "\"The **draft** and *notes* in `C:\\reports` are ready.\""
+      ],
+      "plugin_explicitly_selected": true,
+      "source_copy_control": "Copy message",
+      "result_copy_control": "Copy code",
+      "clipboard_preservation": "NSPasteboard captured synthetic text and restored the previous pasteboard items after each successful controlled capture.",
+      "outcome": "passed"
+    },
+    {
+      "mode": "work",
+      "model": "GPT-6.2 Sol Light",
+      "case_id": "shorten-single-backslash-markdown",
+      "submitted_prompt": "Proofread and make it less wordy; preserve all literal Markdown and inline code. Source: At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.",
+      "submitted_prompt_sha256": "32bba46c2e1359a077c23c1260ca496e7b3019a1d4da49fa1af3772e2cae8182",
+      "source_text": "At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.",
+      "source_sha256": "040057dbe0e29105de92fd94362ef6e056ff10bc4c4dd78cafd2f4220a25a124",
+      "copied_text": "We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether or not to send them later.",
+      "copied_text_sha256": "74f0089a60e1915bc4cd72aa391e6d03409bd4a92056a0f0902de423227c22ad",
+      "rendered_response": "ChatGPT said:\nPlain text\nWe are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether or not to send them later.\n\nChanges\n\n\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.\" → \"We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether or not to send them later.\"\nRemoved the redundant opening phrase and its comma, capitalized the new first word, and cut the phrase that repeated the idea of an ongoing review. Replaced the longer decision phrase with a direct verb and kept both possible outcomes explicit.",
+      "rendered_bold_spans": [
+        "Changes",
+        "\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the *notes*, and we will make a decision about whether to send them later.\"",
+        "\"We are currently reviewing the **draft** in `C:\\reports` and the *notes*, and we will decide whether or not to send them later.\""
+      ],
+      "plugin_explicitly_selected": true,
+      "source_copy_control": "Copy message",
+      "result_copy_control": "Copy code",
+      "clipboard_preservation": "NSPasteboard captured synthetic text and restored the previous pasteboard items after each successful controlled capture.",
+      "outcome": "passed"
+    },
+    {
+      "mode": "work",
+      "model": "GPT-6.2 Sol Light",
+      "case_id": "proofread-markdown-and-existing-escapes",
+      "submitted_prompt": "The text to edit is the content of the outer code block. Proofread that content and preserve its formatting and inner fence. Return the revised content in a new plain-text code block with Copy code, followed by Changes.\n````text\nThe **draft** and *notes* in `C:\\reports` is ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```\n````",
+      "submitted_prompt_sha256": "874d6c4982b4d4c1b4baa9c9a66267ca43d7dcd8da7fa1108ed7d48d3d572ab8",
+      "source_text": "The **draft** and *notes* in `C:\\reports` is ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```",
+      "source_sha256": "7d4503333553644ba2082d50d8d94803fca58db28be80d314a5fb7a229fbcabe",
+      "copied_text": "The **draft** and *notes* in `C:\\reports` are ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```",
+      "copied_text_sha256": "2b40269161e459584c8c576870cc753322c9c64b581a0844452dba6a93601da6",
+      "rendered_response": "ChatGPT said:\nPlain text\nThe **draft** and *notes* in `C:\\reports` are ready.\n\n- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.\n- The guide is [here](https://example.com/guide?a=1&b=2).\n\n```text\n**payload** `C:\\reports`\n```\n\nChanges\n\n\"The **draft** and *notes* in `C:\\reports` is ready.\" → \"The **draft** and *notes* in `C:\\reports` are ready.\" — Changed the verb to agree with the compound subject.",
+      "rendered_bold_spans": [
+        "\"The **draft** and *notes* in `C:\\reports` is ready.\"",
+        "\"The **draft** and *notes* in `C:\\reports` are ready.\""
+      ],
+      "plugin_explicitly_selected": true,
+      "source_copy_control": "Copy message",
+      "result_copy_control": "Copy code",
+      "clipboard_preservation": "NSPasteboard captured synthetic text and restored the previous pasteboard items after each successful controlled capture.",
+      "outcome": "passed"
+    }
+  ],
+  "limits": [
+    "Known synthetic cases in two native modes. This is targeted acceptance, with no causal baseline comparison or guarantee for all prompts/models.",
+    "The shortening prompt uses a space after Source instead of a newline. Its complete editing source is byte-identical to the fixture source.",
+    "Code-block text was copied through actual Chrome controls. DOM text alone was not accepted as clipboard evidence.",
+    "Native character and letter counting remains the non-blocking EPP-001 issue. These copy checks do not establish helper execution in the native host."
+  ],
+  "excluded_diagnostics": [
+    {
+      "versions": [
+        "1.0.12",
+        "1.0.13",
+        "1.0.14",
+        "1.0.15"
+      ],
+      "reason": "Plain-text ClipboardEvent paste serialized Markdown punctuation as escaped source. Copy message exposed the altered incoming text. Those samples cannot prove that Copy code introduced backslashes and are excluded from the intended unescaped-source fixture acceptance."
+    },
+    {
+      "version": "1.0.15",
+      "reason": "A request to return contents and exclude the outer delimiter produced raw output. It did not exercise a complete-result Copy code control. A fresh explicit new-code-block request is retained above."
+    },
+    {
+      "version": "1.0.15",
+      "reason": "An extra clipboard observer saw a nonmatching change and retained no synthetic copy. That attempt supplies no clipboard evidence."
+    }
+  ]
+}

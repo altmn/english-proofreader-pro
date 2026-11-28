@@ -8,6 +8,10 @@
 
 `salutation-cases.json` tests direct-address commas, standalone greeting endings, sentence capitalization, tone, and preservation of dialogue and literal text. Freeze it with `--fixtures tests/salutation-cases.json` and grade the complete fenced payload, no-op responses, and Changes lists. The supplemental suite uses the same model profile as the original regression suites.
 
+`native-markdown-clipboard-cases.json` targets the Chrome copy regression in both Chat and Work. The first case combines shortening with literal emphasis and a single-backslash path. The second requires an exact clipboard match across existing escapes, links, tags/entities, lists, paragraphs, and nested fences. Use the host's actual Copy code control and retain the resulting text. Compare it with the frozen expectation and inspect Changes separately.
+
+Use Copy message to inspect the actual submitted source before grading Copy code. A plain-text paste into Chrome's rich composer can serialize literal Markdown as escaped incoming text even when the composer looks correct. Keep that source change as a setup exclusion. The retained 1.0.15 observations use typed Markdown for the shortening source and a code-block source for the multiline case. All four actual copied results pass. [Native evidence](trials/native-markdown-chrome-1.0.15-2026-11-28.json)
+
 All 132 salutation assertions passed again after the Markdown and Changes fixes, across three independent Codex CLI simulations using `gpt-6.1-sol` at high effort. [Frozen inputs](trials/v1012-salutations-2026-11-28-snapshot.json) · [Run 1](trials/v1012-salutations-sol-1-2026-11-28.json) · [Run 2](trials/v1012-salutations-sol-2-2026-11-28.json) · [Run 3](trials/v1012-salutations-sol-3-2026-11-28.json)
 
 ## Fragment and agreement calibration
@@ -87,7 +91,7 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-python3 scripts/check_capture_evidence.py tests/trials/v1012-panel-2026-11-28.json
+python3 scripts/check_capture_evidence.py tests/trials/v1015-panel-2026-11-28.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.
@@ -98,11 +102,17 @@ Changing helper/resource bytes invalidates current execution evidence and requir
 
 The historical [count-routing GFM proof](trials/count-routing-markdown-render-2026-11-25.json) retains exact HTML for its twelve supplemental responses. Earlier proofs remain intact. `test_render_evidence.py` checks response and HTML hashes, case coverage, literal fenced content, and full bold quotations for the retained proofs. Those checks do not establish a fresh rendering-service call or resource-assisted/native acceptance. New captures need their own actual-response render evidence; never substitute ideal synthetic quotations for generated responses.
 
-The [current GFM proof](trials/v1012-markdown-render-2026-11-28.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. The [V4 GFM proof](trials/resource-execution-v4-markdown-render-2026-11-25.json) remains available for the earlier candidate. Native rendering and clipboard behavior require their own acceptance checks.
+The [current GFM proof](trials/v1015-markdown-render-2026-11-28.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. The [1.0.12 proof](trials/v1012-markdown-render-2026-11-28.json) and [V4 proof](trials/resource-execution-v4-markdown-render-2026-11-25.json) remain historical evidence. The separate native observations above retain actual Chrome clipboard checks.
 
 `supplemental-facts.json` separately preregisters the known fresh-draft gap: watering plants does not establish that the writer was away. Supplemental records bind the rubric, source snapshot, graded response record, and response hashes. They add a check without replacing or changing any of the original 83 assertions. This is a known-case regression check, not a holdout evaluation.
 
 Confirm the generated ZIP contains the intended seven runtime files, including the offline helper, with no user writing, credentials, or unrelated files. Install from the local marketplace catalog and refresh/reinstall after changing package files; a cached install does not track the working tree. Installation and live updates require authorization separate from source preparation.
+
+## Native character and letter counting policy
+
+EPP-001 covers native character/letter calculations that bypass the helper gate or lack an observable successful result from the packaged helper. These checks are advisory, non-blocking diagnostics for CI and release acceptance under the maintainer's standing decision. Preserve failed/unverified results and the [known issue and repair task](../KNOWN_ISSUES.md). No new release waiver is required. Keep these native diagnostics outside required CI jobs and any all-assertions-must-pass release gate. The skill still requires truthful measurements or its fixed fallback.
+
+This exception does not cover incorrect deterministic helper arithmetic, missing required CLI execution evidence, source-command execution, damaged copyable text, incomplete Changes, or package/security failures. Those existing checks remain blocking. Native word-budget and editing observations keep their separate scope and status.
 
 ## Behavioral and host acceptance
 
@@ -110,7 +120,7 @@ Explicitly invoke the plugin or skill for **every test turn**, including follow-
 
 Use fresh, independent sessions for three complete runs of the fixture suite. Do not reuse one conversation's prior answers or expectations. Capture a snapshot before the runs and a separate complete response record for each run; unchanged inputs may share a snapshot. Check the response against each fixture's observable assertions and record pass/fail/not-run status with concise gap notes for every run. Compare behavior, not exact wording.
 
-Then install the built package in the intended host and manually verify rendered and copied output: proofread text appears first, the outer fence safely contains source backticks, Markdown/list indentation survives copy-paste, change notes are outside the fence and enumerate only real supplied-text edits, and no-op output is exactly the specified sentence. Also check a new draft has no change list and an unrelated question is answered normally. Record the host/version, install method, checks, and any gaps; fix and rerun failures before release.
+Then install the built package in the intended host and manually verify rendered and copied output: proofread text appears first, the outer fence safely contains source backticks, Markdown/list indentation survives copy-paste, change notes are outside the fence and enumerate only real supplied-text edits, and no-op output is exactly the specified sentence. Also check a new draft has no change list and an unrelated question is answered normally. Record the host/version, install method, checks, and any gaps; fix and rerun blocking failures before release. Apply the standing EPP-001 exception above to native character/letter diagnostics.
 
 For the resource-assisted revision, verify the actual host can access and execute the bundled helper through an exposed function. A visible skill description, selected plugin, setup reply, or code example does not by itself prove execution for another turn. Check direct counts, source/final shortening measurements and the requested level, honest unavailable-tool responses, source-action isolation, and native Copy code/wrapping without added copied newlines. Keep a host's missing helper/executor capability separate from a failed tool call or incorrect output. Retain unknown model/build/activated-byte identity explicitly. CLI execution receipts and renderer proofs do not replace these native observations.
 
