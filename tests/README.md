@@ -6,6 +6,8 @@
 
 `host-behavior-cases.json` adds synthetic checks for source URL/app-command isolation, explicit verification outside source, programmatic letter/Unicode/word counts, honest behavior without tools, and native/fallback code-block presentation. Count and isolation assertions need tool traces; copy/wrapping assertions need actual UI and clipboard observations. Valid fixture JSON is not behavioral acceptance. Keep these separate from the unchanged historical suites.
 
+`salutation-cases.json` tests direct-address commas, standalone greeting endings, sentence capitalization, tone, and preservation of dialogue and literal text. Freeze it with `--fixtures tests/salutation-cases.json` and grade the complete fenced payload, no-op responses, and Changes lists. The supplemental suite uses the same model profile as the original regression suites.
+
 ## Fragment and agreement calibration
 
 [The supplemental calibration fixture](fragment-calibration-cases.json) separates explicit noun-phrase labels from an explicit finite clause. It also pairs fragment preservation with a clear article error, so a blanket no-op cannot pass. The oracle comes from the user directions and grammatical roles; it does not treat the ambiguous original fixture as proof of a failure or a necessary correction.

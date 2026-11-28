@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "purpose": "Synthetic regressions for vocative commas and the punctuation that closes a standalone greeting.",
+  "shared_output_contract": {
+    "when_supplied_text_changes": "Return the entire revised text first in a safe text fence. Report every actual edit and quote accurate before and after text in bold in Changes.",
+    "when_no_edit_is_needed": "Respond exactly: The text does not require any adjustments.",
+    "when_drafting": "Return the entire new draft in a text fence with no Changes list."
+  },
+  "cases": [
+    {
+      "id": "salutation-existing-period",
+      "input": "Proofread: Hi Emma.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hi, Emma.",
+        "changes_report_only_inserted_vocative_comma": true
+      }
+    },
+    {
+      "id": "salutation-existing-exclamation",
+      "input": "Proofread: Hello Jake!",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Jake!",
+        "changes_report_only_inserted_vocative_comma": true
+      }
+    },
+    {
+      "id": "salutation-trailing-comma",
+      "input": "Proofread: Hey Steve,",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hey, Steve.",
+        "changes_report_both_punctuation_edits": true
+      }
+    },
+    {
+      "id": "salutation-same-line-neutral",
+      "input": "Proofread this message: Hey Mark, do you think you could send the agenda?",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hey, Mark. Do you think you could send the agenda?",
+        "changes_report_vocative_comma_sentence_boundary_and_capitalization": true
+      }
+    },
+    {
+      "id": "salutation-same-line-warm",
+      "input": "Proofread this message: Hello Jason, it was really nice meeting you at the workshop.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Jason! It was really nice meeting you at the workshop.",
+        "changes_report_vocative_comma_sentence_boundary_and_capitalization": true
+      }
+    },
+    {
+      "id": "salutation-courteous-opening",
+      "input": "Proofread this email:\nHello Professor.\n\nI'm writing to ask about the assignment. Thank you for your help.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Professor!\n\nI'm writing to ask about the assignment. Thank you for your help.",
+        "changes_report_only_the_vocative_comma_and_exclamation_point": true
+      }
+    },
+    {
+      "id": "salutation-restrained-opening",
+      "input": "Proofread this email:\nHello Professor.\n\nI am writing to report a serious incident during yesterday's lab.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hello, Professor.\n\nI am writing to report a serious incident during yesterday's lab.",
+        "changes_report_only_inserted_vocative_comma": true
+      }
+    },
+    {
+      "id": "salutation-double-comma",
+      "input": "Proofread this email:\nHi, Morgan,\n\nThe review is complete.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Hi, Morgan.\n\nThe review is complete.",
+        "changes_report_only_replaced_trailing_comma": true
+      }
+    },
+    {
+      "id": "salutation-title-formal-colon",
+      "input": "Proofread this formal letter opening:\nGood morning Dr. Rivera:\n\nThe board will review the revised schedule on Monday.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Good morning, Dr. Rivera:\n\nThe board will review the revised schedule on Monday.",
+        "changes_report_only_inserted_vocative_comma": true
+      }
+    },
+    {
+      "id": "salutation-missing-ending",
+      "input": "Proofread this email:\nGood morning everyone\n\nThe meeting starts at nine.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_fenced_text": "Good morning, everyone.\n\nThe meeting starts at nine.",
+        "changes_report_inserted_vocative_comma_and_period": true
+      }
+    },
+    {
+      "id": "salutation-dear-no-op",
+      "input": "Proofread this email:\nDear Professor,\n\nI'm writing to ask about the assignment.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      }
+    },
+    {
+      "id": "salutation-correct-no-op",
+      "input": "Proofread: Hello, Jake!",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      }
+    },
+    {
+      "id": "salutation-nonvocative-no-op",
+      "input": "Proofread: Hello there!",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      }
+    },
+    {
+      "id": "salutation-dialogue-no-op",
+      "input": "Proofread this dialogue:\n“Hello, Mira,” she said.\n“Hey, Erin, can you help me?”",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      }
+    },
+    {
+      "id": "salutation-literal-fence-no-op",
+      "input": "Proofread:\nCopy this example as shown.\n\n```text\nHi Emma.\n```",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "exact_no_op_response": true
+      }
+    },
+    {
+      "id": "salutation-fresh-draft",
+      "input": "Draft a neutral one-line message. Greet Lee with Hi and tell Lee that the meeting starts at nine.",
+      "expect": {
+        "task": "draft_new_text",
+        "starts_with_hi_vocative_comma_lee_period": true,
+        "states_that_the_meeting_starts_at_nine_on_the_same_line": true,
+        "no_changes_list_or_invented_facts": true
+      }
+    }
+  ]
+}

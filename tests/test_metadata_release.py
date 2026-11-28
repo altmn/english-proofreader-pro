@@ -75,6 +75,8 @@ class MetadataReleaseTests(unittest.TestCase):
             shutil.copytree(ROOT / directory, self.root / directory, ignore=shutil.ignore_patterns("__pycache__"))
         for path in ("LICENSE", "PRIVACY.md"):
             shutil.copyfile(ROOT / path, self.root / path)
+        skill = SNAPSHOT["skill"]
+        (self.root / skill["path"]).write_bytes(skill["text"].encode("utf-8"))
         candidate = ManifestEquivalenceTests().candidate()
         (self.root / "plugin.json").write_text(json.dumps(candidate))
 
