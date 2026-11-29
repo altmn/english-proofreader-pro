@@ -23,6 +23,13 @@ If a required step is blocked, complete independent work and report the exact bl
 
 Source-only edits, reviews, and local package preparation do not by themselves trigger this workflow. New installations, changes to sharing, and public plugin-directory submission remain outside it unless requested. Follow [the release instructions](docs/releasing.md) and retain all required validation and evidence checks.
 
+## Release holds before directory publication
+
+- Until the first verified OpenAI public-directory publication, hold releases only for issues that block publishing. Put all other failures, incomplete checks and improvements in known issues and to-dos without requiring another waiver.
+- Base a publishing hold on a concrete applicable requirement and material evidence, or an explicit maintainer publishing condition. Routine native Changes details, extra commentary, counting/copy-verification gaps and untested host paths are not automatic holds. Keep product instructions and every original failed/unverified verdict truthful; this policy does not turn them into passes.
+- Preserve protected-branch, package/security and evidence-integrity checks. Follow [publishing-blocker disposition](docs/release-blockers.md); do not bypass required checks or invent a passing result.
+- User-provided 1.0.30 iOS app observations are recorded for iOS 27.2.1 on iPhone 13 Pro Max. Real mobile Safari is deferred. Icon work remains deferred until identity verification, and the intended listing icon must be visible before publishing.
+
 ## Product invariants
 
 - Keep `skills/proofreader-pro/SKILL.md` concise. The build's compatibility ceiling is 1 MiB of UTF-8 bytes; there is no project-specific 8,000-character cap.

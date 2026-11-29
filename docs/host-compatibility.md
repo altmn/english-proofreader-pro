@@ -1,5 +1,11 @@
 # Host compatibility
 
+## Current iOS observations and release disposition
+
+The user supplied eight screenshots for the ChatGPT iOS app, package 1.0.30, iOS 27.2.1 and iPhone 13 Pro Max. Visible core editing/drafting, the fixed restricted-data stop, sanitized text and the shortening fallback are supported. Case 4 includes checklist text in the sent input and a two-backtick closer in the supplied response; exact literal transfer remains unverified. Physical Copy actions, app/model versions and hidden tool activity were not supplied. Real mobile Safari is explicitly deferred. See the [scoped iOS record](../tests/trials/native-ios-v1030-2026-11-28.json).
+
+Until first OpenAI directory publication, current minor quality failures and missing host/copy evidence are backlog items rather than automatic release holds. Preserve their actual verdicts and use the [publishing-blocker policy](release-blockers.md) for any material hold. These observations neither establish every host path nor claim OpenAI approval.
+
 ## Skill size
 
 There is no 8,000-character project cap on `SKILL.md`. OpenAI's [skills guide](https://learn.chatgpt.com/docs/build-skills) distinguishes the initial discovery list's fallback 8,000-character budget from the selected skill's full instructions. Keep instructions concise for clarity and context use. The release validator uses a 1 MiB UTF-8 file ceiling as a packaging compatibility safeguard, following the bundled plugin-authoring guidance; this is not a claim of a universal skill-body limit across hosts.

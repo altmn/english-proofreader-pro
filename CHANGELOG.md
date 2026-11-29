@@ -2,6 +2,14 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [Unreleased]
+
+### Documentation and evidence
+
+- Record user-provided 1.0.30 iOS app results on iPhone 13 Pro Max / iOS 27.2.1, preserving case 4's uncertain source/fence transfer and all copy/tool/version limitations. Keep account screenshots out of the repository.
+- Until first OpenAI directory publication, limit release holds to publishing blockers; retain other failures and incomplete checks in known issues and to-dos. Real mobile Safari and identity-dependent icon work remain deferred.
+- Leave the 1.0.30 runtime package unchanged.
+
 ## [1.0.30] - 2026-11-28
 
 ### Changed

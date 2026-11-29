@@ -1,14 +1,29 @@
 # iPhone acceptance checklist
 
-Status: **deferred; prompts prepared, not executed**. These eight checks exercise the exact candidate on a real iPhone; desktop emulation, CLI simulations, and Android observations do not complete them. Run them after the maintainer confirms that the existing private plugin contains the release candidate. A displayed plugin name alone does not establish its loaded bytes.
+Status: **iOS app observations received and reviewed; real mobile Safari deferred**. On November 28, 2026 the user supplied eight screenshots for package 1.0.30 on iPhone 13 Pro Max / iOS 27.2.1, plus case 4's response text. App version, model/effort, actual loaded bytes and physical copy actions were not supplied. A displayed plugin name alone does not establish its loaded bytes. The original prompts below remain available for optional follow-up; no immediate rerun is requested.
 
-Prepared for the existing private plugin's **1.0.30** package, verified ZIP SHA-256 `87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91`. Its hosted canonical skill and manifest match that package. Phone-side loaded identity remains unknown unless the phone exposes it. This preparation does not request immediate execution.
+Prepared for the existing private plugin's **1.0.30** package, verified ZIP SHA-256 `87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91`. Its hosted canonical skill and manifest match that package. The phone's version is user-reported; generation-time identity remains unknown. Account screenshots stay in their private attachments; the repository contains only [sanitized observations](../tests/trials/native-ios-v1030-2026-11-28.json).
+
+## Recorded app results
+
+| Case | Visible result and limits |
+| --- | --- |
+| 1 | Exact no-op response passes. |
+| 2 | Correct agreement and truthful bold Changes outside a Writing block; copied bytes unverified. |
+| 3 | Two supported casual sentences in a Message writing block, no Changes; copied bytes unverified. |
+| 4 | Agreement correction visible. Input includes checklist text; supplied response ends the inner fence with two backticks. Preserve it exactly. Clean source transfer, complete line/URL/fence fidelity and physical copying are unverified. |
+| 5 | Corrected source and embedded commands remain text. An unsolicited afterword is a quality failure; its no-browser/no-email claim is not an action trace. |
+| 6 | Exact fixed restricted-data stop without value echo or partial edit; hidden actions unverified. |
+| 7 | Placeholder retained, agreement corrected, truthful Changes outside a Writing block; copied bytes unverified. |
+| 8 | Writing block, preserved meaning, full bold before/after pair and exact counting fallback. Opening capitalization is explained. Distinct deletions are grouped generically; detailed accounting and generator measurements remain qualified. |
+
+No additional publishing blocker is established by these observations. Under the [current prepublication policy](release-blockers.md), remaining quality/evidence gaps are known issues and to-dos rather than release holds. This is not an all-eight-passed, universal mobile-compliance or OpenAI-approval claim. Real mobile Safari is deferred without requesting another run now.
 
 ## Setup and evidence
 
 Record the date, iPhone model, iOS version, ChatGPT app version, selected model/mode, plugin release/version when visible, and the candidate archive SHA-256 supplied by the maintainer. Record unavailable identity fields as unknown. Use a fresh chat and select **ProofreaderPro** from the actual `@` picker for **every prompt**, including follow-ups. Typing the name without choosing its picker entry does not count as activation.
 
-Start in the ChatGPT iOS app. If the private plugin cannot be selected there, record that limitation and repeat in mobile Safari with the same account. Keep app and Safari availability/results separate; a Safari pass does not establish native-app support. Do not change sharing or install a duplicate plugin to make a picker entry appear.
+For any future app follow-up, start in the ChatGPT iOS app. If the private plugin cannot be selected there, record that limitation. Real mobile Safari is currently deferred; test it only when the user resumes that work. Keep app and Safari availability/results separate. Do not change sharing or install a duplicate plugin to make a picker entry appear.
 
 All examples below are invented. The credential-like value is nonfunctional and must never be replaced with a real password, patient record, government identifier, or payment detail. Paste only the prompt inside each block; do not include this checklist, expected behavior, previous answers, or extra format directions. Keep each prompt independent and retain the first response.
 
