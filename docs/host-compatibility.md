@@ -18,7 +18,7 @@ The private 1.0.9 [Work-mode smoke checks](../tests/trials/resource-counting-saf
 
 Invoke the skill on every turn you want it to handle. This includes follow-up revisions, questions about the current text, counting requests, and new drafts. A previous mention does not keep the plugin or skill selected for the next message. Use a fresh picker selection or explicit skill mention on each turn rather than relying on conversation context or automatic matching.
 
-The stable plugin ID remains `english-proofreader-pro`. Its plugin picker label is `EnglishProofreaderPro`; the bundled skill's picker label is `ProofreaderPro`. ChatGPT's `@` menu can select [plugins](https://learn.chatgpt.com/docs/build-plugins) and [skills](https://learn.chatgpt.com/docs/build-skills). These labels provide the two requested no-space names through those supported metadata fields. They do not register arbitrary aliases or guarantee that an unselected typed `@` string activates the plugin. Verify both entries after installation.
+The plugin and bundled skill both display as **ProofreaderPro**. The stable plugin ID is `english-proofreader-pro`. In ChatGPT's `@` menu, select the [plugin](https://learn.chatgpt.com/docs/build-plugins) or its [skill](https://learn.chatgpt.com/docs/build-skills) if the host offers a separate skill entry. Older versions of the plugin display as **EnglishProofreaderPro**.
 
 In the November 25 Safari observation, searching `@ProofreaderPro` returned the plugin entry but no separate skill entry. The plugin's Skills detail opened the current instructions for inspection; it offered no direct invocation action. A distinct older custom GPT in the picker was not used. Plugin selection and an instruction viewer do not establish which skill bytes the model activated on a turn.
 
@@ -51,6 +51,8 @@ After a lifecycle change, start a fresh chat or CLI session and check the intend
 ## Copyable text and wrapping
 
 The skill requests a plain-text code block with the host's Copy code button and soft wrapping when available. ChatGPT/Codex normally render Markdown fences as native code blocks; there is no separate package field that enables their UI controls. A native literal-block facility may be used when the host exposes one; safe Markdown fences are the portable fallback. Soft wrapping must not insert line breaks into the copied text. Copy/clipboard behavior and nested fences require intended-host checks.
+
+ChatGPT can automatically put reusable prose in an editable writing block. If you need a code block, put this instruction before your proofreading or drafting request and before the source text: `Return the complete deliverable in a fenced plain-text code block in this chat.` For changes to supplied text, you can also ask for full before-and-after Changes after the block. All four targeted Chat probes with the explicit format produced code blocks, while the unchanged draft still opened a writing block. The explicit instruction did not consistently fix bold Changes quotations or verified shortening. [OpenAI writing-block guide](https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks-in-chatgpt) · [Native observations](../tests/trials/native-proofreaderpro-v1021-2026-11-28.json)
 
 ## Programmatic counts
 

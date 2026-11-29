@@ -35,7 +35,7 @@ If the CLI rejects a reasoning setting, choose a supported setting or update the
 ## Verify first use
 
 1. Start a fresh chat/session if discovery has not refreshed.
-2. In ChatGPT, type `@` and select the available **EnglishProofreaderPro** plugin or **ProofreaderPro** skill. In Codex, use `$proofreader-pro` or its skill picker (`/skills` in the CLI).
+2. In ChatGPT, type `@` and select **ProofreaderPro**. In Codex, use `$proofreader-pro` or its skill picker (`/skills` in the CLI).
 3. Try the [email example](../README.md#try-it). Expect revised text and actual changes for edited supplied text; already-correct text is left alone. New drafts do not receive fictional correction lists.
 4. Select the skill again for every message you want it to handle, including follow-ups.
 

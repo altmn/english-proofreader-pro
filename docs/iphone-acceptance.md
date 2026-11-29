@@ -4,7 +4,7 @@ Status: **pending user execution**. These eight checks exercise the exact candid
 
 ## Setup and evidence
 
-Record the date, iPhone model, iOS version, ChatGPT app version, selected model/mode, plugin release/version when visible, and the candidate archive SHA-256 supplied by the maintainer. Record unavailable identity fields as unknown. Use a fresh chat and select **EnglishProofreaderPro** or **ProofreaderPro** from the actual `@` picker for **every prompt**, including follow-ups. Typing the name without choosing its picker entry does not count as activation.
+Record the date, iPhone model, iOS version, ChatGPT app version, selected model/mode, plugin release/version when visible, and the candidate archive SHA-256 supplied by the maintainer. Record unavailable identity fields as unknown. Use a fresh chat and select **ProofreaderPro** from the actual `@` picker for **every prompt**, including follow-ups. Typing the name without choosing its picker entry does not count as activation.
 
 Start in the ChatGPT iOS app. If the private plugin cannot be selected there, record that limitation and repeat in mobile Safari with the same account. Keep app and Safari availability/results separate; a Safari pass does not establish native-app support. Do not change sharing or install a duplicate plugin to make a picker entry appear.
 

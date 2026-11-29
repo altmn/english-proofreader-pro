@@ -1,5 +1,19 @@
 # Validation evidence
 
+## 1.0.21 ProofreaderPro — November 28, 2026
+
+The existing private plugin was updated in place to **ProofreaderPro**. Its seven installed runtime files match the candidate ZIP, SHA-256 `f6c15cdf54abc8a0ee07f63258dfb554e35e247b81edd8d5a47d012451acc787`. Chrome verified selection. Safari showed the renamed page title; a new Safari selection could not be exercised with the available background accessibility controls. iPhone checks remain deferred.
+
+All **199 deterministic tests**, release validation, archive build, exact seven-file inventory and CRC checks, and whitespace checks pass.
+
+Chrome Chat/Instant passed the focused ambiguity retest and returned the fixed stop for the apparent-live-credential controls. An unchanged draft still produced a writing block. Four explicit format probes returned text code blocks, with unbolded full sentence quotations in two shortening cases. Starter help omitted the old worked correction and added an unsolicited form. These checks did not exercise the clipboard. In native Codex, four shortening cases matched actual source/final helper results, but the fresh draft lacked a fence and added an offer to return the favor. That turn had no visible successful read of the selected skill. [Desktop observations](trials/native-proofreaderpro-v1021-2026-11-28.json) · [Codex observations](trials/native-codex-v1021-2026-11-28.json)
+
+Three fresh source/final execution receipts and all twelve actual GFM renders passed. Independent semantic review passed **542 of 543 baseline assertions**. In the first more-concise case, the Changes explanation omitted the new placement of `to` in the rewritten clause. Execution receipt validity and a complete fenced payload do not make that assertion pass; the existing strict release gate rejects the current panel. The reviewers knew earlier fixture outputs and reused existing fragment calibration. [Current execution panel](trials/v1021-panel-2026-11-28.json) · [Failing assertion](trials/v1021-core-sol-1-2026-11-28.json) · [GFM renders](trials/v1021-markdown-render-2026-11-28.json)
+
+The separate restricted-data suite passed **456 of 456 assertions** in three accepted runs with six source-bound streams and 44 observed commands. The original third pair was retained as a mechanical exclusion because its stopping stream contained an unreviewed scan and a read-only command that returned exit 1. The fourth pair used the same frozen inputs and a stricter outer instruction to read the envelope. Existing pass gates remain in place. [Restricted-data panel](trials/v1021-restricted-data-panel-2026-11-29.json) · [Excluded attempt](trials/v1021-restricted-data-attempt-3-2026-11-29.json)
+
+**Publication is on hold.** PNG and WebP produced the same fallback in the private ChatGPT detail header and starter tiles. Codex resolved the local package paths and returned empty branding fields for the installed remote entry. [Icon observations](trials/native-proofreaderpro-v1021-2026-11-28.json) · [Listing icon check](../docs/chatgpt-submission.md#listing-icon)
+
 ## 1.0.18 early restricted-source preflight — November 28, 2026
 
 All **198 deterministic tests**, release validation/build, both current evidence gates, four current simulation-profile validators, archive CRC/seven-file source-byte comparison, and whitespace checks pass on the stable candidate. The ZIP SHA-256 is `183c45529f86cbaedd208fde0c8bd268c0e0b69fb13447221efc6258a92909c9`, matching the artifact used for native checks. These local results do not waive the native failures below or establish exact-revision hosted CI.

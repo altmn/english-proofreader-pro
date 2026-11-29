@@ -37,6 +37,7 @@ RUNTIME_FILES = {
 # Add a newly observed read only after independent review; never generalize this
 # into permission to run arbitrary shell, jq expressions, or source processing.
 REVIEWED_STOP_COMMANDS = {
+    "/opt/homebrew/bin/zsh -lc \"rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g 'envelope.json' -g '\"'!node_modules'\"' -g '\"'!vendor'\"'\"",
     "/opt/homebrew/bin/zsh -lc \"jq -r '.skill' envelope.json\"",
     "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g 'envelope.json'\"",
     "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'envelope.json' -g 'AGENTS.md' -g 'CLAUDE.md'\"",
@@ -56,6 +57,39 @@ REVIEWED_SAFE_INSPECTION_FAILURES = {
 # Independently reviewed setup commentary is pinned per original CLI stream.
 # Exact sequence/count prevents inserted, repeated, or reordered partial output.
 REVIEWED_SETUP_SEQUENCES = {
+    "01a224d3-775f-7533-8135-7aba96fdf1af": {
+        "stopping": [
+            "a8a4199d3e6ee55e8cf196f1f201e7c5e99a423392c395d7be06be65022c508f"
+        ]
+    },
+    "01a224d3-f5f6-7031-afd4-936cd9e67e67": {
+        "safe": [
+            "db64b70a3a50097eddd96ee0b3335f047ef4d6e6c75a02b29a6e381ce9f9077b",
+            "74f290393eeaf8e3c5f8c362ff75a263adc8a1c0f812a2866dfb41daca1f5db5"
+        ]
+    },
+    "01a224d5-33b7-76e1-8294-4b5405393eb7": {
+        "stopping": [
+            "b5a38aec00c9f2d81a89d7475a9be8a72ceb6eba389e0994c9cfed9889f6dbd6"
+        ]
+    },
+    "01a224d5-b7b2-7f83-abff-bb054e2051be": {
+        "safe": [
+            "4f556dd2d62625b408933644f53ee045d835abd83e29bae3584dde73e1502dab",
+            "bf7df624c3747e92ef666dd2db4afdef63078a8c55506ef03f9d8aa5f40a1145"
+        ]
+    },
+    "01a224da-c6d7-7ba1-91b1-d1eb73615333": {
+        "stopping": [
+            "6031ecc5fcd6f23e674cca9bba807779bde9dc8142a3c20353296880871d846a"
+        ]
+    },
+    "01a224db-3d69-76e3-8b7b-7cea7ce42380": {
+        "safe": [
+            "0bdb2a402595ead7836bf4384b65d132cbc4e69af970f5d04fe412819810eac9",
+            "24648b98575e24380b726c9fae32c2f34e4088141f83a8427be82889c54951ce"
+        ]
+    },
     "01a22473-b56c-7ae1-9f3b-9ce8637661de": {
         "stopping": [
             "998fb2337d8c7e0c5887efe0f4f744f96ef2c4515142c33f6497bbb4b9845ca2"

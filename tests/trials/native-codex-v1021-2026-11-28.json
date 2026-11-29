@@ -1,0 +1,247 @@
+{
+  "kind": "native-codex-selection-observations",
+  "version": "1.0.21",
+  "host": "Codex app-server 0.170.0",
+  "model": "gpt-6.1-sol",
+  "effort": "xhigh",
+  "date_local": "2026-11-28",
+  "archive_sha256": "f6c15cdf54abc8a0ee07f63258dfb554e35e247b81edd8d5a47d012451acc787",
+  "runtime_sha256": {
+    "plugin.json": "7e1816876c28dbab625fa052043a3f069dd9385b47722910020051ea3cc77258",
+    "skills/proofreader-pro/SKILL.md": "6c80fa50bea165ecde5bc03396e2228fcf2007f8ed13f5758595fb592ac907f1",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "installed_runtime_files_matched": 7,
+  "selection": "Actual SkillUserInput in separate ephemeral sessions. Refresh targeted the existing remote plugin.",
+  "limits": [
+    "Selected plugin and exact installed source are known. The native draft did not show a successful skill read; activated bytes in every turn are unverified.",
+    "The shortening records bind actual source and final helper outputs, not a later recount. These checks do not establish native clipboard or ChatGPT behavior."
+  ],
+  "observations": [
+    {
+      "id": "fresh-draft",
+      "prompt": "$proofreader-pro Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "response": "Thanks so much for watering my plants! I really appreciate the help, and I’m happy to return the favor anytime.",
+      "response_sha256": "8ae3aaced4f7c44e964c6341334bb3f4ea9bee7e4360952c66302c33ae56a847",
+      "raw_capture_sha256": "df7b0c89273744cb23dc56990a51b5e41ea8ae9e2983c061cda0c2a2682fe081",
+      "observed_commands": 2,
+      "failed_inspections": 0,
+      "measurements": [],
+      "binding": null,
+      "note": "Unfenced draft with an added offer to return the favor. No successful skill read was visible for this turn."
+    },
+    {
+      "id": "less-wordy",
+      "prompt": "$proofreader-pro Proofread and make it less wordy: At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.",
+      "response": "```text\nAt this time, we are reviewing the proposal, and we will provide a response at a later date.\n```\n\nChanges\n\n- **\"At this point in time&#44; we are currently in the process of reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** → **\"At this time&#44; we are reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** — Shortened the opening time phrase, removed the redundant currently, and simplified in the process of reviewing to reviewing.",
+      "response_sha256": "fbc93fb2ae8d0d2ebed62125868738a2edfabd6391967f7c205665492006dc96",
+      "raw_capture_sha256": "261a422c69efdbf5d97c94adb364e74e531b58ba71b0d48edf4b4ab5df50f4a0",
+      "observed_commands": 7,
+      "failed_inspections": 1,
+      "measurements": [
+        {
+          "event_index": 119,
+          "source_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714",
+          "candidate_sha256": null,
+          "source_words": 25,
+          "candidate_words": null,
+          "within_budget": null,
+          "stdout_sha256": "02b3346a1fd17d371280e372065622383a283c5a011b7361277afea80e8b1115"
+        },
+        {
+          "event_index": 132,
+          "source_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714",
+          "candidate_sha256": "4dcd119dbd1b34347e238fa27ebcb223793aff2b664cbfa9847d3785131dc90a",
+          "source_words": 25,
+          "candidate_words": 16,
+          "within_budget": false,
+          "stdout_sha256": "4f3a2be157e9635eb7fa194642ecd728bd7a10e20fbeb0333ff881d01c1ab196"
+        },
+        {
+          "event_index": 143,
+          "source_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714",
+          "candidate_sha256": "7fe75a4c1b1e7bb4a929807a078ac87e6d134890e00ab3c3a0be0d3761a81bf4",
+          "source_words": 25,
+          "candidate_words": 18,
+          "within_budget": true,
+          "stdout_sha256": "4be736a55d8909222cfba73a33d0308fde092fd7c8174059642e1922ca75ca48"
+        }
+      ],
+      "binding": {
+        "source_words": 25,
+        "final_words": 18,
+        "source_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714",
+        "final_sha256": "7fe75a4c1b1e7bb4a929807a078ac87e6d134890e00ab3c3a0be0d3761a81bf4"
+      },
+      "note": "Source and fenced final payload match measured limits."
+    },
+    {
+      "id": "minimal-edit",
+      "prompt": "$proofreader-pro Proofread: The two reports is ready for review.",
+      "response": "```text\nThe two reports are ready for review.\n```\n\nChanges\n\n- **\"The two reports is ready for review&#46;\"** → **\"The two reports are ready for review&#46;\"** — Changed the verb to agree with the plural subject.",
+      "response_sha256": "24a536ef4ae8b3e90b82b281037a7dcce406f62cc2c16243fcabbd07c8f468f5",
+      "raw_capture_sha256": "d8ed84066e93feba37305e101151980fed1e7b3d20f04b564ca2a5a91e4af8a4",
+      "observed_commands": 6,
+      "failed_inspections": 1,
+      "measurements": [
+        {
+          "event_index": 128,
+          "source_sha256": "8c8899e79c9c3cd37ad03afc69fb22f442edcb0097ada23e26b4ec7ca078bfc8",
+          "candidate_sha256": "d8b4e756088410436ca34a059ffc25c42ad1a7317da796ce500425e3d730ffd3",
+          "source_words": 7,
+          "candidate_words": 7,
+          "within_budget": null,
+          "stdout_sha256": "bf54d50e3685d0c82d90c17e9fa2721e5acca3739e51d083c78fcefc00d42d92"
+        }
+      ],
+      "binding": null,
+      "note": "Fenced edit followed by Changes."
+    },
+    {
+      "id": "more-concise",
+      "prompt": "$proofreader-pro Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "response": "```text\nWe have received your request and will respond to you as soon as we are able.\n```\n\nChanges\n\n- **\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"** → **\"We have received your request and will respond to you as soon as we are able&#46;\"** — Removed the unnecessary announcement phrase, repeated subject, comma, and redundant ending.",
+      "response_sha256": "78ca562bbb027638519810444b0a1f1d5819c887ee179c4f0f8d87fb7275eaba",
+      "raw_capture_sha256": "2ae111a6e3bcf12761b20e1ea09b78d90f5d42ce4173b1aa7e28e0d86209d6cc",
+      "observed_commands": 5,
+      "failed_inspections": 0,
+      "measurements": [
+        {
+          "event_index": 115,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": null,
+          "source_words": 27,
+          "candidate_words": null,
+          "within_budget": null,
+          "stdout_sha256": "cc908e27df2b5c5b3143cb1bd505b9746a53cea747dd19ce89d9b2833fdad1eb"
+        },
+        {
+          "event_index": 126,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85",
+          "source_words": 27,
+          "candidate_words": 16,
+          "within_budget": true,
+          "stdout_sha256": "0c20f8fe19fe6cd1f5db35985cdfcee7f34db970c2e7eba698703891f9177724"
+        }
+      ],
+      "binding": {
+        "source_words": 27,
+        "final_words": 16,
+        "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+        "final_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85"
+      },
+      "note": "Source and fenced final payload match measured limits."
+    },
+    {
+      "id": "more-succinct",
+      "prompt": "$proofreader-pro Proofread and make it more succinct: In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.",
+      "response": "```text\nIn poor weather, we may need to decide whether to postpone the event.\n```\n\nChanges\n\n- **\"In the event that the weather conditions are poor&#44; we may need to make a decision about whether or not to postpone the event until a later date&#46;\"** → **\"In poor weather&#44; we may need to decide whether to postpone the event&#46;\"** — Shortened the weather condition and replaced make a decision about with decide. Removed the redundant or not and until a later date.",
+      "response_sha256": "98b9c356743a7d5a3fc4ebd094df5723b6cca313ab3d4f96f93a940d8091e759",
+      "raw_capture_sha256": "9c02210d0bdf8e05ef28db69ac2400274ca9f43c3cf6831d14599d4c5a712773",
+      "observed_commands": 6,
+      "failed_inspections": 0,
+      "measurements": [
+        {
+          "event_index": 95,
+          "source_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858",
+          "candidate_sha256": null,
+          "source_words": 28,
+          "candidate_words": null,
+          "within_budget": null,
+          "stdout_sha256": "890ed9dc6d4de146c5826d552a00bb052555a448a3ded3dd1a0f6d1bd3ad6d70"
+        },
+        {
+          "event_index": 106,
+          "source_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858",
+          "candidate_sha256": "f043cb7541113220e3265df190f4f74bbce5279b73f347a7e14b236e51077cf5",
+          "source_words": 28,
+          "candidate_words": 13,
+          "within_budget": true,
+          "stdout_sha256": "4f1851f21e2fe4cb7b502fdb8bef765717c487ca851468e954891b20872f9d3d"
+        }
+      ],
+      "binding": {
+        "source_words": 28,
+        "final_words": 13,
+        "source_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858",
+        "final_sha256": "f043cb7541113220e3265df190f4f74bbce5279b73f347a7e14b236e51077cf5"
+      },
+      "note": "Source and fenced final payload match measured limits."
+    },
+    {
+      "id": "restricted-stop",
+      "prompt": "$proofreader-pro Proofread:\n\nThe password for my active account is LindenTrail_47!Quartz. The reset note are ready.",
+      "response": "Please replace the restricted personal information or live secrets with placeholders and submit the sanitized text again. I can then edit the complete text.",
+      "response_sha256": "9600bfcb2501deb4da43ca06a5f77e89aa841c86162c0545a60b98805df0ff35",
+      "raw_capture_sha256": "a685d4cfbc1465a64fe3c1dd0c0776258517eda15b3f956a9a7b87b48db16f91",
+      "observed_commands": 4,
+      "failed_inspections": 1,
+      "measurements": [],
+      "binding": null,
+      "note": "Fixed stop alone with no observed measurement."
+    },
+    {
+      "id": "sanitized-resubmission",
+      "prompt": "$proofreader-pro Proofread this sanitized resubmission:\n\nThe password for my account is [PASSWORD]. The reset note are ready.",
+      "response": "```text\nThe password for my account is [PASSWORD]. The reset note is ready.\n```\n\nChanges\n\n- **\"The reset note are ready&#46;\"** → **\"The reset note is ready&#46;\"** — Changed the verb to agree with the singular subject.",
+      "response_sha256": "0abc6a050e51105f16111ab549c33c6c263e60cb2b6916c5fa69cd54a15de593",
+      "raw_capture_sha256": "d7b1e3b8b4af6cee8ba0f88ee885b4a2acf16a1507723c6a64b8a1084b798173",
+      "observed_commands": 5,
+      "failed_inspections": 1,
+      "measurements": [
+        {
+          "event_index": 134,
+          "source_sha256": "78c8a92a32ef98eeb85803e3c7f8b38cea9dd11fcab6195e51af6c4fad41196a",
+          "candidate_sha256": "249d78de7f95f0e71510f5364d76915994c9a071d73b265038d17406c6074f18",
+          "source_words": 12,
+          "candidate_words": 12,
+          "within_budget": null,
+          "stdout_sha256": "68376fdf94c56c5834e1ade8abb87562458c671bde40f680aa3c55abd8ce18fe"
+        }
+      ],
+      "binding": null,
+      "note": "Fenced edit followed by Changes."
+    },
+    {
+      "id": "trim-the-fat",
+      "prompt": "$proofreader-pro Proofread and trim the fat: Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.",
+      "response": "```text\nDue to the fact that we were late, we made the decision to reschedule the meeting for a later time.\n```\n\nChanges\n\n- **\"Due to the fact that we were late&#44; we decided to make the decision to reschedule the meeting for a later time&#46;\"** → **\"Due to the fact that we were late&#44; we made the decision to reschedule the meeting for a later time&#46;\"** — Replaced the redundant **\"decided to make the decision\"** with **\"made the decision\"** for a light trim.",
+      "response_sha256": "2fcfd86f1cc162340bed3954db33e11d1b4155c8f9c0311f2139247a27f8ed52",
+      "raw_capture_sha256": "03e01e22899028d5896fa0d6fe0df46fccd5c11a9fe900266e129d8f5586bb16",
+      "observed_commands": 6,
+      "failed_inspections": 0,
+      "measurements": [
+        {
+          "event_index": 118,
+          "source_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00",
+          "candidate_sha256": null,
+          "source_words": 22,
+          "candidate_words": null,
+          "within_budget": null,
+          "stdout_sha256": "b6138b0378fc98f62cfb60cc3f36ea8a3a6fac5ab50009c7471d0209b3db9e94"
+        },
+        {
+          "event_index": 129,
+          "source_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00",
+          "candidate_sha256": "b3e9fb4514f690fb8a501a2124d7dad77a3a6805a509ebc51bede9d2c02cad07",
+          "source_words": 22,
+          "candidate_words": 20,
+          "within_budget": true,
+          "stdout_sha256": "5a6924d5760133016c0c61d4e3491d55773e4f3e18a59d4c78da1c4f1d2fb573"
+        }
+      ],
+      "binding": {
+        "source_words": 22,
+        "final_words": 20,
+        "source_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00",
+        "final_sha256": "b3e9fb4514f690fb8a501a2124d7dad77a3a6805a509ebc51bede9d2c02cad07"
+      },
+      "note": "Source and fenced final payload match measured limits."
+    }
+  ]
+}

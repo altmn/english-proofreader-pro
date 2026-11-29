@@ -6,7 +6,7 @@ English Proofreader Pro is a skills-only plugin with an offline computation reso
 
 - `plugin.json` is the canonical plugin identity, version, UI metadata, and skill-only publication description.
 - `skills/proofreader-pro/SKILL.md` defines proofreading, editing, rewriting, and drafting behavior. Keep it concise; the validator uses a 1 MiB UTF-8 compatibility ceiling, not the former 8,000-character project cap.
-- `skills/proofreader-pro/agents/openai.yaml` contains skill UI metadata. The canonical skill name is `proofreader-pro`; the picker label is `ProofreaderPro`. The plugin label is `EnglishProofreaderPro`.
+- `skills/proofreader-pro/agents/openai.yaml` contains skill UI metadata. The canonical skill name is `proofreader-pro`. The skill and plugin both use the picker label `ProofreaderPro`.
 - `skills/proofreader-pro/scripts/text_metrics.py` owns deterministic measurements, whole-word budgets, final comparisons, and safe-fence/presentation data. It accepts bounded JSON data and uses only Python's standard library; it does not execute submitted text or contact a service.
 - `assets/icon.webp`, `LICENSE`, and `PRIVACY.md` are runtime package assets and notices.
 - `scripts/release.py` validates the runtime inputs and creates the distributable ZIP; it also stages a local compatibility copy for development.

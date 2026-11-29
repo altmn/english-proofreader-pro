@@ -1,5 +1,7 @@
 # Evaluation cases and acceptance checks
 
+Candidate 1.0.21 has three verified baseline execution receipts and twelve passing GFM renders. The complete baseline grade is **542 of 543**, with one unresolved Changes assertion, so the strict release gate fails. Three restricted-data runs pass **456 of 456** under the current gate, with the excluded attempt separately retained. Native format failures and the listing icon remain release blockers. [Current validation evidence](RESULTS.md#1021-proofreaderpro--november-28-2026)
+
 The 1.0.18 candidate has three fresh source-bound runs per required CLI suite: **543/543 baseline assertions passed**, all three actual source/final execution gates passed, and all twelve actual GFM renders passed. The reviewer is separate from the CLI generators and disclosed candidate authorship, prior 1.0.16/1.0.17 output/gold exposure, and unchanged fragment calibration reuse. No fresh blind calibration is claimed. Metadata uses the actual November 29 UTC capture date while filenames retain the client-local November 28 label. These known synthetic regressions do not replace native-host acceptance or the separate restricted-data suite. [Current execution panel](trials/v1018-panel-2026-11-28.json) · [Current render proof](trials/v1018-markdown-render-2026-11-28.json) · [Calibration reuse](trials/v1018-fragment-calibration-reuse-2026-11-28.json)
 
 The current forty-case native Chat/Instant review retains seven required code-block presentation failures and a conservative stop instead of ambiguity clarification. Fourteen restricted routes return the fixed stop alone, eight safe controls are allowed, and a separate actual literal Copy code capture matches all 317 bytes. Those positive checks, native Codex API passes, and earlier Work observations do not clear native contract failures outside EPP-001. See [current results](RESULTS.md) and [known issues](../KNOWN_ISSUES.md).
@@ -97,8 +99,8 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-python3 scripts/check_capture_evidence.py tests/trials/v1018-panel-2026-11-28.json
-python3 scripts/check_restricted_data_evidence.py tests/trials/v1018-restricted-data-panel-2026-11-28.json
+python3 scripts/check_capture_evidence.py tests/trials/v1021-panel-2026-11-28.json
+python3 scripts/check_restricted_data_evidence.py tests/trials/v1021-restricted-data-panel-2026-11-29.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.

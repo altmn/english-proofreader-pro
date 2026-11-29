@@ -24,7 +24,7 @@ Once installed, select the skill at the beginning of **each message** you want i
 Choose the matching menu entry rather than just typing its name. If it does not appear, start with [setup help](#get-started).
 | Where you are writing | How to select it |
 | --- | --- |
-| ChatGPT in your browser, or the **ChatGPT tab** in the desktop app | Type `@` and choose the available **EnglishProofreaderPro** plugin or **ProofreaderPro** skill entry. |
+| ChatGPT in your browser, or the **ChatGPT tab** in the desktop app | Type `@` and choose **ProofreaderPro**. |
 | The **Codex tab**, Codex app, or Codex CLI | Include `$proofreader-pro`, or choose **ProofreaderPro** in the skill picker (`/skills` in the CLI). |
 
 ### Proofreading prompt examples
@@ -32,7 +32,7 @@ Choose the matching menu entry rather than just typing its name. If it does not 
 **In ChatGPT web or desktop app:** select the entry through `@`, type `Proofread:`, then paste the text to proofread. For example:
 
 ```text
-@EnglishProofreaderPro Proofread:
+@ProofreaderPro Proofread:
 
 Hi Morgan,
 
@@ -71,7 +71,7 @@ Jennifer
 
 An example of a ChatGPT prompt to make the message sound official:
 ```text
-@EnglishProofreaderPro
+@ProofreaderPro
 
 Make this message sound more official while keeping the meaning and a friendly tone:
 

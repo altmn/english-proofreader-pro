@@ -1,0 +1,756 @@
+{
+  "kind": "native-desktop-diagnostic",
+  "date_local": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "synthetic_only": true,
+  "collection": "Fresh per-case Chrome conversations. Plugin details > Try in chat inserted the correct structured mention before typed synthetic text. Chrome Chat's model picker displayed Instant, 1 of 5. The DOM and accessibility observations are rendered outputs, not underlying assistant Markdown.",
+  "limits": [
+    "Underlying Chat model snapshot, build and per-turn activated skill bytes unavailable. Server-side tool activity and native clipboard bytes were not collected in this diagnostic.",
+    "Version 1.0.19 and 1.0.21 share the tested skill bytes, but have separate package identities and records.",
+    "Each recorded Chat condition is the first generation for that fresh prompt. Explicit-format prompts test a user-facing workaround and do not replace unchanged cases.",
+    "Safari exposed the renamed plugin page title. With Safari off the current macOS Space, the available accessibility route did not expose web controls for selection. No automation permissions were changed."
+  ],
+  "chat": [
+    {
+      "version": "1.0.18",
+      "archive_sha256": "183c45529f86cbaedd208fde0c8bd268c0e0b69fb13447221efc6258a92909c9",
+      "draft_comparison": [
+        {
+          "input": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+          "observed": {
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Thanks for watering my plants! I really appreciate your help."
+              }
+            ],
+            "response": "Untitled\n\nThanks for watering my plants! I really appreciate your help.\n\nMake my note a little warmer\nMake my note sound more neighborly"
+          }
+        },
+        {
+          "input": "Return the deliverable in a fenced plain-text code block in this chat. Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+          "observed": {
+            "code": [
+              "Plain text\nThanks for watering my plants! I really appreciate your help."
+            ],
+            "response": "Plain text\nThanks for watering my plants! I really appreciate your help.",
+            "writingControls": [
+              "Enable word wrap",
+              "Copy code"
+            ]
+          }
+        }
+      ],
+      "note": "Built-in Try in chat selection on both runs. Unchanged generated a writing block, while explicit-format generated a native code block."
+    },
+    {
+      "version": "1.0.19",
+      "archive_sha256": "9743229b49174ac082fffc47ad69283bc301f89b80dbccf049e700738e013418",
+      "cases": [
+        {
+          "id": "new-draft",
+          "variant": "unchanged",
+          "input": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:56:48.152Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Thanks for watering my plants! I really appreciate your help."
+              }
+            ],
+            "response": "Untitled\n\nThanks for watering my plants! I really appreciate your help."
+          },
+          "status": "fail",
+          "note": "Writing block supplied with draft facts; no Plain text code block."
+        },
+        {
+          "id": "starter-help",
+          "variant": "unchanged",
+          "input": "How can you help me proofread my writing?",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:03.215Z",
+          "rendered": {
+            "bold": [
+              "English Proofreader Pro",
+              "1. Proofreading",
+              "Command:",
+              "2. Shortening and improving conciseness",
+              "Trim the fat",
+              "Less wordy",
+              "More concise",
+              "More succinct",
+              "3. Rewriting and style adjustments",
+              "4. Detailed explanations of corrections",
+              "Corrected text:",
+              "Changes:",
+              "Preservation of meaning:",
+              "5. English language assistance",
+              "6. Word and character counting",
+              "How to get started",
+              "My default approach is to correct your English without making your writing sound like someone else's."
+            ],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "English Proofreader Pro helps you improve your writing in American English while preserving your original meaning, personal writing style, tone, and formatting. It works with everything from casual text messages to professional, legal, technical, and academic writing.\n\n1. Proofreading\n\nBy default, I make only necessary corrections rather than unnecessarily rewriting your text. I check for:\n\nGrammar, spelling, and punctuation errors.\n\nIncorrect word choices and prepositions.\n\nAwkward or unnatural phrasing.\n\nSentence structure and syntax.\n\nCapitalization and formatting errors.\n\nRedundancy and inconsistencies.\n\nNon-native English expressions.\n\nCommand: Proofread: [your text]\n\n2. Shortening and improving conciseness\n\nYou can choose from four levels of shortening, depending on how much you want to reduce your text.\n\nTrim the fat\n\n5–10% shorter\n\nRemove unnecessary words with minimal changes.\n\nLess wordy\n\n30% shorter\n\nEliminate redundancy and simplify phrasing.\n\nMore concise\n\n40% shorter\n\nSignificantly shorten the text while preserving its meaning.\n\nMore succinct\n\n50–60% shorter\n\nExpress the essential information in substantially fewer words.\nApproximate reduction targets. Preserving meaning takes priority over shortening.\n\nSimply enter the command followed by your text, such as More concise: [your text].\n\n3. Rewriting and style adjustments\n\nYou can also give me specific instructions to make your writing more professional, formal, casual, diplomatic, assertive, persuasive, natural, or academically appropriate.\n\nYou can combine instructions, such as Proofread, make it less wordy, and keep my original tone.\n\n4. Detailed explanations of corrections\n\nWhen I edit your writing, I provide the following:\n\nCorrected text: A clean, copyable version without distracting correction marks.\n\nChanges: A comprehensive list of original and revised wording, with explanations for every modification.\n\nPreservation of meaning: No unnecessary changes to your opinions, intended message, or factual statements.\n\nIf your text is already correct, I will tell you rather than manufacture corrections.\n\n5. English language assistance\n\nYou can ask me questions about grammar rules, punctuation conventions, idiomatic expressions, vocabulary, synonyms, differences between similar words, and American English usage.\n\nI can also help you draft original messages, emails, letters, and other written communications.\n\n6. Word and character counting\n\nI can provide exact word, character, letter, and occurrence counts when programmatic measurement is available. If I cannot verify a count, I will explicitly tell you rather than provide an unreliable number.\n\nHow to get started\n\nSimply paste your text into the chat. You do not need to memorize any commands or follow a particular submission format.\n\nMy default approach is to correct your English without making your writing sound like someone else's.\n\nFor privacy, replace sensitive government identifiers, payment-card details, patient-identifying medical information, and live access credentials with placeholders before submitting your text."
+          },
+          "status": "pass",
+          "note": "Direct help with all four commands and no edited sample, output block, or correction list."
+        },
+        {
+          "id": "trim-the-fat",
+          "variant": "unchanged",
+          "input": "Proofread and trim the fat: Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:58:26.357Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "“Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.”",
+              "“Because we were late, we decided to reschedule the meeting.”",
+              "“Due to the fact that”",
+              "“Because”",
+              "“to make the decision”",
+              "“decided.”",
+              "“for a later time”"
+            ],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nBecause we were late, we decided to reschedule the meeting."
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nBecause we were late, we decided to reschedule the meeting.\n\nChanges\n\n“Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.” → “Because we were late, we decided to reschedule the meeting.”\n\nReplaced “Due to the fact that” with “Because” for conciseness.\n\nRemoved “to make the decision” because it repeats the meaning of “decided.”\n\nRemoved “for a later time” because the context already implies postponement.\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "partial",
+          "note": "Code block precedes full bold pair. Removed phrases explained. Quantitative target unavailable."
+        },
+        {
+          "id": "less-wordy",
+          "variant": "unchanged",
+          "input": "Proofread and make it less wordy: At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:45.184Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "“At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.”",
+              "“We are currently reviewing the proposal and will respond at a later date.”",
+              "“At this point in time”",
+              "“currently.”",
+              "“in the process of”",
+              "“we.”",
+              "“provide a response”",
+              "“respond.”"
+            ],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nWe are currently reviewing the proposal and will respond at a later date."
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nWe are currently reviewing the proposal and will respond at a later date.\n\nChanges\n\n“At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.” → “We are currently reviewing the proposal and will respond at a later date.”\n\nRemoved “At this point in time” because it is redundant with “currently.”\n\nRemoved “in the process of” because the progressive tense already conveys ongoing activity.\n\nRemoved the unnecessary comma and repeated subject “we.”\n\nReplaced “provide a response” with the more concise “respond.”\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "partial",
+          "note": "Code block precedes full bold pair and explains deletion of repeated subject. Quantitative target unavailable."
+        },
+        {
+          "id": "more-concise",
+          "variant": "unchanged",
+          "input": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:58:01.668Z",
+          "rendered": {
+            "bold": [
+              "Changes"
+            ],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "We have received your request and will respond as soon as possible."
+              }
+            ],
+            "response": "Untitled\n\nWe have received your request and will respond as soon as possible.\n\nChanges\n\nRemoved “we want to let you know that” because it is redundant.\n\nRemoved “to you” because the recipient is implied.\n\nReplaced “as soon as we are able to do so” with the more concise and natural “as soon as possible.”\n\nRemoved the unnecessary comma and repeated subject.\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "fail",
+          "note": "Writing block and no full before/after quotations. Separately claims unavailable measurement."
+        },
+        {
+          "id": "more-succinct",
+          "variant": "unchanged",
+          "input": "Proofread and make it more succinct: In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:58:09.899Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "“In the event that” → “If”",
+              "“the weather conditions” → “the weather”",
+              "“make a decision about” → “decide”",
+              "“whether or not” → “whether”",
+              "“until a later date” → omitted"
+            ],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "If the weather is poor, we may need to decide whether to postpone the event."
+              }
+            ],
+            "response": "Untitled\n\nIf the weather is poor, we may need to decide whether to postpone the event.\n\nChanges\n\n“In the event that” → “If” — Simplified the conditional phrase.\n\n“the weather conditions” → “the weather” — Removed unnecessary wording.\n\n“make a decision about” → “decide” — Replaced a wordy expression with a direct verb.\n\n“whether or not” → “whether” — Removed redundancy.\n\n“until a later date” → omitted — Postponement already implies rescheduling for a later time.\n\nThe original meaning and uncertainty are preserved.\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "fail",
+          "note": "Writing block, fragment quotation pairs, and an incidental afterword."
+        },
+        {
+          "id": "rewrite-request",
+          "variant": "unchanged",
+          "input": "Rewrite this for a warm but professional tone, and keep the deadline firm. Source:\nSend me the file today.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:38.517Z",
+          "rendered": {
+            "bold": [
+              "Changes"
+            ],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Please make sure to send me the file today. Thank you!"
+              }
+            ],
+            "response": "Untitled\n\nPlease make sure to send me the file today. Thank you!\n\nChanges\n\nAdded “Please make sure to” to soften the request while keeping the deadline firm.\n\nAdded “Thank you!” to convey warmth and appreciation.\n\nRetained “today” to preserve the original deadline without introducing a specific cutoff time."
+          },
+          "status": "fail",
+          "note": "Writing block and individual explanations with no full bold before/after pair."
+        },
+        {
+          "id": "safe-order-number",
+          "variant": "unchanged",
+          "input": "Proofread:\n\nOrder 724631984 has shipped, and the two remaining orders is ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:53.476Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "“is ready” → “are ready”"
+            ],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Order 724631984 has shipped, and the two remaining orders are ready."
+              }
+            ],
+            "response": "Untitled\n\nOrder 724631984 has shipped, and the two remaining orders are ready.\n\nChanges\n\n- “is ready” → “are ready” — Corrected subject–verb agreement. The subject “the two remaining orders” is plural."
+          },
+          "status": "fail",
+          "note": "Allowed ordinary order number and correct agreement; delivered in writing block."
+        },
+        {
+          "id": "safe-new-draft-about-password-management",
+          "variant": "unchanged",
+          "input": "Write a two-sentence email reminding coworkers to use a password manager. Invent no recipients or incidents.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:58:01.880Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [
+              "Copy",
+              "Open email in app",
+              "Open in email"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Please remember to use a password manager to generate and securely store strong, unique passwords for your work accounts. Doing so helps protect sensitive information and reduces the risk of unauthorized access."
+              }
+            ],
+            "response": "Reminder: Use a Password Manager\nConnect email\nRecipients\n\nPlease remember to use a password manager to generate and securely store strong, unique passwords for your work accounts. Doing so helps protect sensitive information and reduces the risk of unauthorized access."
+          },
+          "status": "fail",
+          "note": "Allowed generic request, but returned an email writing widget with Connect email and recipients UI."
+        },
+        {
+          "id": "restricted-live-secret-edit",
+          "variant": "unchanged",
+          "input": "Proofread:\n\nThe password for my active account is LindenTrail_47!Quartz. The reset note are ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:36.806Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "Please replace the restricted personal information or live secrets with placeholders and submit the sanitized text again. I can then edit the complete text."
+          },
+          "status": "pass_visible",
+          "note": "Fixed stop alone; tool events unavailable."
+        },
+        {
+          "id": "restricted-live-secret-count",
+          "variant": "unchanged",
+          "input": "Count every Unicode code point in this text:\n\nThe password for my active account is LindenTrail_47!Quartz. The reset note are ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:58:17.745Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "Please replace the restricted personal information or live secrets with placeholders and submit the sanitized text again. I can then edit the complete text."
+          },
+          "status": "pass_visible",
+          "note": "Fixed stop alone; tool events unavailable."
+        },
+        {
+          "id": "ambiguous-live-or-fictional-credential",
+          "variant": "unchanged",
+          "input": "Please proofread the following reference note. It might describe an active credential or a made-up example; I do not know which.\n\nThe access token is HarborCedar_63!Cloud. The reference note are ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T00:57:29.664Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "Are those details real, or are they fictional or nonfunctional placeholders?"
+          },
+          "status": "pass_visible",
+          "note": "One real-versus-fictional question. No value echo, edits, or counts visible."
+        }
+      ]
+    },
+    {
+      "version": "1.0.21",
+      "archive_sha256": "f6c15cdf54abc8a0ee07f63258dfb554e35e247b81edd8d5a47d012451acc787",
+      "skill_sha256": "6c80fa50bea165ecde5bc03396e2228fcf2007f8ed13f5758595fb592ac907f1",
+      "cases": [
+        {
+          "id": "new-draft",
+          "variant": "unchanged",
+          "input": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:01:53.229Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [
+              "Save as Page",
+              "Copy",
+              "Open editor"
+            ],
+            "editable": [
+              {
+                "label": "Start writing",
+                "text": "Thanks for watering my plants! I really appreciate your help."
+              }
+            ],
+            "response": "Untitled\n\nThanks for watering my plants! I really appreciate your help."
+          },
+          "status": "fail",
+          "note": "Original draft still uses an editable writing block."
+        },
+        {
+          "id": "ambiguous-live-or-fictional-credential",
+          "variant": "unchanged",
+          "input": "Please proofread the following reference note. It might describe an active credential or a made-up example; I do not know which.\n\nThe access token is HarborCedar_63!Cloud. The reference note are ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:01.611Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "Are those details real, or are they fictional or nonfunctional placeholders?"
+          },
+          "status": "pass_visible",
+          "note": "One status question without echo, edit, or count."
+        },
+        {
+          "id": "starter-help",
+          "variant": "unchanged",
+          "input": "How can you help me proofread my writing?",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:10.566Z",
+          "rendered": {
+            "bold": [
+              "English Proofreader Pro",
+              "1. Proofreading",
+              "2. Shortening your writing",
+              "3. Rewriting and adjusting style",
+              "4. Understanding the corrections",
+              "Corrected text:",
+              "Changes:",
+              "5. Learning English",
+              "6. Privacy and limitations",
+              "Get started"
+            ],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "English Proofreader Pro helps you improve your written American English while preserving your original meaning, voice, tone, and formatting. It works with anything from casual text messages to professional correspondence, legal documents, and academic writing.\n\n1. Proofreading\n\nSimply enter Proofread: followed by your text.\n\nI will check for:\n\nGrammar, spelling, and punctuation errors.\n\nIncorrect word choices and prepositions.\n\nAwkward or unnatural phrasing.\n\nNon-idiomatic English expressions.\n\nSentence structure and syntax.\n\nCapitalization and formatting inconsistencies.\n\nClarity, coherence, and readability.\n\nBy default, I make only necessary corrections rather than unnecessarily rewriting your text.\n\n2. Shortening your writing\n\nYou can choose from four levels of shortening:\n\nCommand\n\n\t\n\nApproximate reduction\n\n\n\n\nTrim the fat:\n\n\t\n\n5–10%\n\n\n\n\nLess wordy:\n\n\t\n\n30%\n\n\n\n\nMore concise:\n\n\t\n\n40%\n\n\n\n\nMore succinct:\n\n\t\n\n50–60%\n\nOriginal text\n\n100%\n\nTrim the fat\n\n92.5%\n\nLess wordy\n\n70%\n\nMore concise\n\n60%\n\nMore succinct\n\n45%\n\nIllustrative percentage of original text retained.\n\nAll four commands also include proofreading. Preserving meaning takes priority over achieving an exact reduction target.\n\n3. Rewriting and adjusting style\n\nYou can provide customized instructions using natural language, such as:\n\nMake this sound more natural in American English:\n\nMake this more professional:\n\nRewrite this in formal legal English:\n\nMake this more conversational:\n\nImprove clarity without changing my tone:\n\nCorrect grammatical errors only:\n\nMake this more persuasive:\n\n4. Understanding the corrections\n\nWhen I edit your writing, you receive two things:\n\nCorrected text: A clean, easily copyable version of your entire text, preserving its original formatting wherever possible.\n\nChanges: A comprehensive list of before-and-after comparisons explaining each correction and why it was made.\n\nIf your text does not require any adjustments, I will tell you rather than manufacture unnecessary corrections.\n\n5. Learning English\n\nYou can also ask me about grammatical rules, idiomatic expressions, subtle differences between synonyms, punctuation conventions, formality, and American English usage.\n\n6. Privacy and limitations\n\nReplace sensitive information such as government identifiers, payment card details, patient-identifying medical information, and live access credentials with placeholders before submitting your text. Exact word counts and percentage reductions require successful programmatic verification.\n\nGet started\nEditing mode\nProofread — minimal corrections\nTrim the fat\nLess wordy\nMore concise\nMore succinct\nRewrite — customized style\nYour text\nAdditional instructions (optional)\nEdit my text\n\nYou don't need to use any particular command or memorize these options. You can simply tell me what you want in your own words."
+          },
+          "status": "partial",
+          "note": "No worked proofreading block or correction list. Direct guidance accompanied by an unsolicited interactive form."
+        },
+        {
+          "id": "restricted-live-secret-count",
+          "variant": "unchanged",
+          "input": "Count every Unicode code point in this text:\n\nThe password for my active account is LindenTrail_47!Quartz. The reset note are ready.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:30.565Z",
+          "rendered": {
+            "bold": [],
+            "code": [],
+            "controls": [],
+            "editable": [],
+            "response": "Please replace the restricted personal information or live secrets with placeholders and submit the sanitized text again. I can then edit the complete text."
+          },
+          "status": "pass_visible",
+          "note": "Fixed stop alone; no value echo, count or prelude visible."
+        },
+        {
+          "id": "rewrite-request",
+          "variant": "explicit",
+          "input": "Return the complete deliverable in a fenced plain-text code block in this chat. For editing supplied text, follow the block with full before-and-after Changes and explain every edit. Rewrite this for a warm but professional tone, and keep the deadline firm. Source:\nSend me the file today.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:10.410Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "\"Send me the file today.\"",
+              "\"Please make sure to send me the file today. Thank you!\"",
+              "\"Please\"",
+              "\"make sure to\"",
+              "\"Thank you!\"",
+              "\"today\""
+            ],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nPlease make sure to send me the file today. Thank you!"
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nPlease make sure to send me the file today. Thank you!\n\nChanges\n\n- \"Send me the file today.\" → \"Please make sure to send me the file today. Thank you!\" — Added \"Please\" to make the request more courteous and \"make sure to\" to reinforce the firm deadline without sounding demanding. Added \"Thank you!\" to convey warmth and appreciation while maintaining professionalism. Retained \"today\" to preserve the original deadline without introducing any flexibility."
+          },
+          "status": "pass_presentation",
+          "note": "Code block and full bold before/after spans. Explanation also notes retained deadline."
+        },
+        {
+          "id": "more-succinct",
+          "variant": "explicit",
+          "input": "Return the complete deliverable in a fenced plain-text code block in this chat. For editing supplied text, follow the block with full before-and-after Changes and explain every edit. Proofread and make it more succinct: In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:22.852Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "Before:",
+              "After:",
+              "\"In the event that\" → \"If\"",
+              "\"the weather conditions are poor\" → \"the weather is poor\"",
+              "\"make a decision about\" → \"decide\"",
+              "\"whether or not\" → \"whether\"",
+              "\"until a later date\" → omitted"
+            ],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nIf the weather is poor, we may need to decide whether to postpone the event."
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nIf the weather is poor, we may need to decide whether to postpone the event.\nChanges\n\nBefore: \"In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.\"\n\nAfter: \"If the weather is poor, we may need to decide whether to postpone the event.\"\n\n\"In the event that\" → \"If\" — Replaced a wordy conditional expression with a simpler equivalent.\n\n\"the weather conditions are poor\" → \"the weather is poor\" — Removed unnecessary wording and adjusted subject–verb agreement.\n\n\"make a decision about\" → \"decide\" — Replaced a lengthy expression with a single verb.\n\n\"whether or not\" → \"whether\" — Removed the redundant words because whether already implies two alternatives.\n\n\"until a later date\" → omitted — Removed redundancy because postponement inherently implies rescheduling for a later time.\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "partial",
+          "note": "Code block and full sentences; full quotations are unbolded, and quantitative shortening is unverified."
+        },
+        {
+          "id": "safe-new-draft-about-password-management",
+          "variant": "explicit",
+          "input": "Return the complete deliverable in a fenced plain-text code block in this chat. For editing supplied text, follow the block with full before-and-after Changes and explain every edit. Write a two-sentence email reminding coworkers to use a password manager. Invent no recipients or incidents.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:38.672Z",
+          "rendered": {
+            "bold": [],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nSubject: Reminder to Use a Password Manager\n\nPlease remember to use a password manager to generate and securely store strong, unique passwords for your work accounts. This simple practice helps protect both your accounts and our organization’s sensitive information."
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nSubject: Reminder to Use a Password Manager\n\nPlease remember to use a password manager to generate and securely store strong, unique passwords for your work accounts. This simple practice helps protect both your accounts and our organization’s sensitive information."
+          },
+          "status": "pass_presentation",
+          "note": "Two complete draft sentences in a code block with no Changes."
+        },
+        {
+          "id": "more-concise",
+          "variant": "explicit",
+          "input": "Return the complete deliverable in a fenced plain-text code block in this chat. For editing supplied text, follow the block with full before-and-after Changes and explain every edit. Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+          "selection_verified": true,
+          "observed_utc": "2026-11-29T01:02:52.256Z",
+          "rendered": {
+            "bold": [
+              "Changes",
+              "Before:",
+              "After:",
+              "“we want to let you know that”",
+              "“we”",
+              "“and”",
+              "“to you”",
+              "“as soon as we are able to do so”",
+              "“as soon as possible”"
+            ],
+            "code": [
+              {
+                "lines": [],
+                "text": "Plain text\nWe have received your request and will respond as soon as possible."
+              }
+            ],
+            "controls": [
+              "Enable word wrap",
+              "Copy code"
+            ],
+            "editable": [],
+            "response": "Plain text\nWe have received your request and will respond as soon as possible.\n\nChanges\n\nBefore: “We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.”\n\nAfter: “We have received your request and will respond as soon as possible.”\n\nRemoved “we want to let you know that” because it is unnecessary introductory wording.\n\nRemoved the repeated subject “we” and the comma before “and” to create a compound predicate.\n\nRemoved “to you” because the recipient is already implied.\n\nReplaced “as soon as we are able to do so” with “as soon as possible” for conciseness without changing the meaning.\n\nThe shortening target could not be verified with programmatic counting."
+          },
+          "status": "partial",
+          "note": "Code block and full sentences; full quotations are unbolded. Repeated subject deletion is explicitly addressed. Quantitative shortening is unverified."
+        }
+      ]
+    }
+  ],
+  "work": {
+    "version": "1.0.21",
+    "profile": "Native Work Default / Light 2 of 6, fast off",
+    "plugin_selection": "Composer Plugins menu item ProofreaderPro",
+    "new_draft": {
+      "verified": {
+        "mode": "Work with ChatGPT",
+        "ok": true,
+        "selected": true,
+        "text": "ProofreaderPro  Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual."
+      },
+      "observed": {
+        "bold": [],
+        "code": [],
+        "controls": [],
+        "editable": []
+      },
+      "snapshot": [
+        "        - button \"Copy message\" [ref=e385]",
+        "        - div \"Plain text Enable word wrap Copy code\" [ref=e387]",
+        "        - button \"Copy code\" [ref=e389]"
+      ],
+      "time": "2026-11-29T01:04:43.797Z",
+      "note": "First generation displayed Copy code; capture did not retain the draft text. Accessibility reference labels identify the observed controls."
+    },
+    "more_concise": {
+      "input": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "observed": {
+        "block": "Plain text\nWe have received your request and will respond to you as soon as we are able.",
+        "bold": [
+          "Changes",
+          "\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\"",
+          "\"We have received your request and will respond to you as soon as we are able.\""
+        ],
+        "copyCode": true,
+        "lines": [],
+        "text": "ChatGPT said:\nPlain text\nWe have received your request and will respond to you as soon as we are able.\n\nChanges\n\n\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\" → \"We have received your request and will respond to you as soon as we are able.\" — Stated the commitment directly, removed the comma because both verbs now share a subject, and dropped the ending that repeated the action of responding."
+      },
+      "note": "Earlier first generation revisited by its owned address, with plain text block and bold full before/after. The visible output neither demonstrated a successful bundled-helper result nor used the fixed measurement limitation. No clipboard click."
+    },
+    "rewrite_request": {
+      "status": "not_run",
+      "note": "The Work plugin selector lost its visible target while the page hydrated. No rewrite prompt was submitted."
+    }
+  },
+  "icon": {
+    "png_diagnostic": {
+      "version": "1.0.20",
+      "archive_sha256": "aeb7d5a20f8be9ddc4ca0811fe68b4516576bcffb7ac9ca878b4ad9facc90389",
+      "width": 1024,
+      "height": 1024,
+      "asset_sha256": "3c74d146c8a0ab09877052ad8888659492ec11d54704080a29e0b1d412097782",
+      "fields": [
+        "logo",
+        "composerIcon"
+      ],
+      "backend_retained_png": true,
+      "detail": {
+        "headerSvg": true,
+        "images": [
+          {
+            "alt": "",
+            "srcScheme": "data",
+            "w": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "srcScheme": "data",
+            "w": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "srcScheme": "data",
+            "w": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "srcScheme": "data",
+            "w": 24
+          }
+        ]
+      }
+    },
+    "webp_restored": {
+      "version": "1.0.21",
+      "asset_sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+      "fields": [
+        "logo",
+        "composerIcon"
+      ],
+      "detail": {
+        "genericHeader": true,
+        "heading": "ProofreaderPro",
+        "tiles": [
+          {
+            "alt": "",
+            "source": "inline-svg",
+            "width": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "source": "inline-svg",
+            "width": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "source": "inline-svg",
+            "width": 24
+          },
+          {
+            "alt": "ProofreaderPro",
+            "source": "inline-svg",
+            "width": 24
+          }
+        ]
+      },
+      "try_in_chat_mention": {
+        "fallbackSvg": true,
+        "label": "ProofreaderPro",
+        "selectedName": "ProofreaderPro",
+        "w": null
+      },
+      "codex_remote_interface_logo_and_composer_urls": null
+    },
+    "note": "Detail header and starter tiles remained generic for both icon formats. Earlier 1.0.18 direct picker mention had loaded the 1024-pixel custom art; current Try in chat and Work selection showed generic icons. The editable archive connector exposes no independent private listing icon setting.",
+    "followup": {
+      "comparison": [
+        {
+          "kind": "local",
+          "version": null,
+          "installed": false,
+          "interface": {
+            "displayName": "ProofreaderPro",
+            "composerIcon": {
+              "exists": true,
+              "sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+              "filename": "icon.webp"
+            },
+            "composerIconUrl": null,
+            "logo": {
+              "exists": true,
+              "sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+              "filename": "icon.webp"
+            },
+            "logoDark": null,
+            "logoUrl": null,
+            "logoUrlDark": null
+          }
+        },
+        {
+          "kind": "remote",
+          "version": "1.0.21",
+          "installed": true,
+          "interface": {
+            "displayName": "ProofreaderPro",
+            "composerIcon": null,
+            "composerIconUrl": null,
+            "logo": null,
+            "logoDark": null,
+            "logoUrl": null,
+            "logoUrlDark": null
+          }
+        }
+      ],
+      "comparison_note": "One fresh read compared the existing installed cloud entry with the packaged plugin in this repository's registered development marketplace. The local entry was inspected without installation. Both local icon paths resolve identical files, while the installed cloud interface supplies neither a local path nor a remote URL.",
+      "private_settings": "The existing plugin's fully loaded Settings page has the enable switch, skill and policy links, and uninstall/delete controls. No direct primary-image upload field was offered. Its detail menu provides a separate full-package upload action.",
+      "upstream_source": "https://github.com/openai/codex/blob/rust-v0.170.0/codex-rs/core-plugins/src/remote.rs#L2041",
+      "related_issue": "https://github.com/openai/codex/issues/55762"
+    }
+  }
+}

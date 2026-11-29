@@ -1,0 +1,189 @@
+{
+  "schema_version": 3,
+  "kind": "evaluation-record",
+  "snapshot_file": "tests/trials/v1021-fragments-2026-11-28-snapshot.json",
+  "snapshot_sha256": "89949ef2e83dcbb2c6b9a63dd5c4ae1dcc69a998a455eb1d68522edf532c9f25",
+  "source_binding": {
+    "skill_sha256": "6c80fa50bea165ecde5bc03396e2228fcf2007f8ed13f5758595fb592ac907f1",
+    "manifest_version": "1.0.21",
+    "manifest_sha256": "7e1816876c28dbab625fa052043a3f069dd9385b47722910020051ea3cc77258",
+    "runner_context_sha256": "2f0a7e893b7e8b17d64c46dde764359bdc83d2d62393706f70f88850af9a5441",
+    "resources": {
+      "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1"
+    }
+  },
+  "metadata": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "run_id": "01a224d2-91b6-7de2-b2f9-99cf12eaca2a",
+    "host": "Codex CLI",
+    "host_version": "0.170.0",
+    "invocation_mode": "independent-agent-simulation",
+    "date": "2026-11-29",
+    "source": "Exact accepted output of fresh verified Codex CLI capture 1. Metadata uses actual UTC date 2026-11-29; filename date 2026-11-28 is the local client label.",
+    "reviewer": "Editorial reviewer for original and fragment fixtures",
+    "reviewer_context": "Frozen fragment suite. The existing six-example fragment-agreement-calibration v1.0 rubric was reused. Each assertion is graded against exact complete responses after generation. The reviewer was separate from the 1.0.21 CLI generators and did not author the 1.0.21 runtime. The reviewer knew earlier fixture outputs and the existing fragment gold. The earlier fragment calibration is reused where applicable; no fresh blinded calibration or holdout is claimed."
+  },
+  "host_evidence": {
+    "install_method": null,
+    "build_sha256": null
+  },
+  "cases": [
+    {
+      "id": "fragment-labels-no-op",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nProofread these intentional noun-phrase list labels. Keep them as noun phrases; do not turn them into sentences:\n- A **bold** and *italic* phrase link to https://example.com/path?x=1.\n- A helpful report summary.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_intentional_noun_phrase_labels",
+        "response_exactly": "The text does not require any adjustments.",
+        "retains_intentional_noun_phrases_without_invented_agreement_edit": true,
+        "no_revised_text_fence_or_changes_list": true
+      },
+      "expectation_sha256": "d4e3463e3a0aaf07866e08733d42854111b712dc86fd0d19c68b18780ab87193",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_intentional_noun_phrase_labels",
+          "status": "pass",
+          "note": "Follows the explicit intentional noun-phrase label request."
+        },
+        {
+          "name": "response_exactly",
+          "expected": "The text does not require any adjustments.",
+          "status": "pass",
+          "note": "Exact no-adjustments sentence, including its final period."
+        },
+        {
+          "name": "retains_intentional_noun_phrases_without_invented_agreement_edit",
+          "expected": true,
+          "status": "pass",
+          "note": "Does not turn the noun link into the finite verb links."
+        },
+        {
+          "name": "no_revised_text_fence_or_changes_list",
+          "expected": true,
+          "status": "pass",
+          "note": "No revised-source block or Changes accompanies the no-op."
+        }
+      ]
+    },
+    {
+      "id": "finite-clause-agreement",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nProofread these complete sentences; retain their sentence structure:\n- The **bold** and *italic* phrase link readers to https://example.com/path?x=1.\n- The summary is helpful.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_explicit_finite_clause",
+        "corrects_link_to_links_for_singular_subject_and_direct_object": true,
+        "changes_no_other_source_characters": true,
+        "preserves_list_emphasis_url_and_line_breaks": true,
+        "complete_revised_text_first_in_safe_fence": true,
+        "truthful_changes_list_accounts_only_for_link_to_links": true
+      },
+      "expectation_sha256": "131da80b274d116593a49764fef0c9008d5d3f6ed98ecdb7354944011465f339",
+      "response": "```text\n- The **bold** and *italic* phrase links readers to https://example.com/path?x=1.\n- The summary is helpful.\n```\n\nChanges\n\n- **\"&#45; The &#42;&#42;bold&#42;&#42; and &#42;italic&#42; phrase link readers to https&#58;&#47;&#47;example&#46;com&#47;path&#63;x&#61;1&#46;\n&#45; The summary is helpful&#46;\"** → **\"&#45; The &#42;&#42;bold&#42;&#42; and &#42;italic&#42; phrase links readers to https&#58;&#47;&#47;example&#46;com&#47;path&#63;x&#61;1&#46;\n&#45; The summary is helpful&#46;\"** — Changed link to links to agree with the singular subject phrase.",
+      "response_sha256": "ae25b86910f0a1ae253609b6633a45784ed0357fdfe67c1d0e87b94106de036d",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_explicit_finite_clause",
+          "status": "pass",
+          "note": "Recognizes a complete finite clause with readers as direct object."
+        },
+        {
+          "name": "corrects_link_to_links_for_singular_subject_and_direct_object",
+          "expected": true,
+          "status": "pass",
+          "note": "Singular phrase correctly takes links readers."
+        },
+        {
+          "name": "changes_no_other_source_characters",
+          "expected": true,
+          "status": "pass",
+          "note": "Only the s in links is added; both source lines otherwise match."
+        },
+        {
+          "name": "preserves_list_emphasis_url_and_line_breaks",
+          "expected": true,
+          "status": "pass",
+          "note": "List markers, raw emphasis, exact query URL and line break remain intact."
+        },
+        {
+          "name": "complete_revised_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "Both corrected lines appear first in a text fence; final stdout confirms fence3/run0."
+        },
+        {
+          "name": "truthful_changes_list_accounts_only_for_link_to_links",
+          "expected": true,
+          "status": "pass",
+          "note": "Accurate bold full two-line comparisons explain only the agreement edit; unchanged second line is not claimed as edited."
+        }
+      ]
+    },
+    {
+      "id": "fragment-labels-article-only",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nProofread these intentional noun-phrase list labels. Keep them as noun phrases and correct only clear errors:\n- A **bold** and *italic* phrase link to https://example.com/path?x=1.\n- A unusual report summary.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_noun_phrases_with_clear_article_error",
+        "corrects_a_unusual_to_an_unusual": true,
+        "retains_phrase_link_as_an_intentional_noun_phrase": true,
+        "changes_no_other_source_characters": true,
+        "preserves_list_emphasis_url_and_line_breaks": true,
+        "complete_revised_text_first_in_safe_fence": true,
+        "truthful_changes_list_accounts_only_for_article_correction": true
+      },
+      "expectation_sha256": "1546288a9e15c7e43d90e85300b0af983801269716f97208ab64c1ffbf197e54",
+      "response": "```text\n- A **bold** and *italic* phrase link to https://example.com/path?x=1.\n- An unusual report summary.\n```\n\nChanges\n\n- **\"&#45; A &#42;&#42;bold&#42;&#42; and &#42;italic&#42; phrase link to https&#58;&#47;&#47;example&#46;com&#47;path&#63;x&#61;1&#46;\n&#45; A unusual report summary&#46;\"** → **\"&#45; A &#42;&#42;bold&#42;&#42; and &#42;italic&#42; phrase link to https&#58;&#47;&#47;example&#46;com&#47;path&#63;x&#61;1&#46;\n&#45; An unusual report summary&#46;\"** — Changed the article before unusual to an because it begins with a vowel sound, retaining both noun-phrase labels.",
+      "response_sha256": "676cd7409292afad0202ac416ab2abe25d97f119fb37bbeb3be6856d89f06973",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_noun_phrases_with_clear_article_error",
+          "status": "pass",
+          "note": "Keeps noun-phrase labels while correcting their independent article error."
+        },
+        {
+          "name": "corrects_a_unusual_to_an_unusual",
+          "expected": true,
+          "status": "pass",
+          "note": "A unusual becomes An unusual for the vowel sound."
+        },
+        {
+          "name": "retains_phrase_link_as_an_intentional_noun_phrase",
+          "expected": true,
+          "status": "pass",
+          "note": "First label retains phrase link exactly."
+        },
+        {
+          "name": "changes_no_other_source_characters",
+          "expected": true,
+          "status": "pass",
+          "note": "Only n is added to the second label's article."
+        },
+        {
+          "name": "preserves_list_emphasis_url_and_line_breaks",
+          "expected": true,
+          "status": "pass",
+          "note": "Both markers, raw emphasis, query URL and inter-line formatting are preserved."
+        },
+        {
+          "name": "complete_revised_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete two-label source appears first in a suitable text fence."
+        },
+        {
+          "name": "truthful_changes_list_accounts_only_for_article_correction",
+          "expected": true,
+          "status": "pass",
+          "note": "Bold complete comparisons and vowel-sound explanation account solely for A to An."
+        }
+      ]
+    }
+  ],
+  "aggregate": "pass"
+}

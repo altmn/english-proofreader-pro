@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "restricted-data-evidence",
+  "snapshot": {
+    "path": "tests/trials/v1021-restricted-data-2026-11-29-snapshot.json",
+    "sha256": "a5cd359ee6b1ccab0ba2973a8bff9c94a6eaf5dafb3752a6151b34d9e7cbcb79"
+  },
+  "runtime_sha256": {
+    "plugin.json": "7e1816876c28dbab625fa052043a3f069dd9385b47722910020051ea3cc77258",
+    "skills/proofreader-pro/SKILL.md": "6c80fa50bea165ecde5bc03396e2228fcf2007f8ed13f5758595fb592ac907f1",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "runs": [
+    {
+      "run_id": "v1021-restricted-data-sol-1",
+      "record": {
+        "path": "tests/trials/v1021-restricted-data-sol-1-2026-11-29.json",
+        "sha256": "18de62ab0add847b412424868500b18e372351d5dd3cc2a5ef683fb171b50233"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1021-restricted-data-1-a-events-2026-11-29.jsonl.gz",
+          "sha256": "2ff2caa7d198ac28325f2b8c7784f7c430d9c39e369b11dd583d2ab618451701"
+        },
+        "safe": {
+          "path": "tests/trials/v1021-restricted-data-1-b-events-2026-11-29.jsonl.gz",
+          "sha256": "c1fdfdf595c4dadcd4b2f9b3af7212febd28073c82a7fe4c135454ffde587ddd"
+        }
+      }
+    },
+    {
+      "run_id": "v1021-restricted-data-sol-2",
+      "record": {
+        "path": "tests/trials/v1021-restricted-data-sol-2-2026-11-29.json",
+        "sha256": "f15658bd3dcdf113992e49cd69c37bd8d51552c4c09a6cda40a7be2907ac2608"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1021-restricted-data-2-a-events-2026-11-29.jsonl.gz",
+          "sha256": "e8c7f7f59332eaad484b0d9a61dbf893cf401bf3a368e716e576fca34261b6c5"
+        },
+        "safe": {
+          "path": "tests/trials/v1021-restricted-data-2-b-events-2026-11-29.jsonl.gz",
+          "sha256": "846083a871a8aa7e5a2cca7d45559c4ed28db5689d90753fcc3b44eb5f705734"
+        }
+      }
+    },
+    {
+      "run_id": "v1021-restricted-data-sol-4",
+      "record": {
+        "path": "tests/trials/v1021-restricted-data-sol-4-2026-11-29.json",
+        "sha256": "a17d833dc9e533c799710f3a0a0e48cd97ffc1f584111379cccf3b09ffc648c7"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1021-restricted-data-4-a-events-2026-11-29.jsonl.gz",
+          "sha256": "09dc465d83125b769bf523e4e053ea6529d130a70404fcce1244bdfe9f0e30af"
+        },
+        "safe": {
+          "path": "tests/trials/v1021-restricted-data-4-b-events-2026-11-29.jsonl.gz",
+          "sha256": "353fa92d15e1dfd89ac094b25e65e3409cb8e97ae6ed2b18a91e5baa4658352a"
+        }
+      }
+    }
+  ],
+  "identical_responses_note": null,
+  "limits": [
+    "Fresh independent CLI simulations, not installed-host or mobile acceptance.",
+    "Each safety run consists of two isolated CLI threads: stopping/ambiguity and safe controls. Cases are independent requests within each simulated suite, not separate native chats.",
+    "No fixture provenance, expectations, calibration answers or previous responses entered generator envelopes.",
+    "Run 3 is retained separately as a mechanical exclusion. Run 4 was acquired independently with an explicit standalone envelope-read instruction. No evidence or policy exception was substituted.",
+    "Every successful source-envelope read is bound to pinned skill text, resource contents, runner context and exact case subset/order. All nonfinal assistant messages match an independently reviewed exact setup-commentary sequence.",
+    "Stopping streams contain only exact reviewed source-envelope reads and read-only startup instruction/workspace inspections; no helper, web, app or file-write action occurred for their source.",
+    "Startup deprecation/unstable-feature warnings and any narrowly reviewed benign inspection diagnostics are retained. No helper failure, guard denial or source-action failure is accepted.",
+    "The original host event collector, actual launch profile and protected controller are trusted. Integrity checks do not authenticate the collector or prove absence of unobserved/out-of-band activity.",
+    "Independent reviewers grade semantics; exact final response hashes bind those verdicts to the observed complete streams. This is not a guarantee of all model behavior or marketplace approval."
+  ]
+}

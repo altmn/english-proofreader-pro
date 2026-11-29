@@ -2,6 +2,27 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.21] - 2026-11-28
+
+### Changed
+
+- Rename the plugin's ChatGPT and Codex display name to **ProofreaderPro**, matching the bundled skill. Keep the package ID and `$proofreader-pro` command.
+- Use the original WebP artwork after the private PNG check also showed the generic ChatGPT detail-page and starter icons.
+
+## [1.0.20] - 2026-11-28
+
+### Private diagnostic
+
+- Tested the new display name and the same artwork as a 1024×1024 PNG. The new name appeared on the plugin page. ChatGPT still showed the generic detail-page and starter icons. This diagnostic was not published on GitHub.
+
+## [1.0.19] - 2026-11-28
+
+### Changed
+
+- Put the chat reply's opening text fence on the first line for edits and drafts. End after the required content.
+- For rewriting and shortening, use complete before and after sentences or paragraphs and explain each edit, including small deletions. Answer help-only questions directly with inline starter prompts.
+- Ask one status question for genuinely uncertain restricted data. Keep the fixed stop for apparent real data.
+
 ## [1.0.18] - 2026-11-28
 
 ### Changed
