@@ -4,7 +4,7 @@ This guide prepares the skills-only plugin for possible public-directory submiss
 
 ## Listing and eligibility rationale
 
-The canonical `plugin.json` for candidate **1.0.21** contains the following listing. The private plugin and installed Codex copy use the updated display name. Publication is on hold until the listing shows the intended icon and the required behavior checks pass. Earlier private candidates and their exact evidence remain recorded. See [current validation](../tests/RESULTS.md).
+The canonical `plugin.json` for candidate **1.0.22** contains the following listing. The private plugin and installed Codex copy use the updated display name. Publication is on hold until the listing shows the intended icon and the required behavior checks pass. Icon testing is deferred until developer identity is verified. See [current validation](../tests/RESULTS.md).
 
 | Field | Value |
 | --- | --- |
@@ -18,7 +18,7 @@ The subtitle is 28 characters, within the public-submission limit of 30. The thr
 
 1. `Proofread the following text, preserving its formatting.`
 2. `Proofread the following text and trim the fat.`
-3. `Draft a short professional email asking for a status update.`
+3. `Draft a short professional email asking for a status update. Return only a fenced plain-text code block in this chat.`
 
 The submission rationale is a repeatable editing and review workflow: minimal corrections, preservation of voice and literal formatting, a copyable result with complete Changes, source-instruction isolation, and verified measurements when execution is available. Demonstrate these together with synthetic examples and actual results. The listing describes intended behavior; it does not establish that every host has passed acceptance.
 
@@ -59,7 +59,7 @@ After developer identity verification and authorization to prepare a directory d
 
 ## Readiness snapshot and evidence
 
-Recheck CI on the exact reviewed commit after edits and record actual offline results. Use the source hashes, package digest, profiles, and acceptance status in [validation evidence](../tests/RESULTS.md). The 1.0.21 ambiguity retest passed in Chrome, and the unchanged draft, Changes, and help formatting retain native failures. The latest Safari check confirms the renamed page title only. The 1.0.18 Work source-copy setup retains a wrong-marker cleanup failure. Current iPhone checks are deferred, and no portal scan or approval is recorded. Verify the intended entry and model using [host compatibility guidance](host-compatibility.md).
+Recheck CI on the exact reviewed commit after edits. The user confirmed the Chrome ambiguity retest passed. In 1.0.22, the unchanged draft and shortening prompts still produced writing blocks in Chrome Chat. The default shortening response also lacked the full bold Changes comparison. The focused Codex retests passed using the actual plugin mention. The latest Safari check confirms the renamed page title only. The 1.0.18 Work source-copy setup retains a wrong-marker cleanup failure. iPhone checks remain deferred. See [validation evidence](../tests/RESULTS.md) and [host compatibility guidance](host-compatibility.md).
 
 Before submission, record desktop and mobile checks for core minimal/no-op editing, literal Markdown/nested fences and copying, complete Changes, pronouns, draft facts, and source-command isolation. Exercise the restricted-data stop, contextual clarification, safe examples, and sanitized resubmissions. Discovery or selection alone is not behavioral acceptance. Record missing tools and unknown loaded-byte/model identities explicitly; command titles and CLI simulations do not establish native execution.
 

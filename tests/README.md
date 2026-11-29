@@ -1,6 +1,6 @@
 # Evaluation cases and acceptance checks
 
-Candidate 1.0.21 has three verified baseline execution receipts and twelve passing GFM renders. The complete baseline grade is **542 of 543**, with one unresolved Changes assertion, so the strict release gate fails. Three restricted-data runs pass **456 of 456** under the current gate, with the excluded attempt separately retained. Native format failures and the listing icon remain release blockers. [Current validation evidence](RESULTS.md#1021-proofreaderpro--november-28-2026)
+Candidate 1.0.22 passes **543/543 baseline assertions**, all three execution checks, all twelve GFM renders, and **456/456 restricted-data assertions**. The original 1.0.21 Changes failure remains in the historical evidence. In Chrome Chat, the default draft and shortening still use writing blocks, and default shortening omits the full bold Changes pair. [Current validation evidence](RESULTS.md#1022-changes-completeness-and-native-format--november-28-2026)
 
 The 1.0.18 candidate has three fresh source-bound runs per required CLI suite: **543/543 baseline assertions passed**, all three actual source/final execution gates passed, and all twelve actual GFM renders passed. The reviewer is separate from the CLI generators and disclosed candidate authorship, prior 1.0.16/1.0.17 output/gold exposure, and unchanged fragment calibration reuse. No fresh blind calibration is claimed. Metadata uses the actual November 29 UTC capture date while filenames retain the client-local November 28 label. These known synthetic regressions do not replace native-host acceptance or the separate restricted-data suite. [Current execution panel](trials/v1018-panel-2026-11-28.json) · [Current render proof](trials/v1018-markdown-render-2026-11-28.json) · [Calibration reuse](trials/v1018-fragment-calibration-reuse-2026-11-28.json)
 
@@ -99,8 +99,8 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-python3 scripts/check_capture_evidence.py tests/trials/v1021-panel-2026-11-28.json
-python3 scripts/check_restricted_data_evidence.py tests/trials/v1021-restricted-data-panel-2026-11-29.json
+python3 scripts/check_capture_evidence.py tests/trials/v1022-panel-2026-11-29.json
+python3 scripts/check_restricted_data_evidence.py tests/trials/v1022-restricted-data-panel-2026-11-29.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.
@@ -111,7 +111,7 @@ Changing helper/resource bytes invalidates current execution evidence and requir
 
 The historical [count-routing GFM proof](trials/count-routing-markdown-render-2026-11-25.json) retains exact HTML for its twelve supplemental responses. Earlier proofs remain intact. `test_render_evidence.py` checks response and HTML hashes, case coverage, literal fenced content, and full bold quotations for the retained proofs. Those checks do not establish a fresh rendering-service call or resource-assisted/native acceptance. New captures need their own actual-response render evidence; never substitute ideal synthetic quotations for generated responses.
 
-The [current GFM proof](trials/v1018-markdown-render-2026-11-28.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. The [1.0.17 proof](trials/v1017-markdown-render-2026-11-28.json), [1.0.16 proof](trials/v1016-markdown-render-2026-11-28.json), [1.0.15 proof](trials/v1015-markdown-render-2026-11-28.json), [1.0.12 proof](trials/v1012-markdown-render-2026-11-28.json), and [V4 proof](trials/resource-execution-v4-markdown-render-2026-11-25.json) remain historical evidence. The separate native observations above retain actual Chrome clipboard checks.
+The [current GFM proof](trials/v1022-markdown-render-2026-11-29.json) retains twelve actual GitHub Markdown API renders of the accepted responses. The render-evidence test checks literal fenced text and uninterrupted bold original/revised quotations in all three captures. Earlier proofs and physical clipboard checks remain available in [validation evidence](RESULTS.md).
 
 `supplemental-facts.json` separately preregisters the known fresh-draft gap: watering plants does not establish that the writer was away. Supplemental records bind the rubric, source snapshot, graded response record, and response hashes. They add a check without replacing or changing any of the original 83 assertions. This is a known-case regression check, not a holdout evaluation.
 

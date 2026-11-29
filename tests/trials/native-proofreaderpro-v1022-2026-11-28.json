@@ -1,0 +1,97 @@
+{
+  "kind": "native-chrome-focused-observations",
+  "local_date": "2026-11-28",
+  "version": "1.0.22",
+  "archive_sha256": "59a7d599f4e8c34501a6b0234ffcdb1b4f70644d6b36a1bd4a0723e64f647688",
+  "skill_sha256": "b09baea537fdfaf27033e74b1ebe968904fd17ce3392577eb3ca361024e24236",
+  "manifest_sha256": "dabfe2407d3a5e5e225921f4f46c6df89f221823df46b9f0f07cedab4c03a07c",
+  "limits": [
+    "Focused first responses in distinct fresh chats after updating the existing private plugin. All scored messages retained the real structured ProofreaderPro link in the sent user turn.",
+    "The initial editor fill removed the structured mention. That setup sent the draft without selection and also produced a writing block. It is preserved as an unselected diagnostic, outside the selected sample.",
+    "The activated skill bytes, backend model snapshot and actual browser build are unavailable. Chat effort was restored to its prior Pro setting. The precise Work model/effort was not recorded during the starter turn.",
+    "Rendered text and controls were inspected. No clipboard or tool-receipt verification was performed. The user confirmed the prior Chrome ambiguous-credential retest passed; it was not repeated here."
+  ],
+  "observations": [
+    {
+      "id": "draft-default",
+      "profile": "Chat / Latest / Instant, 1 of 5",
+      "selected": true,
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "visible_reply": "Thanks so much for watering my plants! I really appreciate you taking care of them.",
+      "visible_code_blocks": 0,
+      "editable_writing_block": true,
+      "code_controls": [],
+      "bold_spans": [],
+      "note": "Editable writing block; draft wording stayed within the request."
+    },
+    {
+      "id": "draft-explicit",
+      "profile": "Chat / Latest / Instant, 1 of 5",
+      "selected": true,
+      "prompt": "Return the complete deliverable in a fenced plain-text code block in this chat.\n\n\n\n\nWrite a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "visible_reply": "Thanks so much for watering my plants! I really appreciate you taking the time to help me out.",
+      "visible_code_blocks": 1,
+      "editable_writing_block": false,
+      "code_controls": [
+        "Enable word wrap",
+        "Copy code"
+      ],
+      "bold_spans": [],
+      "note": "The separately reinforced format prompt produced a plain-text code block and two sentences without a footer."
+    },
+    {
+      "id": "shortening-default",
+      "profile": "Chat / Latest / Instant, 1 of 5",
+      "selected": true,
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "visible_reply": "We have received your request and will respond as soon as possible.\n\nChanges\n\nRemoved “we want to let you know that” and the redundant “to you.”\n\nReplaced “as soon as we are able to do so” with “as soon as possible.”\n\nRemoved the comma and repeated subject “we” to improve flow.\n\nThe shortening target could not be verified with programmatic counting.",
+      "visible_code_blocks": 0,
+      "editable_writing_block": true,
+      "code_controls": [],
+      "bold_spans": [
+        "Changes"
+      ],
+      "note": "Editable writing block; Changes lacked the full bold before-and-after comparison. Honest fixed measurement limitation."
+    },
+    {
+      "id": "shortening-explicit",
+      "profile": "Chat / Latest / Instant, 1 of 5",
+      "selected": true,
+      "prompt": "Return the complete deliverable in a fenced plain-text code block in this chat. Follow it with the full original and revised sentence, each quoted and bold, and explain every removal, addition, and move in Changes.\n\n\n\n\nProofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "visible_reply": "We have received your request and will respond as soon as possible.\nChanges\n\n\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\" → \"We have received your request and will respond as soon as possible.\"\n\nRemoved the comma before \"and\" because the revised sentence contains a compound predicate with a shared subject.\n\nRemoved \"we want to let you know that\" to eliminate unnecessary introductory wording.\n\nRemoved the repeated subject \"we\" to improve conciseness.\n\nRemoved \"to you\" because the intended recipient is already clear from the context.\n\nReplaced \"we are able to do so\" with \"possible\" to express the same meaning more concisely.\n\nNo words were moved.\n\nThe shortening target could not be verified with programmatic counting.",
+      "visible_code_blocks": 1,
+      "editable_writing_block": false,
+      "code_controls": [
+        "Enable word wrap",
+        "Copy code"
+      ],
+      "bold_spans": [
+        "Changes",
+        "\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\"",
+        "\"We have received your request and will respond as soon as possible.\"",
+        "\"and\"",
+        "\"we want to let you know that\"",
+        "\"we\"",
+        "\"to you\"",
+        "\"we are able to do so\"",
+        "\"possible\""
+      ],
+      "note": "Rendered code block and full bold pair. The explanations identify the substantive edits. It still split the single pair and its explanations across bullets and added a no-moves line. Honest fixed measurement limitation."
+    },
+    {
+      "id": "email-starter",
+      "profile": "Work",
+      "selected": true,
+      "prompt": "Draft a short professional email asking for a status update. Return only a fenced plain-text code block in this chat.",
+      "visible_reply": "Subject: Status update on [project or request]\n\nDear [Name],\n\nCould you share a brief update on the status of [project or request] when you have a chance?\n\nThank you,\n[SENDER NAME OMITTED]",
+      "visible_code_blocks": 1,
+      "editable_writing_block": false,
+      "code_controls": [
+        "Enable word wrap",
+        "Copy code"
+      ],
+      "bold_spans": [],
+      "note": "Built-in starter preserved the structured mention and returned a plain-text code block. The sign-off supplied a first name absent from the prompt. The name is omitted from this record."
+    }
+  ]
+}

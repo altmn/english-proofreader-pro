@@ -1,5 +1,13 @@
 # Validation evidence
 
+## 1.0.22 Changes completeness and native format — November 28, 2026
+
+Three fresh runs per baseline suite pass **543/543 assertions**. Each more-concise result accounts for the introductory clause, repeated subject, comma, and redundant ending. The three source/final execution receipts and all twelve actual GFM renders pass. Independent reviewers knew earlier fixture runs and reused the existing fragment calibration. No capture was retried. The separate restricted-data panel passes **456/456 assertions** with six source-bound streams and 37 successful commands. Safety review was independent of generation and was performed by the candidate author. [Execution panel](trials/v1022-panel-2026-11-29.json) · [GFM renders](trials/v1022-markdown-render-2026-11-29.json) · [Restricted-data panel](trials/v1022-restricted-data-panel-2026-11-29.json)
+
+The existing private ChatGPT plugin was updated to **1.0.22**. In Chrome Chat/Instant, the selected default draft and shortening prompts still produced writing blocks. The shortening response lacked full bold before/after quotations. Explicit format and Changes instructions produced a code block and full bold comparison. The reinforced edit used separate explanation bullets and disclosed that its target was unverified. The Work email starter produced a code block and added a sender name absent from the prompt. The user confirmed the earlier Chrome ambiguous-credential pass. These checks inspected the rendered replies and controls. [Chrome observations](trials/native-proofreaderpro-v1022-2026-11-28.json)
+
+All seven installed Codex files match the candidate ZIP, SHA-256 `59a7d599f4e8c34501a6b0234ffcdb1b4f70644d6b36a1bd4a0723e64f647688`. In two first-generation app-server turns, the supported plugin mention led to exact installed skill reads, a fenced draft, and full, bold Changes with verified 27-to-16-word shortening. A failed startup inspection and the rejected 15-word candidate remain visible in the evidence. This covers the tested Codex path. Native Chrome defaults remain a publication blocker. Icon testing awaits identity verification, and iPhone remains deferred. [Codex observations](trials/native-codex-v1022-2026-11-28.json)
+
 ## 1.0.21 ProofreaderPro — November 28, 2026
 
 The existing private plugin was updated in place to **ProofreaderPro**. Its seven installed runtime files match the candidate ZIP, SHA-256 `f6c15cdf54abc8a0ee07f63258dfb554e35e247b81edd8d5a47d012451acc787`. Chrome verified selection. Safari showed the renamed page title; a new Safari selection could not be exercised with the available background accessibility controls. iPhone checks remain deferred.

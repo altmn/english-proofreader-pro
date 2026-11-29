@@ -2,6 +2,13 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.22] - 2026-11-28
+
+### Changed
+
+- Compare source and result in both directions before sending Changes. Explain small insertions, deletions, and reordering within rewritten clauses.
+- Ask for a fenced plain-text reply in the email starter. Check fresh drafts for unsupported details or offers before sending.
+
 ## [1.0.21] - 2026-11-28
 
 ### Changed
