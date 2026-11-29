@@ -2,6 +2,52 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.29] - 2026-11-28
+
+### Changed
+
+- Put complete Changes accounting before general style detail, retain one full comparison pair per one-sentence transformation, and keep explanatory punctuation outside exact quoted spans.
+- Withdraw the unsuccessful separate drafting-skill experiment. Native default formatting remains an explicit release blocker.
+
+## [1.0.28] - 2026-11-28
+
+### Private diagnostic
+
+- Put the separate drafting skill's format contract first. The unchanged default Chrome Chat draft still used a writing block.
+
+## [1.0.27] - 2026-11-28
+
+### Private diagnostic
+
+- Tested a focused drafting skill inside the same private plugin. Sources listed that new skill, but the unchanged ordinary draft still used a writing block.
+
+## [1.0.26] - 2026-11-28
+
+### Changed
+
+- Consolidate the skill into a shorter workflow with one delivery contract for ordinary drafting and editing requests, after the source and restricted-data preflight.
+- Keep each full original/revised comparison and all its edit explanations in the same Changes bullet.
+- Remove the extra formatting instruction from the email starter.
+- Align plugin descriptions with the skill's default fenced chat delivery and full bold Changes.
+
+## [1.0.25] - 2026-11-28
+
+### Private diagnostic
+
+- Aligned the plugin descriptions with the consolidated skill. The ordinary shortening response used a code block and full bold comparisons, but its Changes explanation remained generic. The draft still used a writing block.
+
+## [1.0.24] - 2026-11-28
+
+### Private diagnostic
+
+- Tested a shorter, consolidated skill on ordinary prompts through the actual Chrome Chat picker. The first draft still used an editable writing block.
+
+## [1.0.23] - 2026-11-28
+
+### Private diagnostic
+
+- Tested the early delivery contract with the unchanged ordinary draft prompt. Chrome Chat/Instant still returned an editable writing block.
+
 ## [1.0.22] - 2026-11-28
 
 ### Changed

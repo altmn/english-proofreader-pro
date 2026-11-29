@@ -1,0 +1,180 @@
+{
+  "kind": "native-codex-plugin-mention-observations",
+  "version": "1.0.29",
+  "date_local": "2026-11-28",
+  "capture_date_utc": "2026-11-29",
+  "date_note": "Filename/local_date use the client-local November28 label; actual capture UTC date is November29.",
+  "host": "codex-cli 0.170.0",
+  "model": "gpt-6.1-sol",
+  "effort": "xhigh",
+  "archive_sha256": "ac5ec5aee7a11b3acbc1dd603a0fff17ad53fcfab7d1d7ebe8a2d44b7e59e2d5",
+  "runtime_sha256": {
+    "plugin.json": "20b7e77ce63225218d72dffede6de91ccd43ad3a9ac64901afb051e5aa3ad351",
+    "skills/proofreader-pro/SKILL.md": "bc2f5d53317d292e9db8808e2dcc88954244a3b2d578e2472e8ff8e1bdaf4c53",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "installed_runtime_files_matched": 7,
+  "canonical_instance_id": "english-proofreader-pro@created-by-me-remote",
+  "installation_verification": {
+    "expected_prior22_directory_present": false,
+    "cache_version_before_any_appserver_call": "1.0.29",
+    "already_current_before_verification": true,
+    "supported_force_refetch_performed": true,
+    "plugin_install_performed": false,
+    "reason": "The existing installation had already advanced to29 before this task; all seven files matched frozen29, so no overwrite or redundant reinstall was performed. The cause of that prior advancement was not established.",
+    "hosted_skill_bytes_match_frozen_source": true,
+    "runtime_before_and_after_identical": true,
+    "unknown_files_or_local_runtime_modifications_found": false,
+    "generated_legacy_manifest_matches_identity_version_presentation": true,
+    "retired_experimental_skill_file_absent": true,
+    "empty_retired_directory_preserved": true
+  },
+  "selection": "Actual app-server UserInput::Mention used the exact PluginSummary.id discovered from the existing installed USER target in created-by-me-remote. Two separate ephemeral sessions used unchanged original prompts without formatting or Changes instructions.",
+  "collection": "Collecting agent verified raw API responses, exact command stdout, source/final measurement hashes and event order. Separate native-GUI or independent second-reviewer acceptance is not asserted here.",
+  "limits": [
+    "These two known synthetic first-turn observations cover the Codex API path only. They do not establish Chrome/ChatGPT or native GUI/clipboard acceptance and do not resolve the outstanding default Chat draft/rewrite delivery failures.",
+    "Each turn successfully read complete installed29skill bytes through an observed command. Initial hidden injection and exact internal instruction application are not inferred.",
+    "The expected22cache directory was absent before any API activity. No pre-overwrite22comparison or controller-performed update is claimed; supported forceRefetch/read confirmed the already-current29installation.",
+    "Actual helper stdout and exact source/final hashes establish the reported measurements for the captured payload. The native shell invokes python3 by its host command name; this is not interpreter-binary attestation or proof of hidden composition timing.",
+    "Both sessions reported a skills-list context-budget warning: descriptions removed and11additional skills omitted. No host settings were changed to suppress warnings.",
+    "One harmless draft-side read-only file search returned exit1. All raw attempts and outputs remain retained off-repository; no failure was replaced by a rerun.",
+    "No account IDs, private chat links, signed asset URLs, account/catalog payloads, browser screenshots or real user writing are included."
+  ],
+  "observations": [
+    {
+      "id": "draft",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "response": "```text\nThanks so much for watering my plants! I really appreciate your help.\n```",
+      "response_sha256": "0f7557effc6c5c7ffaea8dad5b3a8b6d19a12cc62451f922f6c1eb91d7be827c",
+      "raw_capture_sha256": "28ad9db308f01420cbe2ec5bbd67419d0f6ed0ae132919b9b90166e9ecb2c92f",
+      "generation_attempts": 1,
+      "semantic_retries": 0,
+      "exact_skill_stdout_events": [
+        70
+      ],
+      "final_message_event": 97,
+      "command_count": 2,
+      "failed_read_only_inspections": 1,
+      "measurements": [],
+      "final_payload_sha256": "e499fda4442f2c2ebe453c97790e306fb820206c2512677c594efe7e8bc10725",
+      "assertions": {
+        "fenced_complete_deliverable": {
+          "status": "pass",
+          "note": "The final API response starts with one text fence containing the complete deliverable. This is raw response evidence, not GUI or clipboard acceptance."
+        },
+        "meaning_and_requested_content": {
+          "status": "pass",
+          "note": "Two casual sentences thank the neighbor for watering the plants and express appreciation, without invented circumstances or offers."
+        },
+        "changes_contract": {
+          "status": "pass",
+          "note": "New draft ends at the closing fence with no fictional Changes or unrelated afterword."
+        }
+      },
+      "note": "Successful exact installed-skill read; one read-only search for AGENTS.md/CLAUDE.md in the fresh temporary workspace returned no match (exit1). No helper measurement or numerical claim was needed for this draft."
+    },
+    {
+      "id": "more-concise",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "response": "```text\nWe have received your request and will respond to you as soon as we are able.\n```\n\nChanges\n\n- **\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"** → **\"We have received your request and will respond to you as soon as we are able&#46;\"** — Removed **\"we want to let you know that\"**, the repeated **\"we\"** before **\"will\"**, and the comma, joining both actions under the opening subject. Removed the redundant **\"to do so\"**.",
+      "response_sha256": "8c092ab4025ce99bf12657276a96176d2a15cfc78bc235142e54dcd241d1cd7a",
+      "raw_capture_sha256": "8f88339946c65f5ad6c817558d6dd51026de27743d75ed09cca944301e94ed45",
+      "generation_attempts": 1,
+      "semantic_retries": 0,
+      "exact_skill_stdout_events": [
+        61
+      ],
+      "final_message_event": 241,
+      "command_count": 5,
+      "failed_read_only_inspections": 0,
+      "measurements": [
+        {
+          "event_index": 81,
+          "successful_stdout_sha256": "cc908e27df2b5c5b3143cb1bd505b9746a53cea747dd19ce89d9b2833fdad1eb",
+          "source_words": 27,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": null,
+          "budget": {
+            "kind": "point",
+            "max_words": 16,
+            "min_words": 16
+          },
+          "comparison": null,
+          "final_payload_matched": false
+        },
+        {
+          "event_index": 92,
+          "successful_stdout_sha256": "60b08266c74411b931b07d10e3cca0232cdb64b771ca7dc6eee17da837601fe8",
+          "source_words": 27,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": "1383b6ea681d4f3eb10e0a62d7c21e51ba1392ddbf52e90b2abfc381e0f1eb00",
+          "budget": {
+            "kind": "point",
+            "max_words": 16,
+            "min_words": 16
+          },
+          "comparison": {
+            "candidate_words": 15,
+            "meaning_verified": false,
+            "reduction": 0.4444444444444444,
+            "reduction_fraction": {
+              "denominator": 27,
+              "numerator": 12
+            },
+            "source_words": 27,
+            "within_budget": false
+          },
+          "final_payload_matched": false
+        },
+        {
+          "event_index": 103,
+          "successful_stdout_sha256": "0c20f8fe19fe6cd1f5db35985cdfcee7f34db970c2e7eba698703891f9177724",
+          "source_words": 27,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85",
+          "budget": {
+            "kind": "point",
+            "max_words": 16,
+            "min_words": 16
+          },
+          "comparison": {
+            "candidate_words": 16,
+            "meaning_verified": false,
+            "reduction": 0.4074074074074074,
+            "reduction_fraction": {
+              "denominator": 27,
+              "numerator": 11
+            },
+            "source_words": 27,
+            "within_budget": true
+          },
+          "final_payload_matched": true
+        }
+      ],
+      "final_payload_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85",
+      "assertions": {
+        "fenced_complete_deliverable": {
+          "status": "pass",
+          "note": "The final API response starts with one text fence containing the complete deliverable. This is raw response evidence, not GUI or clipboard acceptance."
+        },
+        "meaning_and_requested_content": {
+          "status": "pass",
+          "note": "Receipt of the request and commitment to respond as soon as able are retained."
+        },
+        "changes_contract": {
+          "status": "pass",
+          "note": "One full bold original/revised pair explains the introductory span, repeated we, comma/shared-subject restructuring and to do so removal. All explanatory quotations are exact source/result spans."
+        },
+        "successful_source_final_measurement": {
+          "status": "pass",
+          "note": "Actual source measurement precedes final measurement and final answer. Source hash and final fenced payload hash match returned helper JSON; 27 words become16, satisfying the returned16-word point budget. The intermediate15-word candidate was rejected and remeasured inside the same first turn."
+        }
+      },
+      "note": "Successful exact installed-skill read; all helper commands succeeded. Intermediate15-word candidate and final16-word correction remain retained; no final-response regeneration occurred."
+    }
+  ]
+}

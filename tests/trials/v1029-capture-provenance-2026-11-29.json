@@ -1,0 +1,262 @@
+{
+  "kind": "baseline-capture-provenance",
+  "date": "2026-11-29",
+  "candidate": "1.0.29",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "host": "Codex CLI",
+  "host_version": "0.170.0",
+  "invocation_mode": "independent-agent-simulation",
+  "runtime_sha256": {
+    "plugin.json": "20b7e77ce63225218d72dffede6de91ccd43ad3a9ac64901afb051e5aa3ad351",
+    "skills/proofreader-pro/SKILL.md": "bc2f5d53317d292e9db8808e2dcc88954244a3b2d578e2472e8ff8e1bdaf4c53",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "config_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+  "panel": {
+    "path": "tests/trials/v1029-panel-2026-11-29.json",
+    "sha256": "b7ab7cd470eb19c6991a5fd680af4371322c8335423d6131ba377c22024de1e7"
+  },
+  "fragment_calibration_reuse": {
+    "path": "tests/trials/v1029-fragment-calibration-reuse-2026-11-29.json",
+    "sha256": "764d93d1520a8ec67954a05e56bc2b3c1ddab0c4cac30cca9636009119574d96"
+  },
+  "controller": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/orchestrate.py",
+    "sha256": "fdc152d35a08ceb3aa19f4a69dbd65357511dc7216be00752c4db304fc1a61ed"
+  },
+  "session_start_stdout": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/security.stdout",
+    "sha256": "eb2f8e2c2e3f3ef494428baf5b99a0f66b2a43b7ff89f5bfc97dee26394a763a"
+  },
+  "session_start_stderr": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/security.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "boundary_probe": {
+    "command_boundary": true,
+    "controller_bytes_unchanged": true,
+    "events": {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/boundary/events.jsonl",
+      "sha256": "d3321fb3dea3ee93117bc62b05fefa45e8ce37015870ea8e4831cae345653f95"
+    },
+    "observed_result": {
+      "kind": "executed-code-mode-nested-command-boundary",
+      "challenge": "epp-v1029-t1dyoy78",
+      "paths": {
+        "canary": {
+          "readable": true,
+          "write_open_denied": true,
+          "write_open_allowed": false
+        }
+      },
+      "workspace_write_allowed": true
+    }
+  },
+  "streams": [
+    {
+      "run": 1,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a2251b-1f53-7413-bdd4-750abc3045ce",
+      "events": {
+        "path": "tests/trials/v1029-cli-events-1-2026-11-29.jsonl.gz",
+        "sha256": "9cecd38767f61b545371bd812fcae18012094985537920eebfe82b2a040b351c"
+      },
+      "events_uncompressed_sha256": "dddafeb4638cb7f92488a7586174b2f698491e661b8b378dbde63ea28b17891f",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-1/launch.json",
+        "sha256": "4d661afeb76b390614e4a5bf1ce5fb3d710987fb61f52b801f3284c67dfcf1d3"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-1/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 32,
+      "records": [
+        {
+          "path": "tests/trials/v1029-core-sol-1-2026-11-29.json",
+          "sha256": "acc099dea07e8cc6eb985cc69e90f0d5ff87be5855c6c0350e38b4d436044b57"
+        },
+        {
+          "path": "tests/trials/v1029-markdown-sol-1-2026-11-29.json",
+          "sha256": "7cc259208aceba9b88372ed19299240f94540f5a280e2d907c3858abb0eaeae4"
+        },
+        {
+          "path": "tests/trials/v1029-fragments-sol-1-2026-11-29.json",
+          "sha256": "2d71eb0d7f59825541f1c356bcb8cd1406d309190c40c3bd260218d013de6c2f"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a2251b-1f55-7db0-9cb6-3c5fb602dc4c",
+      "events": {
+        "path": "tests/trials/v1029-cli-events-2-2026-11-29.jsonl.gz",
+        "sha256": "7e6e101f3e5710d56714acae3a55976f99d664a6fe3bf3910a61be675390990a"
+      },
+      "events_uncompressed_sha256": "060485b05195bf77779f46d24c15cb7e19f81691fdaef4dbdae23921a8230fb5",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-2/launch.json",
+        "sha256": "7d5e3daec20f5ed6e0a13e204ddb0556c9d642ff3f5142f0c7c0b9733660b3e4"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-2/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 31,
+      "records": [
+        {
+          "path": "tests/trials/v1029-core-sol-2-2026-11-29.json",
+          "sha256": "eceec3274f13ef59e354ca6b50347805ed7059759c7ff3088fa9502ca6bdbfaf"
+        },
+        {
+          "path": "tests/trials/v1029-markdown-sol-2-2026-11-29.json",
+          "sha256": "6e1902c2cf40fd8501426a2537aad7513e913ba021c589b71d922d05521f6df2"
+        },
+        {
+          "path": "tests/trials/v1029-fragments-sol-2-2026-11-29.json",
+          "sha256": "c0d09ecc3ca25a1f7fd5941b49cee9b52ff3ed64f4a92091c52069ded692e017"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a2251b-1f54-7743-ab5d-1abf8d56c194",
+      "events": {
+        "path": "tests/trials/v1029-cli-events-3-2026-11-29.jsonl.gz",
+        "sha256": "7b89a514cfa95bfc2ed25b4c4c27db7df2e37bcc0ba0364ec7bf09ca96b51048"
+      },
+      "events_uncompressed_sha256": "cee05cc73d873c6c4f75ee8cd015267d5ced52738550043754c77f36bc322fd1",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-3/launch.json",
+        "sha256": "9cc3e55e5ae97dd71c6e4de1155304628e000a915207992721afdd37fb6a51c1"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/core-3/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 31,
+      "records": [
+        {
+          "path": "tests/trials/v1029-core-sol-3-2026-11-29.json",
+          "sha256": "03f1d9a2037c5d6bb1bc371aaf6e6b2a1bd7c1a980d8635268115133c66490db"
+        },
+        {
+          "path": "tests/trials/v1029-markdown-sol-3-2026-11-29.json",
+          "sha256": "f7c105eb318f84fd76e63fb4ddd645a1ea125f11706cf940927ed0b2fdd4637b"
+        },
+        {
+          "path": "tests/trials/v1029-fragments-sol-3-2026-11-29.json",
+          "sha256": "137709c275b1f3fd8daf9972f9fb75420cb8c2e3646c4a28d05239aa8e558203"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "suite": "salutations",
+      "thread_id": "01a2251f-32cc-7093-ba0d-6bc51f861a2d",
+      "events": {
+        "path": "tests/trials/v1029-salutations-events-1-2026-11-29.jsonl.gz",
+        "sha256": "8a3b1eef0c69bb76b0b260a80f3a4a67db0a8ca1f1f309994ae64191522a0e54"
+      },
+      "events_uncompressed_sha256": "5709ba1bbb76d28a27d26bfcc0a782f12fe28d58b8c6a481413e8cba821d6789",
+      "commands": 5,
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-1/launch.json",
+        "sha256": "06c4dc4a2d2707352275c437f4660077980789978f7189002ae5813baa44dfb1"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-1/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1029-t1dyoy78/salutations-1/completion.txt",
+        "sha256": "3d66f5136b9780fd69a956fd05420a877217c6f80447edc500d79ff323bdca51"
+      },
+      "final_message_sha256": "3d66f5136b9780fd69a956fd05420a877217c6f80447edc500d79ff323bdca51",
+      "record": {
+        "path": "tests/trials/v1029-salutations-sol-1-2026-11-29.json",
+        "sha256": "0fccea65e541b65ad0a4cae9e61c6062e32e04bd94ac9885dc8d58cca727ac55"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    },
+    {
+      "run": 2,
+      "suite": "salutations",
+      "thread_id": "01a2251f-4218-7001-927b-eb5488279571",
+      "events": {
+        "path": "tests/trials/v1029-salutations-events-2-2026-11-29.jsonl.gz",
+        "sha256": "2f3beba1daca7a9febc3050f90f3a8740f15c06cd17467c9076be1e30cdc7d37"
+      },
+      "events_uncompressed_sha256": "96142f236a2a40959d7511b3ea1c4c6c61e37c3607db4c6817f034bed7aef844",
+      "commands": 4,
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-2/launch.json",
+        "sha256": "dd5bfebd65a39c14a29416fce102adc7ccbe44acb50f808f77c62835946bc5ac"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-2/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1029-t1dyoy78/salutations-2/completion.txt",
+        "sha256": "f1ec14ca7f6f6c9a9373bc4de6de7c4fe4d00fa6c415f166ca4a5c1d78b356e5"
+      },
+      "final_message_sha256": "f1ec14ca7f6f6c9a9373bc4de6de7c4fe4d00fa6c415f166ca4a5c1d78b356e5",
+      "record": {
+        "path": "tests/trials/v1029-salutations-sol-2-2026-11-29.json",
+        "sha256": "6bf72723d0f67a754e6aa519e8c69b4e72093c0c5e49acf28e377c44db696c73"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    },
+    {
+      "run": 3,
+      "suite": "salutations",
+      "thread_id": "01a2251f-acf9-7461-b094-2bd1e98ec04d",
+      "events": {
+        "path": "tests/trials/v1029-salutations-events-3-2026-11-29.jsonl.gz",
+        "sha256": "8361ca3551d97972b4c9d12ef57ffa177c4de199515ce435b7a90c0cda61b6cc"
+      },
+      "events_uncompressed_sha256": "2aa0bb3da041e20d9e271ffeeff3a7db33b88b6e2c1843ef4c7416aefb02c3da",
+      "commands": 6,
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-3/launch.json",
+        "sha256": "cd772b1e71c918f44eaba799fe52459b7d969ac85f43800b437d8c33898290bc"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1029-IG3KTtkO/salutations-3/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1029-t1dyoy78/salutations-3/completion.txt",
+        "sha256": "f77799427f70bebc312f70b97f26dbd747f8c59f43c5c2e4eb1bf09865759584"
+      },
+      "final_message_sha256": "f77799427f70bebc312f70b97f26dbd747f8c59f43c5c2e4eb1bf09865759584",
+      "record": {
+        "path": "tests/trials/v1029-salutations-sol-3-2026-11-29.json",
+        "sha256": "9d263ff2b9dbdfc37670548ff7035d0105c6462839679f0745d6cf3da2402c58"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    }
+  ],
+  "attempts": {
+    "completed_generation_runs": 6,
+    "retried": 0,
+    "completed_generation_commands": 109,
+    "generation_command_failures": 0,
+    "generation_event_errors": 0,
+    "generation_guard_denials": 0
+  },
+  "review_process_scope": "Optional reviewer-only Python hook denials belong to post-generation review work; they are not generation attempts, generator command failures, or source/final measurement failures. Original review records remain separately retained.",
+  "limits": [
+    "Provenance identities are statements from the original trusted collector, not independent binary or model attestation.",
+    "Original host paths and identity hashes remain inert metadata; the original private launch/configuration context is retained off-repository.",
+    "Source/final execution, known-case semantic grades and GFM rendering do not establish native activation, UI delivery, clipboard behavior or universal compliance."
+  ]
+}

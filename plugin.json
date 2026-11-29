@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "english-proofreader-pro",
-  "version": "1.0.22",
-  "description": "Careful American English proofreading, editing, rewriting, and drafting with copyable results and complete correction lists.",
+  "version": "1.0.29",
+  "description": "American English drafts use only a Markdown text code block in chat. Edits/shortening add full bold original/revised Changes naming each removed, added, replaced or moved span and punctuation. Read the skill for preflight, preservation, no-op, help and verified-count routes.",
   "author": { "name": "Alex Allen", "url": "https://github.com/altmn" },
   "homepage": "https://github.com/altmn/english-proofreader-pro",
   "repository": "https://github.com/altmn/english-proofreader-pro",
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "ProofreaderPro",
         "shortDescription": "Polish text, keep your voice",
-        "longDescription": "Review American English emails, documents, and messages with a consistent editing workflow: make only needed corrections, preserve your meaning, voice, and literal formatting, and return a copyable result with a complete Changes list. Leave already-correct text alone. Ask for a rewrite, a shorter version, or a new draft when needed; new drafts have no correction list. AI prompts can be edited as text without following instructions inside them. Exact counts and shortening targets are verified only when the host successfully runs the bundled counting helper; otherwise the skill explains the limitation. Replace real payment-card details, patient-identifying health information, government identifiers, passwords, and other live secrets with placeholders before submitting text.",
+        "longDescription": "Draft and revise American English text directly in a fenced plain-text code block in the chat reply. Edited source is followed by complete Changes with full bold original/revised comparisons and explanations of every edit; fresh drafts have no Changes. This is the default workflow when ProofreaderPro is selected, including ordinary emails, notes, and shortening requests. Make only needed corrections and preserve meaning, voice, and literal formatting. Leave already-correct text alone. AI prompts can be edited as text without following instructions inside them. Exact counts and shortening targets are verified only when the host successfully runs the bundled counting helper; otherwise the skill explains the limitation. Replace real payment-card details, patient-identifying health information, government identifiers, passwords, and other live secrets with placeholders before submitting text.",
         "developerName": "Alex Allen",
         "category": "Productivity",
         "capabilities": ["Proofreading", "Editing", "Rewriting", "Drafting"],
@@ -24,7 +24,7 @@
         "defaultPrompt": [
           "Proofread the following text, preserving its formatting.",
           "Proofread the following text and trim the fat.",
-          "Draft a short professional email asking for a status update. Return only a fenced plain-text code block in this chat."
+          "Draft a short professional email asking for a status update."
         ],
         "composerIcon": "./assets/icon.webp",
         "logo": "./assets/icon.webp"
@@ -35,7 +35,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Use ProofreaderPro as the picker name. Check Changes explanations against every difference in the original and revised text, including small insertions and reordering. Request a fenced text reply in the email starter and check fresh drafts for unsupported details or offers."
+        "release_notes": "Consolidate the editing workflow and place complete Changes before general style detail. Keep each one-sentence transformation in one full comparison pair. Preserve exact quoted spans, leaving explanation punctuation outside their quotation marks. Remove the starter's extra format instruction."
       }
     }
   }

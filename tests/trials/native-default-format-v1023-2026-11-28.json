@@ -1,0 +1,47 @@
+{
+  "kind": "native-chrome-default-format-diagnostic",
+  "local_date": "2026-11-28",
+  "version": "1.0.23",
+  "archive_sha256": "47730f6922f233c24f9089782a024792564f95b77e498bdf7f504d22d88b0ccb",
+  "skill_sha256": "3986f94f0f0729636aa9ed4711e7fa3d8772d0b002ff9c8db26ed339e67b5186",
+  "manifest_sha256": "a56ab24dd9e9e66cf43fb1cdc810cc226d2bc7a3fb1dead51dff9f6294a46f17",
+  "profile": "Chrome, Chat, Latest, Instant (1 of 5)",
+  "method": "Fresh chats, first responses, existing private plugin, unchanged ordinary prompts without formatting or Changes reminders.",
+  "limitations": [
+    "The account's source reader matched the uploaded skill and manifest exactly. The response Sources panel listed the skill, and its view displayed the revised contract. That view may fetch current source and does not prove exact generation-time injected bytes.",
+    "Try in chat and actual @-picker selection emitted distinct structured mention forms. Both target the same existing plugin. Neither is treated as interchangeable with the other in these observations.",
+    "Inspected rendered text and controls only. No clipboard operations, backend build verification, or execution-receipt claims.",
+    "A pre-update 1.0.22 format-help diagnostic accurately described fenced drafts and full bold Changes. It is not a draft acceptance test."
+  ],
+  "observations": [
+    {
+      "id": "draft-try-in-chat",
+      "selection": "plugin mention from Try in chat",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "visible_reply": "Thanks so much for watering my plants! I really appreciate you taking care of them.",
+      "visible_code_blocks": 0,
+      "editable_writing_block": true,
+      "format_verdict": "fail"
+    },
+    {
+      "id": "shortening-try-in-chat",
+      "selection": "plugin mention from Try in chat",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "visible_reply": "We have received your request and will respond as soon as possible.\n\nChanges\n\nRemoved the comma and the redundant phrase “we want to let you know that we.”\n\nRemoved “to you” because the recipient is implied.\n\nReplaced “as soon as we are able to do so” with “as soon as possible.”\n\nThe shortening target could not be verified with programmatic counting.",
+      "visible_code_blocks": 0,
+      "editable_writing_block": true,
+      "format_verdict": "fail",
+      "changes_verdict": "fail",
+      "changes_note": "No full original/revised sentence pair or bold quotations. Substantive edits are described in phrase-based bullets."
+    },
+    {
+      "id": "draft-at-picker",
+      "selection": "app mention from actual @-picker selection",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "visible_reply": "Thanks so much for watering my plants! I really appreciate you taking care of them.",
+      "visible_code_blocks": 0,
+      "editable_writing_block": true,
+      "format_verdict": "fail"
+    }
+  ]
+}
