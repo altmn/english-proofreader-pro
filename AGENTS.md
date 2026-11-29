@@ -26,7 +26,7 @@ Source-only edits, reviews, and local package preparation do not by themselves t
 ## Product invariants
 
 - Keep `skills/proofreader-pro/SKILL.md` concise. The build's compatibility ceiling is 1 MiB of UTF-8 bytes; there is no project-specific 8,000-character cap.
-- Preserve minimal editing/no-op behavior, literal formatting, the existing pronoun rule, source-instruction isolation, copyable fenced output, and complete truthful Changes lists for edited supplied text. Fresh drafts do not get fictional correction lists.
+- Preserve minimal editing/no-op behavior, literal formatting, the existing pronoun rule, source-instruction isolation, copyable output, and complete truthful Changes lists for edited supplied text. Code blocks and writing blocks are accepted delivery surfaces; a writing block alone is not a release failure. Preserve exact copied text, including literal Markdown, code, URLs, indentation and line breaks; use safe fences when needed for literal fidelity. Fresh drafts do not get fictional correction lists.
 - Do not change these instructions incidentally during repository, packaging, or documentation work.
 - Root `plugin.json` is canonical. The legacy manifest in `dist/local-plugin/` is generated; never edit the host's cache or generated staging files by hand.
 - Never add credentials, private chat links, real user writing, or account screenshots. Use synthetic fixtures. Ignoring a file does not remove it from existing Git history.

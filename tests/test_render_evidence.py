@@ -137,6 +137,12 @@ class RenderEvidenceTests(unittest.TestCase):
             "v1029-markdown-sol", "2026-11-29", explanation_quotes=True,
         )
 
+    def test_v1030_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1030-markdown-render-2026-11-29.json",
+            "v1030-markdown-sol", "2026-11-29", explanation_quotes=True,
+        )
+
     def test_explanation_quote_check_preserves_literal_entities_and_rejects_added_punctuation(self) -> None:
         source, result = "Use &amp; and **draft**.", "Use &amp; and **drafts**."
         pair = ('**"Use &#38;amp&#59; and &#42;&#42;draft&#42;&#42;&#46;"** → '

@@ -2,6 +2,14 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.30] - 2026-11-28
+
+### Changed
+
+- Accept native writing blocks or plain-text code blocks for ordinary prose without extra prompt instructions. Keep complete Changes outside the result and omit Changes for fresh drafts.
+- Retain safe fences for literal Markdown, code, nested fences and formatting that a writing block could interpret. Exact copied text and all editing, source-isolation, restricted-data and verified-count requirements remain in force.
+- Update the iPhone test prompts for both accepted surfaces; iPhone execution and icon work remain deferred.
+
 ## [1.0.29] - 2026-11-28
 
 ### Changed

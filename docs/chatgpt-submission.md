@@ -4,7 +4,7 @@ This guide prepares the skills-only plugin for possible public-directory submiss
 
 ## Listing and eligibility rationale
 
-The canonical `plugin.json` for candidate **1.0.22** contains the following listing. The private plugin and installed Codex copy use the updated display name. Publication is on hold until the listing shows the intended icon and the required behavior checks pass. Icon testing is deferred until developer identity is verified. See [current validation](../tests/RESULTS.md).
+The current frozen candidate is **1.0.30**. The table below describes the intended listing; read the canonical `plugin.json` for exact saved wording. The actual package and same private plugin now accept copyable writing blocks or plain-text code blocks, retaining safe fences for literal source and complete Changes outside the result. Publication is on hold until the listing shows the intended icon and the remaining requirements are complete. Icon testing is deferred until developer identity is verified. See [current validation](../tests/RESULTS.md).
 
 | Field | Value |
 | --- | --- |
@@ -18,7 +18,7 @@ The subtitle is 28 characters, within the public-submission limit of 30. The thr
 
 1. `Proofread the following text, preserving its formatting.`
 2. `Proofread the following text and trim the fat.`
-3. `Draft a short professional email asking for a status update. Return only a fenced plain-text code block in this chat.`
+3. `Draft a short professional email asking for a status update.`
 
 The submission rationale is a repeatable editing and review workflow: minimal corrections, preservation of voice and literal formatting, a copyable result with complete Changes, source-instruction isolation, and verified measurements when execution is available. Demonstrate these together with synthetic examples and actual results. The listing describes intended behavior; it does not establish that every host has passed acceptance.
 
@@ -59,7 +59,9 @@ After developer identity verification and authorization to prepare a directory d
 
 ## Readiness snapshot and evidence
 
-Recheck CI on the exact reviewed commit after edits. The user confirmed the Chrome ambiguity retest passed. In 1.0.22, the unchanged draft and shortening prompts still produced writing blocks in Chrome Chat. The default shortening response also lacked the full bold Changes comparison. The focused Codex retests passed using the actual plugin mention. The latest Safari check confirms the renamed page title only. The 1.0.18 Work source-copy setup retains a wrong-marker cleanup failure. iPhone checks remain deferred. See [validation evidence](../tests/RESULTS.md) and [host compatibility guidance](host-compatibility.md).
+Recheck CI on the exact reviewed commit after edits. The user confirmed the Chrome ambiguity retest passed. On 1.0.30, the ordinary Chrome draft and rewrite produce accepted writing blocks whose actual Copy payloads are exact. The rewrite still omits one capitalization explanation in Changes. A literal diagnostic uses code delivery but has an unsolicited afterword; its output clipboard check was not completed. The last dedicated literal Copy code regression passed on 1.0.15. Current native Codex final checks pass with actual selected-skill reads and helper measurements, while progress commentary is retained separately. Safari's ambiguity clarification remains unverified after its earlier failure; the latest Safari check confirms the renamed page title only. Native starter help has an earlier unsolicited-form observation. The 1.0.18 Work source-copy setup retains a wrong-marker cleanup failure. iPhone checks remain deferred. See [validation evidence](../tests/RESULTS.md) and [host compatibility guidance](host-compatibility.md).
+
+Other recorded unfinished work includes EPP-001 native character/letter execution verification (explicitly non-blocking), quantitative shortening in Chat/Instant (unverified; qualitative editing with the honest limitation remains supported), remaining intended-host checks, authorized removal/reinstallation testing, and investigation of a historical CLI startup-cache warning. Earlier public Git history also retains private test links, account screenshots and a direct email; current-tree cleanup did not remove history, and no rewrite is authorized. These are separate from the required developer-identity, legal-attestation, scan, review and publication steps. See [known issues](../KNOWN_ISSUES.md) and [historical privacy limits](open-source-readiness.md#historical-privacy-limits).
 
 Before submission, record desktop and mobile checks for core minimal/no-op editing, literal Markdown/nested fences and copying, complete Changes, pronouns, draft facts, and source-command isolation. Exercise the restricted-data stop, contextual clarification, safe examples, and sanitized resubmissions. Discovery or selection alone is not behavioral acceptance. Record missing tools and unknown loaded-byte/model identities explicitly; command titles and CLI simulations do not establish native execution.
 
@@ -75,6 +77,7 @@ The authorized developer must review current legal/policy attestations and submi
 
 ## Remaining handoff checklist
 
+- [x] Align runtime/listing wording and future native acceptance criteria with accepted writing blocks. Both current plain-prose writing-block copies match exactly. Keep complete Changes and remaining literal/whole-response checks open as recorded; no historical failure is regraded.
 - [ ] Confirm the reviewed change is merged to protected `master` through its required signed, linear-history path, and the latest CI run passes.
 - [ ] On merged `master`, open the website, support, privacy, and terms URLs in a signed-out browser. Confirm each page is public, current, identifies the plugin/publisher, and provides the promised content or contact path. Correct metadata through a pull request if needed.
 - [ ] Build from a clean checkout of that merged commit. Run tests, `validate`, and `build`; inspect the ZIP inventory, metadata, skill size, icon, and archive integrity.

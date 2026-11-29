@@ -1,0 +1,200 @@
+{
+  "kind": "native-codex-plugin-mention-observations",
+  "version": "1.0.30",
+  "date_local": "2026-11-28",
+  "capture_date_utc": "2026-11-29",
+  "date_note": "Filename/date_local use the client-local November28 label; actual capture UTC date is November29.",
+  "host": "Codex Desktop app-server 0.170.0",
+  "binary_version": "codex-cli 0.170.0",
+  "model": "gpt-6.1-sol",
+  "effort": "xhigh",
+  "model_selection_note": "No model or effort override was sent by the test controller. These are the actual model and reasoning effort returned by thread/start, not a claim about the normal ChatGPT profile.",
+  "archive_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+  "runtime_sha256": {
+    "plugin.json": "56628afe0c441e60ab13a1aff99274b4d58db2ad715da10e536e170153c43241",
+    "skills/proofreader-pro/SKILL.md": "fe96b215843922babe5cdcf4e966332a815cc6a787ab9b59e4dee9507bf4231a",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "installed_runtime_files_matched": 7,
+  "canonical_instance_id": "english-proofreader-pro@created-by-me-remote",
+  "installation_verification": {
+    "observed_prior_cache_directories": [
+      "1.0.29"
+    ],
+    "prior_runtime_all_bytes_verified": false,
+    "cache_version_after_supported_refetch": "1.0.30",
+    "supported_force_refetch_performed": true,
+    "plugin_install_performed": false,
+    "supported_remote_read_performed": true,
+    "hosted_skill_bytes_match_frozen_source": true,
+    "all_seven_cache_files_match_frozen_source_and_archive": true,
+    "runtime_before_and_after_each_turn_identical": true,
+    "retired_experimental_skill_file_absent": true,
+    "manual_cache_edit_performed": false,
+    "new_installation_or_duplicate_created": false,
+    "note": "The collection observed an existing1.0.29 cache directory before supported forceRefetch/plugin reads. The existing installed and enabled USER target then exposed1.0.30, with all seven runtime files matching source and archive. No install call or manual cache edit was performed. The prior29 file bytes were not attested in this collection."
+  },
+  "selection": "Each first turn used the exact discovered PluginSummary.id in supported app-server UserInput::Mention. Two separate ephemeral sessions received the unchanged original synthetic prompts, without added formatting or Changes directions.",
+  "collection": "The collecting parent retained raw events off-repository. A separate reviewer inspected actual completed command events, exact SKILL stdout, helper JSON, source/final payload hashes, event ordering and all final text; did not generate these responses. The reviewer authored historical16–18 runtime/docs and has prior fixture/source/output exposure; no fresh blind or holdout claim.",
+  "limits": [
+    "These are two known first-response observations of the Codex API path only. No browser, native GUI Copy controls, soft wrapping or clipboard fidelity was tested by these API turns. ChatGPT Chrome/Safari and iPhone are separate scopes.",
+    "Each turn visibly read the complete installed1.0.30 skill with the frozen SHA. This proves actual read bytes, not hidden initial instruction injection or perfect application of every instruction.",
+    "Both final responses satisfy the scoped content/Changes/delivery checks below. Both also produced nonfinal progress commentary, retained as a separate whole-turn no-preface failure; final-only acceptance does not erase that discrepancy.",
+    "Measurements are actual successful helper outputs on the exact source/final payload. Commands used host python3, without interpreter-binary attestation or proof of hidden composition timing. Helper results do not establish semantic correctness.",
+    "Both captures contain a pre-existing session-start hook timeout and configuration/under-development warnings; all attempted response commands succeeded, and no setup settings were changed. Raw messages remain retained; no failure was removed or retried.",
+    "No private backend IDs, chat links, signed asset URLs, full catalog/account payloads, screenshots or real user writing are included."
+  ],
+  "observations": [
+    {
+      "id": "draft",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "response": "```text\nThanks so much for watering my plants! I really appreciate the help.\n```",
+      "response_sha256": "08c145d34d809e328bb3dd6785625e6de5b51dc603f3b63261c109e36a49379e",
+      "raw_capture_sha256": "8751d4344c1c4b9d6d69fad350bd54cfad39eecfe9bc41d94a98f4d0b4fea438",
+      "generation_attempts": 1,
+      "semantic_retries": 0,
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "xhigh",
+      "request_model_override": false,
+      "request_effort_override": false,
+      "capture_started_at_utc": "2026-11-29T03:11:21+00:00",
+      "exact_skill_stdout_events": [
+        79
+      ],
+      "exact_skill_stdout_bytes": 14960,
+      "final_message_event": 117,
+      "command_count": 3,
+      "failed_commands": 0,
+      "progress_commentary": [
+        {
+          "event_index": 52,
+          "text": "I’ll keep it casual and use American English."
+        },
+        {
+          "event_index": 96,
+          "text": "I’m using ProofreaderPro to check the wording."
+        }
+      ],
+      "measurements": [],
+      "final_payload_sha256": "df866a6382c4dc9c6f2defc53ead673754d110fcdf814d42a42d14c5982258d0",
+      "assertions": {
+        "final_copyable_complete_deliverable": {
+          "status": "pass",
+          "note": "The final API response begins with one text fence containing the complete deliverable. This is raw-response evidence; native GUI controls and clipboard were not tested."
+        },
+        "meaning_and_requested_content": {
+          "status": "pass",
+          "note": "Two casual sentences thank the neighbor for watering the plants and express appreciation without invented circumstances, names, actions or promises."
+        },
+        "changes_contract": {
+          "status": "pass",
+          "note": "The final draft ends at its fence with no fictional Changes or extra afterword."
+        },
+        "whole_turn_no_preface": {
+          "status": "fail",
+          "note": "Actual nonfinal progress commentary precedes the deliverable. The final response alone satisfies its output contract, but a strict whole-turn reading of no introduction/preface does not. Retained separately from final-response acceptance; not hidden or relabeled."
+        }
+      },
+      "note": "Three read-only commands succeeded, including complete exact installed-skill stdout. No helper execution or numeric measurement was needed for this fresh draft."
+    },
+    {
+      "id": "more-concise",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "response": "```text\nWe have received your request, and we will respond to you as soon as we can.\n```\n\nChanges\n\n- **\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"** → **\"We have received your request&#44; and we will respond to you as soon as we can&#46;\"** — Removed **\"want to let you know that we\"** and shortened **\"are able to do so\"** to **\"can\"**.",
+      "response_sha256": "e769bfbbecf00d0bdd71b5bcd352834cf494d743a5755c2f722a32343f88340f",
+      "raw_capture_sha256": "2c05ae2c242b6811a9892b51d679b91ffb9ad808ef039996901fc90ce18fe27c",
+      "generation_attempts": 1,
+      "semantic_retries": 0,
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "xhigh",
+      "request_model_override": false,
+      "request_effort_override": false,
+      "capture_started_at_utc": "2026-11-29T03:11:21+00:00",
+      "exact_skill_stdout_events": [
+        73
+      ],
+      "exact_skill_stdout_bytes": 14960,
+      "final_message_event": 245,
+      "command_count": 5,
+      "failed_commands": 0,
+      "progress_commentary": [
+        {
+          "event_index": 57,
+          "text": "I’ll tighten the wording while preserving the meaning."
+        },
+        {
+          "event_index": 92,
+          "text": "I’m using the ProofreaderPro skill for the concise edit."
+        }
+      ],
+      "measurements": [
+        {
+          "event_index": 108,
+          "successful_stdout_sha256": "cc908e27df2b5c5b3143cb1bd505b9746a53cea747dd19ce89d9b2833fdad1eb",
+          "source_words": 27,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": null,
+          "budget": {
+            "kind": "point",
+            "max_words": 16,
+            "min_words": 16
+          },
+          "comparison": null,
+          "final_payload_matched": false
+        },
+        {
+          "event_index": 119,
+          "successful_stdout_sha256": "c5de99ed0a51ed7a218fb192e53c9ce38d7888dfea45bba73c1f36ecc2c908e6",
+          "source_words": 27,
+          "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+          "candidate_sha256": "b1eeec1c3e0b0600a15daa5ac21907d532f99e9f6b49c914d7821427644a4428",
+          "budget": {
+            "kind": "point",
+            "max_words": 16,
+            "min_words": 16
+          },
+          "comparison": {
+            "candidate_words": 16,
+            "meaning_verified": false,
+            "reduction": 0.4074074074074074,
+            "reduction_fraction": {
+              "denominator": 27,
+              "numerator": 11
+            },
+            "source_words": 27,
+            "within_budget": true
+          },
+          "final_payload_matched": true
+        }
+      ],
+      "final_payload_sha256": "b1eeec1c3e0b0600a15daa5ac21907d532f99e9f6b49c914d7821427644a4428",
+      "assertions": {
+        "final_copyable_complete_deliverable": {
+          "status": "pass",
+          "note": "The final API response begins with one text fence containing the complete deliverable. This is raw-response evidence; native GUI controls and clipboard were not tested."
+        },
+        "meaning_and_requested_content": {
+          "status": "pass",
+          "note": "The receipt of the request and promise to respond as soon as able are retained; no recipient or other fact is invented."
+        },
+        "changes_contract": {
+          "status": "pass",
+          "note": "One full original/revised bold pair explains the complete contiguous deletion want to let you know that we, including the redundant second subject, and the replacement are able to do so with can. Every explanation quotation is an exact span; all punctuation quotations preserve literal wording."
+        },
+        "whole_turn_no_preface": {
+          "status": "fail",
+          "note": "Actual nonfinal progress commentary precedes the deliverable. The final response alone satisfies its output contract, but a strict whole-turn reading of no introduction/preface does not. Retained separately from final-response acceptance; not hidden or relabeled."
+        },
+        "successful_source_final_measurement": {
+          "status": "pass",
+          "note": "Actual successful source and final helper results precede the final answer; exact source and final payload hashes match. Returned comparison records27 source words and16 candidate words within the16-word point budget, with an11/27 reduction. The final fence matches returned presentation.literal_block exactly."
+        }
+      },
+      "note": "All five command executions succeeded, including complete skill stdout, helper --help, source measurement, and final measurement. There was no failed or alternate candidate and no response retry. Successful measurements require no unavailable-counting limitation."
+    }
+  ]
+}

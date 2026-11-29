@@ -1,6 +1,6 @@
 # Selected proofreading skill: default Chat drafting uses a writing block
 
-**Status: unresolved; prepared for triage, not submitted.** These are synthetic tests of one existing private, skills-only plugin. They do not establish an OpenAI defect, an unavoidable platform limitation, or exact generation-time injected instructions.
+**Status: historical diagnostic; not submitted.** The maintainer accepted writing blocks on November 28, 2026, so this surface preference is no longer an active release blocker or support request. The observations and code-block-only expectations below retain the original test contract. Acceptance does not establish physical copy fidelity or repair the frozen package's wording. These are synthetic tests of one existing private, skills-only plugin. They do not establish an OpenAI defect, an unavoidable platform limitation, or exact generation-time injected instructions.
 
 ## Environment and method
 
@@ -85,4 +85,4 @@ ChatGPT may automatically put reusable prose in writing blocks; availability and
 
 **Question for triage:** How should a skills-only plugin make its fenced chat delivery contract apply to an unchanged ordinary drafting request after real picker selection? Please help distinguish skill activation/loading, instruction application and writing-surface selection, and identify any supported package control. We have not established the responsible layer or that a source-level solution is impossible.
 
-No account IDs, private chat links, screenshots, credentials or real user writing are included. This packet has not been sent externally. The user's default-format objective remains open.
+No account IDs, private chat links, screenshots, credentials or real user writing are included. This packet has not been sent externally. The later writing-block acceptance decision closes the surface-only blocker; exact copy and Changes requirements remain in force.

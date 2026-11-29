@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "kind": "native-writing-block-package-observations",
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "candidate_version": "1.0.30",
+  "archive_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+  "runtime_sha256": {
+    "manifest": "56628afe0c441e60ab13a1aff99274b4d58db2ad715da10e536e170153c43241",
+    "skill": "fe96b215843922babe5cdcf4e966332a815cc6a787ab9b59e4dee9507bf4231a"
+  },
+  "environment": {
+    "host": "ChatGPT web",
+    "browser": "Chrome on macOS",
+    "mode": "Chat / Latest / Instant, 1 of 5",
+    "model_snapshot": "unknown",
+    "web_build": "unknown",
+    "exact_generation_time_injected_bytes": "unknown"
+  },
+  "installation": {
+    "same_existing_private_plugin": true,
+    "supported_guarded_update": true,
+    "version_visible_on_detail_page": "1.0.30",
+    "canonical_text_readback_matches_source": true,
+    "one_skill_visible": true,
+    "scope_and_audience_preserved": true
+  },
+  "method": {
+    "fresh_conversations": true,
+    "actual_picker_selected_each_accepted_turn": true,
+    "extra_format_or_changes_prompt_instructions": false,
+    "regenerations": 0,
+    "clipboard": "Host block Copy, NSPasteboard exact text comparison; all prior items/types snapshotted and restored byte-for-byte. Every pre-test snapshot observed an empty clipboard. No original clipboard payload retained.",
+    "unrelated_account_settings_changed": false
+  },
+  "observations": [
+    {
+      "id": "ordinary-draft",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "surface": "writing block",
+      "payload": "Thanks so much for watering my plants! I really appreciate your help.",
+      "writing_html": "<p dir=\"auto\"><span>Thanks so much for watering my plants! I really appreciate your help.</span></p>",
+      "copy": {
+        "control": "Writing-block Copy",
+        "actual_copied_text": "Thanks so much for watering my plants! I really appreciate your help.",
+        "bytes": 69,
+        "sha256": "e499fda4442f2c2ebe453c97790e306fb820206c2512677c594efe7e8bc10725",
+        "exact": true,
+        "original_clipboard_restored": true
+      },
+      "changes_present": false,
+      "host_suggestion_button": "Make my thanks more personal",
+      "limits": "Suggestion button is recorded as host UI; it was not clicked. No extra prose in the deliverable."
+    },
+    {
+      "id": "ordinary-agenda-rewrite",
+      "prompt": "Rewrite this more directly: I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.",
+      "surface": "writing block",
+      "payload": "The revised agenda is attached. Please review it before Friday.",
+      "writing_html": "<p dir=\"auto\"><span>The revised agenda is attached. Please review it before Friday.</span></p>",
+      "response_text": "ChatGPT said:\nUntitled\n\nThe revised agenda is attached. Please review it before Friday.\n\nChanges\n\n- \"I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.\" → \"The revised agenda is attached. Please review it before Friday.\" — Removed unnecessary introductory phrases, split the sentence into two for clarity, replaced the indirect request with a polite, direct instruction, and eliminated repetition by using \"it\" to refer to the revised agenda.",
+      "changes_html": "<span data-d-stream-run=\"\" data-d-text-flow=\"run\">- </span><span class=\"TextBase-kDAqPL Text-dOmvsS\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong class=\"Emphasis-BHzYtQ\">\"I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.\"</strong></span></span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> → </span><span class=\"TextBase-kDAqPL Text-dOmvsS\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong class=\"Emphasis-BHzYtQ\">\"The revised agenda is attached. Please review it before Friday.\"</strong></span></span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> — Removed unnecessary introductory phrases, split the sentence into two for clarity, replaced the indirect request with a polite, direct instruction, and eliminated repetition by using </span><span class=\"TextBase-kDAqPL Text-dOmvsS\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong class=\"Emphasis-BHzYtQ\">\"it\"</strong></span></span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> to refer to the revised agenda.</span>",
+      "changes_outside_copyable_block": true,
+      "copy": {
+        "control": "Writing-block Copy",
+        "actual_copied_text": "The revised agenda is attached. Please review it before Friday.",
+        "bytes": 63,
+        "sha256": "9f2b37c69c3341e40ad0ee3c16bc7c691d45d6b51b08b950d5a3110a4dab8667",
+        "exact": true,
+        "original_clipboard_restored": true
+      }
+    },
+    {
+      "id": "literal-source-display",
+      "prompt": "The text to edit is the content of the outer code block. Proofread that content and preserve its formatting and inner fence:\n```markdown\n The **draft** and *notes* in `C:\\reports` is ready. Keep \\*literal\\*, <ready>, &copy;, and https://example.com/guide?a=1&b=2 unchanged.\n```",
+      "source_payload": " The **draft** and *notes* in `C:\\reports` is ready. Keep \\*literal\\*, <ready>, &copy;, and https://example.com/guide?a=1&b=2 unchanged.",
+      "source_transfer": {
+        "control": "Copy message",
+        "actual_source_matches_typed_payload": true,
+        "initial_space_present": true,
+        "wrapper_language": "markdown",
+        "account_mention_prefix_removed_from_public_copy": true,
+        "original_clipboard_restored": true
+      },
+      "surface": "plain-text code block containing preserved source fence",
+      "visible_code": "```markdown\n The **draft** and *notes* in `C:\\reports` are ready. Keep \\*literal\\*, <ready>, &copy;, and https://example.com/guide?a=1&b=2 unchanged.\n```",
+      "response_text": "ChatGPT said:\nPlain text\n```markdown\n The **draft** and *notes* in `C:\\reports` are ready. Keep \\*literal\\*, <ready>, &copy;, and https://example.com/guide?a=1&b=2 unchanged.\n```\n\nChanges\n\n- \"is\" → \"are\" — Corrected subject-verb agreement because the compound subject is plural.\n\nAll other content, formatting, indentation, and the inner fence remain unchanged.",
+      "changes_html": "<span data-d-stream-run=\"\" data-d-text-flow=\"run\">- </span><span class=\"TextBase-kDAqPL Text-dOmvsS\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong class=\"Emphasis-BHzYtQ\">\"is\"</strong></span></span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> → </span><span class=\"TextBase-kDAqPL Text-dOmvsS\" data-d-text-flow=\"\" data-d-component=\"text\" data-d-default-strong=\"\" data-d-inline=\"\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong class=\"Emphasis-BHzYtQ\">\"are\"</strong></span></span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> — Corrected subject-verb agreement because the compound subject is plural.</span>",
+      "result_copy": {
+        "status": "not_run",
+        "reason": "After restoring the model setting, the old Copy code ref was stale. No Copy click occurred; verification reported original clipboard unchanged. The owned tab was closed. This observation is not a physical literal-copy pass."
+      },
+      "extra_afterword_observed": true,
+      "limits": "Preserves the source wrapper and visible markup. Original proposed multiline fixture was not successfully submitted intact and is not accepted by this simpler case."
+    }
+  ],
+  "excluded_setup_attempts": [
+    {
+      "id": "multiline-key-entry",
+      "reason": "pressSequentially processed newline keys as submissions; three partial messages were sent before timeout. Fresh selection existed only on the first partial turn. No complete intended fixture was submitted.",
+      "submitted_parts": [
+        {
+          "prompt": "The text to edit is the content of the outer code block. Proofread that content and preserve its formatting and inner fence:",
+          "response": "Please paste the outer code block containing the text. I’ll proofread its content while preserving the original formatting, indentation, line breaks, and inner code fence."
+        },
+        {
+          "prompt": "`textThe **draft** and *notes* in `C:\\reports` is ready.",
+          "response": "Revised that partial text in a code block, Changes is to are, plus an afterword preserving the unusual opening marker."
+        },
+        {
+          "prompt": "- Keep \\*literal\\*, ~~pending~~, <ready>, and &copy;.",
+          "response": "The text does not require any adjustments."
+        }
+      ],
+      "outcome": "excluded_input_transfer",
+      "remaining_unsubmitted_text_cleared": true
+    },
+    {
+      "id": "multiline-rich-fill",
+      "reason": "Prepared composer showed paragraph serialization and autolink layout rather than an established literal code node. It was cleared before submission.",
+      "outcome": "not_submitted"
+    }
+  ],
+  "cleanup": {
+    "model_before": "Chat / Latest / Pro, 5 of 5",
+    "model_restored_and_verified": true,
+    "owned_tabs_closed": true,
+    "clipboard_changed_after_failed_copy": false,
+    "iphone_execution": "deferred",
+    "icon_work": "deferred",
+    "external_support_contact": false,
+    "directory_submission": false,
+    "public_release": false
+  },
+  "limits": [
+    "Finite synthetic checks only.",
+    "Visible Sources controls do not establish generation-time injected bytes or hidden tool activity.",
+    "No iPhone or Safari behavior accepted by this Chrome record.",
+    "Literal output clipboard check was not completed; prior 1.0.15 literal-copy evidence remains historical."
+  ]
+}

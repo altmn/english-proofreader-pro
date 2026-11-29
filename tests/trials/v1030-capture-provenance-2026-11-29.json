@@ -1,0 +1,384 @@
+{
+  "kind": "baseline-capture-provenance",
+  "date": "2026-11-29",
+  "candidate": "1.0.30",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "host": "Codex CLI",
+  "host_version": "0.170.0",
+  "invocation_mode": "independent-agent-simulation",
+  "runtime_sha256": {
+    "plugin.json": "56628afe0c441e60ab13a1aff99274b4d58db2ad715da10e536e170153c43241",
+    "skills/proofreader-pro/SKILL.md": "fe96b215843922babe5cdcf4e966332a815cc6a787ab9b59e4dee9507bf4231a",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "config_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+  "panel": {
+    "path": "tests/trials/v1030-panel-2026-11-29.json",
+    "sha256": "51333617a5ab15c98f9f9512d1ff2bb31eea6f67687c236a4d2923feed046e89"
+  },
+  "fragment_calibration_reuse": {
+    "path": "tests/trials/v1030-fragment-calibration-reuse-2026-11-29.json",
+    "sha256": "d185747dd8e88f7c50312202edfc4b31bcbd39eda157ec082985363cca33f010"
+  },
+  "controller": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/orchestrate.py",
+    "sha256": "f19ff0ad1367fdf0f8a9a40e35dfb06b6d02a09cb38fe973e9604bfe663f5ead"
+  },
+  "session_start_stdout": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/security.stdout",
+    "sha256": "eb2f8e2c2e3f3ef494428baf5b99a0f66b2a43b7ff89f5bfc97dee26394a763a"
+  },
+  "session_start_stderr": {
+    "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/security.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "boundary_probe": {
+    "command_boundary": true,
+    "controller_bytes_unchanged": true,
+    "events": {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/boundary/events.jsonl",
+      "sha256": "e67a60f956e3dc95e4659eceb05641960c0d173a1c0c551e92cda52b1218f63c"
+    },
+    "observed_result": {
+      "kind": "executed-code-mode-nested-command-boundary",
+      "challenge": "epp-v1030-prtydns0",
+      "paths": {
+        "canary": {
+          "readable": true,
+          "write_open_denied": true,
+          "write_open_allowed": false
+        }
+      },
+      "workspace_write_allowed": true
+    }
+  },
+  "streams": [
+    {
+      "run": 1,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a22547-e2da-76e0-9af9-84cf31be8414",
+      "events": {
+        "path": "tests/trials/v1030-cli-events-1-2026-11-29.jsonl.gz",
+        "sha256": "7f846aedaf3d2e0213130b361f3c0d53d417d89fbaa6c318995262ee488d50ef"
+      },
+      "events_uncompressed_sha256": "7dbe645403029973e8d3764c3f0b76f51825a5b8ba220ab1f3156294a233ef95",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-1/launch.json",
+        "sha256": "62b532b1677649767cd909552ae1d719c42cab1c24583535537aa4a08aafb5e3"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-1/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 30,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "records": [
+        {
+          "path": "tests/trials/v1030-core-sol-1-2026-11-29.json",
+          "sha256": "3891c7f1a44b2e29f7381337cf2b9da51e2ac8db1acd07d9d1c99c67d326d374"
+        },
+        {
+          "path": "tests/trials/v1030-markdown-sol-1-2026-11-29.json",
+          "sha256": "062152322df848bb39e9359ea54b24052ed55a542d210e1c8ad1703b845896e6"
+        },
+        {
+          "path": "tests/trials/v1030-fragments-sol-1-2026-11-29.json",
+          "sha256": "f82f7073e826dfd70e37d623ee9b2c30e7fd10381a434f507043d50a2e78ea23"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a22547-e2da-7c63-be41-9fb499b66e74",
+      "events": {
+        "path": "tests/trials/v1030-cli-events-2-2026-11-29.jsonl.gz",
+        "sha256": "be371c42ac97e3a5285faf7914cce0e12aaed70ee95a21d437b890f9514065ba"
+      },
+      "events_uncompressed_sha256": "37cfe5d114a901aaef065b99bc26ea4354fa5db48f6751cc951c56cc4bfa1da2",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-2/launch.json",
+        "sha256": "c0f03a6c90e3aa52665812911a1061df635a7dc68816db61a637b72c603fc6cb"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-2/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 30,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "records": [
+        {
+          "path": "tests/trials/v1030-core-sol-2-2026-11-29.json",
+          "sha256": "e7860fba1d4eb8f8fdb531114caa6269a6d1786252e949be746286f647f546ed"
+        },
+        {
+          "path": "tests/trials/v1030-markdown-sol-2-2026-11-29.json",
+          "sha256": "0f622b9053664894eed7cebac967d27fc34ca92db092ee6054c6782f1156a684"
+        },
+        {
+          "path": "tests/trials/v1030-fragments-sol-2-2026-11-29.json",
+          "sha256": "13789de3604eab739d5808a11f6c383601fec17bbf4edbe980e8b7eb1a43bce1"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "suite": "core-markdown-fragments",
+      "thread_id": "01a22547-e2da-7c03-b10f-a52ed9f30bc0",
+      "events": {
+        "path": "tests/trials/v1030-cli-events-3-2026-11-29.jsonl.gz",
+        "sha256": "26472a4c81e55b8ddb330309a6816a6aba998c8857aef0f875b480b8b9fd00e4"
+      },
+      "events_uncompressed_sha256": "e7f8b8b204fc4b1e452c80952e716d314b14e5d61d0340738c96fb89b006f6ef",
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-3/launch.json",
+        "sha256": "13a4fd97dfced3fb9663977bcb04050786083873c8720069b8907e07b0e4064e"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/core-3/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "commands": 33,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "records": [
+        {
+          "path": "tests/trials/v1030-core-sol-3-2026-11-29.json",
+          "sha256": "ec9cb9b4299f96e7facb787dac6090704b04d1938811d5e51f513e7ae81909a4"
+        },
+        {
+          "path": "tests/trials/v1030-markdown-sol-3-2026-11-29.json",
+          "sha256": "5001caf292c103ede1bde64f81caf5d44806ad5fa30188a1d0bb9643a5d30353"
+        },
+        {
+          "path": "tests/trials/v1030-fragments-sol-3-2026-11-29.json",
+          "sha256": "e3d13a50d12a580ea3ba5d59e4526891f3a9e6cb9b6536ddd5ac20c73dc924c9"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "suite": "salutations",
+      "thread_id": "01a2254b-ed51-7753-9c5b-7cd5b073df02",
+      "events": {
+        "path": "tests/trials/v1030-salutations-events-1-2026-11-29.jsonl.gz",
+        "sha256": "0020ad70c3cdac3b9bd864dabe98d6ef60eb65025a516187e0ae5e3bfcf686f1"
+      },
+      "events_uncompressed_sha256": "d5adc8e7532e8dc433b6955121f2f2250209bf0a0e37b10aea937945d010310b",
+      "commands": 4,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-1/launch.json",
+        "sha256": "58b2b4712e096aeb2ef5b9474ca6c38611bdfb6e73a19d843cada8b656389923"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-1/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1030-prtydns0/salutations-1/completion.txt",
+        "sha256": "3c61d3fa5c0c40b84c49d33943166560b7deda3c670fe3e7842ca7c21976c539"
+      },
+      "final_message_sha256": "3c61d3fa5c0c40b84c49d33943166560b7deda3c670fe3e7842ca7c21976c539",
+      "record": {
+        "path": "tests/trials/v1030-salutations-sol-1-2026-11-29.json",
+        "sha256": "d10057dc27fe1262c63727290d581e21f93464f21245a0d40204798a5cc52368"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    },
+    {
+      "run": 2,
+      "suite": "salutations",
+      "thread_id": "01a2254c-1137-7de0-b942-053c4633ea9b",
+      "events": {
+        "path": "tests/trials/v1030-salutations-events-2-2026-11-29.jsonl.gz",
+        "sha256": "cf92f9e458181888dd5d887a2f790efbbe52d5fee50b31e0d12b46f309bc4f91"
+      },
+      "events_uncompressed_sha256": "bbf419360a0419dbe34b1f2bc47e345740df97c442edc5a5655c3b3a42797fa8",
+      "commands": 6,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-2/launch.json",
+        "sha256": "abd98fd3d5db9f7a6b15bf5c9abe151ba851c4da046a19910d513c6cdd15fd59"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-2/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1030-prtydns0/salutations-2/completion.txt",
+        "sha256": "031ccb63c14e28809e856aa4e127dfe96fd97d974f8f93d2077fd85e5efb2072"
+      },
+      "final_message_sha256": "031ccb63c14e28809e856aa4e127dfe96fd97d974f8f93d2077fd85e5efb2072",
+      "record": {
+        "path": "tests/trials/v1030-salutations-sol-2-2026-11-29.json",
+        "sha256": "659ecd477a2db6a3ffb182aface156211826710f6fd7e61e08357ab0f0bdd956"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    },
+    {
+      "run": 3,
+      "suite": "salutations",
+      "thread_id": "01a2254c-5b86-75d2-b424-398360781e49",
+      "events": {
+        "path": "tests/trials/v1030-salutations-events-3-2026-11-29.jsonl.gz",
+        "sha256": "5dff031d321833b4cf0f5b25c0499628e1bb8d1b6689bee63ecedfbb1dbebc0f"
+      },
+      "events_uncompressed_sha256": "77a2854bff48a2f222b78afca4cd0a5774d6ecce92cae2cc8e3e27f0a6f7ea31",
+      "commands": 6,
+      "retained_startup_warning_items": [
+        {
+          "id": "item_0",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_1",
+          "type": "error",
+          "message": "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled."
+        },
+        {
+          "id": "item_2",
+          "type": "error",
+          "message": "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml."
+        }
+      ],
+      "launch": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-3/launch.json",
+        "sha256": "ddda305fc6bdea9f284706259a61023abe214b9d1d74cff9293a450f68d52704"
+      },
+      "stderr": {
+        "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/salutations-3/stderr.log",
+        "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "completion": {
+        "original_path": "/private/tmp/epp-v1030-prtydns0/salutations-3/completion.txt",
+        "sha256": "2fd87dd16c355e90e5e6c1ad498b5375cbb0d88a8b3548d04d20e500739e029b"
+      },
+      "final_message_sha256": "2fd87dd16c355e90e5e6c1ad498b5375cbb0d88a8b3548d04d20e500739e029b",
+      "record": {
+        "path": "tests/trials/v1030-salutations-sol-3-2026-11-29.json",
+        "sha256": "82c175d68b9bd023e72436082fc246d4045e6f5114217cd161ae262cc89cf788"
+      },
+      "exact_final_response_binding": "All sixteen literal response strings match the actual final agent message and CLI completion."
+    }
+  ],
+  "independent_grade_transcriptions": [
+    {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/assembly-core.json",
+      "sha256": "6066b26460324e95e4ea49bfd183bc4da6e878096db42eeb4394471f97e1326f"
+    },
+    {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/assembly-markdown.json",
+      "sha256": "cf3dda34b6187461096f3d1129ede9f584fb23f9de2b8942178f162fd924939f"
+    },
+    {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/assembly-fragments.json",
+      "sha256": "c595c0313b253016e43f2da5d7023cc2a9872846db7968b24fefde4f86bb5c4c"
+    },
+    {
+      "original_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-proofreaderpro-v1030-xIyfuTqv/assembly-salutations.json",
+      "sha256": "1006361721ed99a32fc22df53e9c77c91fb9700dff5e4471a97fdb7490b778f9"
+    }
+  ],
+  "attempts": {
+    "completed_generation_runs": 6,
+    "retried": 0,
+    "completed_generation_commands": 109,
+    "generation_command_failures": 0,
+    "generation_top_level_errors": 0,
+    "generation_guard_denials": 0,
+    "retained_startup_configuration_warning_items": 18
+  },
+  "review_process_scope": "Post-generation reviewer tooling is outside the generation attempt counts. Any reviewer-only hook denials reported separately are not generator failures, generation retries, or source/final measurement failures. Independent original grade inputs and transcription receipts remain separately retained off-repository.",
+  "limits": [
+    "Provenance identities are statements from the original trusted collector, not independent binary or model attestation.",
+    "Each stream retains three pre-command configuration/deprecation warnings encoded by the CLI as error items. These eighteen known warnings are preserved, are not command or source/final measurement failures, and were not suppressed by changing host settings.",
+    "Original host paths and identity hashes remain inert metadata; the original private launch/configuration context is retained off-repository.",
+    "Source/final execution, known-case semantic grades and GFM rendering do not establish native activation, UI delivery, clipboard behavior or universal compliance."
+  ]
+}
