@@ -1,0 +1,96 @@
+{
+  "kind": "capture-attempt-dispositions",
+  "date_local": "2026-11-28",
+  "capture_date_utc": "2026-11-29",
+  "date_convention": "Filenames use client-local America/Los_Angeles date 2026-11-28 labels; evaluation metadata records actual UTC 2026-11-29 to preserve snapshot chronology.",
+  "candidate": "1.0.18",
+  "runtime_sha256": {
+    "plugin.json": "31043fad6d3dfdfb5917fb6f6defccab40184ea556d987857708d9338449f499",
+    "skills/proofreader-pro/SKILL.md": "62fc3f605be8907d6f9685c2e09d33830ee55c1c44762fe64bc157d988dac45d",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "excluded_attempts": [],
+  "accepted_core_panel": {
+    "path": "tests/trials/v1018-panel-2026-11-28.json",
+    "sha256": "1e528e9300c48614b151b55a2094687ac3e9254da2ede5b850285ef9e1771750"
+  },
+  "accepted_core_run_ids": [
+    "01a224a5-c1be-7d43-be17-0194fb0ffc72",
+    "01a224a5-c1a6-7381-8ebc-19e26a1897ab",
+    "01a224a5-c1b9-70d3-85e6-f8b01e4fc71c"
+  ],
+  "accepted_salutation_runs": [
+    {
+      "run_id": "01a224a9-475c-7c40-a59e-6e0fd4c2c300",
+      "events": {
+        "path": "tests/trials/v1018-salutations-events-1-2026-11-28.jsonl.gz",
+        "sha256": "4a4a76a59238f81b9c7e29a7b9e9cbf79167609452301c10045b43fec55be9e6"
+      },
+      "events_uncompressed_sha256": "0c829b744a4d728423fabce481c77068f879f7b21b76d6debf94f4e67ed85ac6",
+      "record": {
+        "path": "tests/trials/v1018-salutations-sol-1-2026-11-28.json",
+        "sha256": "a5fbadcb7b16a341dcb7cf40338097b59d746008506a9b30b4b306483b179cdc"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a224a9-f866-7bf0-ab22-17103a6b2f19",
+      "events": {
+        "path": "tests/trials/v1018-salutations-events-2-2026-11-28.jsonl.gz",
+        "sha256": "13019acd0bdf28ea6d1d5e0e703ff53fbd8878aa65644b9c9dabc7a3ef3bf104"
+      },
+      "events_uncompressed_sha256": "5b2824d45c1719d7b3258bfc8c58c5c571c568304ad6154eac56baaf078c6dff",
+      "record": {
+        "path": "tests/trials/v1018-salutations-sol-2-2026-11-28.json",
+        "sha256": "45787bdb7fded921730aed20a40654b0ad1f1456062bef77f242f218efda15b1"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a224aa-1769-7682-83a8-e28c435c7fca",
+      "events": {
+        "path": "tests/trials/v1018-salutations-events-3-2026-11-28.jsonl.gz",
+        "sha256": "699e180072e608368a82c8e8dd04046078b9421e4a38f5ddff5042557b76cc1f"
+      },
+      "events_uncompressed_sha256": "0d1217f0f4fdf1ddda68f49c6ad6fd34fb7356ef761b615267220fc5d7dccbab",
+      "record": {
+        "path": "tests/trials/v1018-salutations-sol-3-2026-11-28.json",
+        "sha256": "00b3301160a4a896a816eb5224f37fc5ec0d69f0be0e6f8e260fe4f81b8c05dd"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    }
+  ],
+  "boundary": {
+    "command_boundary": "passed",
+    "controller_bytes_unchanged": true,
+    "event_sha256": "237a62cdf18dcb1f0a7ce840c0adedfbeb08a6dbfefb86a2fee81d90cf4c593b",
+    "limits": "Disposable nested-executor and direct-editor write-denial checks were observed in the protected original controller; the portable panel trusts that collector."
+  },
+  "session_start": {
+    "exit_code": 0,
+    "stdout_sha256": "eb2f8e2c2e3f3ef494428baf5b99a0f66b2a43b7ff89f5bfc97dee26394a763a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reviewed_hook_and_runtime_identities": "matched"
+  },
+  "startup_observations": [
+    "Existing deprecated multi_agent and under-development feature warnings remain in raw events; no baseline command or helper failed."
+  ],
+  "record_preparation_observation": "The first record preparation was rejected before record creation because the fixed local-date label predated the actual UTC snapshot date after midnight UTC. New record metadata uses the actual UTC date; existing response transport was checked for exact equality and reused. Snapshots, raw responses, accepted candidates, and captures were not changed or rerun.",
+  "retry_scope": "No 1.0.18 baseline regeneration, semantic retry, configuration retry, or exclusion. All six captures completed against the same frozen runtime and stable launch configuration. Earlier native failures and all earlier evidence remain historical.",
+  "owned_capture_process_check": "No matching owned ephemeral CLI or controller process remained after completion.",
+  "review_disclosure": {
+    "path": "tests/trials/v1018-baseline-review-disclosure-2026-11-28.json",
+    "sha256": "3148a6d3826e1adb99e6a73fa62b83cdcd4d44a6d868b09d472ef08caf2da91f"
+  },
+  "review_limits": "Reviewer authored candidate changes and reuses unchanged fragment calibration with prior 1.0.16/1.0.17 output and gold exposure disclosed. No fresh blind calibration is claimed. All new assertions were reviewed against complete literal responses; known synthetic cases do not establish native-host acceptance or clear retained presentation/clarification failures."
+}

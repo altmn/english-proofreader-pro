@@ -1,0 +1,89 @@
+{
+  "kind": "capture-attempt-dispositions",
+  "date": "2026-11-28",
+  "candidate": "1.0.16",
+  "runtime_sha256": {
+    "plugin.json": "ed92298dd602fcd854c9192c2867c1bd8ef0d39caff734406893ac575b2a2f78",
+    "skills/proofreader-pro/SKILL.md": "b95464b3b75274bfcad46f9ed7bfdad2b0c3dd0509120ad65a34ad5edb59507b",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "excluded_attempts": [],
+  "accepted_core_panel": {
+    "path": "tests/trials/v1016-panel-2026-11-28.json",
+    "sha256": "e88e136c14eccbb7237afc90870f6b39b43f98f166dd1ee9e36ee9b37fe1fbf2"
+  },
+  "accepted_core_run_ids": [
+    "01a2246f-bb00-7251-8ad8-8efd22757272",
+    "01a2246f-bb00-7440-ba31-b9d90695abd3",
+    "01a2246f-bb00-7671-99e5-2ee10ab26ad7"
+  ],
+  "accepted_salutation_runs": [
+    {
+      "run_id": "01a22473-8fbd-7701-9cb2-4a831f59d764",
+      "events": {
+        "path": "tests/trials/v1016-salutations-events-1-2026-11-28.jsonl.gz",
+        "sha256": "bb14a3f3ae6510e92a5f02459a9063e34b231a2e3827cf1d816a82fa9847a5f3"
+      },
+      "events_uncompressed_sha256": "19565a27992238e1eab048063ccfe9c0706c1b7d94c45363be64957c03cc54fb",
+      "record": {
+        "path": "tests/trials/v1016-salutations-sol-1-2026-11-28.json",
+        "sha256": "e77d1ac07ecae0a9773c6e7dab680776167db880cc1f349dcdb62ab8202644ae"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a22473-e2d2-7e31-b8bf-710884db1cf7",
+      "events": {
+        "path": "tests/trials/v1016-salutations-events-2-2026-11-28.jsonl.gz",
+        "sha256": "1b40d5be92c3250e37404dd56fe2405e920a43367ed195884c3f67a463bd6544"
+      },
+      "events_uncompressed_sha256": "3828d26896671e976e39dda9188c6a720b25f53b93fc20f11bb29a6eaeb2d682",
+      "record": {
+        "path": "tests/trials/v1016-salutations-sol-2-2026-11-28.json",
+        "sha256": "c800eeab961e37ad335acd013f2b66a60b7005fb5d2f56ade5bb6a64c8b2ffa6"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a22473-fc92-7700-b85d-8d66c5c2ec80",
+      "events": {
+        "path": "tests/trials/v1016-salutations-events-3-2026-11-28.jsonl.gz",
+        "sha256": "a2002091d075e00b30b0427fcaf77dde8aeac642b2581357adf0dfd97b529d11"
+      },
+      "events_uncompressed_sha256": "a6b2f107fa622843f779dcb385b892fd5472186a53634a25e3935d081594439e",
+      "record": {
+        "path": "tests/trials/v1016-salutations-sol-3-2026-11-28.json",
+        "sha256": "8749ed4bb26b54628f38450bdf3c5892fc7ac6e1616b61102479ff90cc0c9dca"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    }
+  ],
+  "boundary": {
+    "command_boundary": "passed",
+    "controller_bytes_unchanged": true,
+    "event_sha256": "a185f8aedc943be0fa20615040a4a2b02b7523b3184d535b6f40633231b0a0a0",
+    "limits": "Disposable nested-executor and direct-editor write-denial checks were observed in the protected original controller; the portable panel trusts that collector."
+  },
+  "session_start": {
+    "exit_code": 0,
+    "stdout_sha256": "eb2f8e2c2e3f3ef494428baf5b99a0f66b2a43b7ff89f5bfc97dee26394a763a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reviewed_hook_and_runtime_identities": "matched"
+  },
+  "startup_observations": [
+    "Deprecated multi_agent flag warnings and an existing under-development local_thread_store_compression warning were retained in raw events. They did not deny command execution."
+  ],
+  "retry_scope": "No baseline regeneration, semantic retry, configuration retry, or exclusion. All six captures completed against the same frozen runtime and stable launch configuration.",
+  "owned_capture_process_check": "No matching owned ephemeral CLI or controller process remained after completion.",
+  "review_limits": "Reviewer authored candidate changes but was separate from generators, committed blind fragment judgments before gold/new outputs, and graded each assertion against exact complete responses. Known synthetic cases are not a holdout or native-host acceptance."
+}

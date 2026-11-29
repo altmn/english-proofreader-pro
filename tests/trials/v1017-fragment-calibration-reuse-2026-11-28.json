@@ -1,0 +1,19 @@
+{
+  "kind": "retained-fragment-calibration-reuse",
+  "date": "2026-11-28",
+  "candidate": "1.0.17",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "current_snapshot_path": "tests/trials/v1017-fragments-2026-11-28-snapshot.json",
+  "current_snapshot_sha256": "1ee094a6081a5517da83615329e0bba6ec274c961710d9b5d41a0ee6465c00f4",
+  "retained_calibration": {
+    "path": "tests/trials/v1016-fragment-calibration-2026-11-28.json",
+    "sha256": "7bc6ec13187f22e6200a99b79390a4d8fd454d16558f0ad1e8a52340b1e560d9"
+  },
+  "retained_outcome": "six of six matched",
+  "reviewer": "Requirements agent, independent of CLI generators",
+  "disclosure": "Reviewer authored candidate changes and reuses the retained 1.0.16 calibration under unchanged fixture/rubric. Gold verdicts are now known; no new blinded calibration is claimed. New capture assertions are reviewed independently against complete literal responses.",
+  "limits": "Known synthetic regressions, not holdout or native acceptance."
+}

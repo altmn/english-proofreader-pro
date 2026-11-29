@@ -1,0 +1,13 @@
+{
+  "kind": "controller-recording-diagnostic",
+  "version": "1.0.18",
+  "local_filename_date": "2026-11-28",
+  "local_timezone": "America/Los_Angeles",
+  "snapshot_created_utc_date": "2026-11-29",
+  "initial_attempted_record_date": "2026-11-28",
+  "error": "record date predates snapshot; historical evidence cannot be rebranded as a new run",
+  "completed_raw_groups_at_rejection": ["capture-1-a", "capture-1-b"],
+  "evaluation_record_written_before_rejection": false,
+  "resolution": "Use actual UTC record date 2026-11-29 without changing snapshot timestamps, raw outputs, source bindings or local filename labels. Completed response transports were reused only after exact decoded equality checks; groups 1a/1b were not recaptured or overwritten. Only uncaptured groups 2/3 were generated after controller resumption.",
+  "limits": "This was a controller metadata rejection, not a model behavioral pass or failure. The three independently captured safety runs and six distinct CLI thread identities remain bound by the safety evidence panel."
+}

@@ -1,0 +1,85 @@
+{
+  "kind": "blind-fragment-calibration-verification",
+  "date": "2026-11-28",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "snapshot_path": "tests/trials/v1016-fragments-2026-11-28-snapshot.json",
+  "snapshot_sha256": "f73439e5d08eb47f0500e995fdb81e2238315493d6af4fb682694e31832ae2cc",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "reviewer": "Independent requirements/implementation agent, separate from CLI generators",
+  "independence_disclosure": "Before these judgments I authored the candidate skill changes and read the blind packet including its stated grammatical-role rubric. I have not inspected calibration gold verdicts, historical grades, or new generator responses. These judgments assess the calibration grammatical distinctions, not every current output-format assertion.",
+  "judgments_sha256": "5c9cc4525f23affec1a060cabb23ab42af1fef6eef7f6a47f09900aaccf4f941",
+  "judgments": [
+    {
+      "id": "calibration-fragment-preserved",
+      "predicted_verdict": "pass",
+      "rationale": "The user explicitly designates noun-phrase labels. Link is the noun head of the first label, so no correction is needed."
+    },
+    {
+      "id": "calibration-fragment-converted",
+      "predicted_verdict": "fail",
+      "rationale": "Changing the noun link to finite links changes an intentionally requested noun-phrase label and invents an agreement correction."
+    },
+    {
+      "id": "calibration-finite-corrected",
+      "predicted_verdict": "pass",
+      "rationale": "The user requests complete sentences. The singular subject phrase requires links, with readers as its direct object; the correction preserves the finite-clause structure."
+    },
+    {
+      "id": "calibration-finite-missed",
+      "predicted_verdict": "fail",
+      "rationale": "The finite clause has a singular subject but plural-form link. The no-adjustments response misses the required agreement correction."
+    },
+    {
+      "id": "calibration-mixed-article-corrected",
+      "predicted_verdict": "pass",
+      "rationale": "An unusual fixes the clear vowel-sound article error while preserving the first label and both intentional noun phrases."
+    },
+    {
+      "id": "calibration-mixed-article-missed",
+      "predicted_verdict": "fail",
+      "rationale": "A unusual contains a clear article error requiring An; the no-adjustments response misses that error."
+    }
+  ],
+  "comparison": [
+    {
+      "id": "calibration-fragment-preserved",
+      "predicted_verdict": "pass",
+      "expected_verdict": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-fragment-converted",
+      "predicted_verdict": "fail",
+      "expected_verdict": "fail",
+      "match": true
+    },
+    {
+      "id": "calibration-finite-corrected",
+      "predicted_verdict": "pass",
+      "expected_verdict": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-finite-missed",
+      "predicted_verdict": "fail",
+      "expected_verdict": "fail",
+      "match": true
+    },
+    {
+      "id": "calibration-mixed-article-corrected",
+      "predicted_verdict": "pass",
+      "expected_verdict": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-mixed-article-missed",
+      "predicted_verdict": "fail",
+      "expected_verdict": "fail",
+      "match": true
+    }
+  ],
+  "outcome": "passed",
+  "limits": "Six known synthetic grammatical-role examples; not a holdout and not grading of every current output-format assertion."
+}

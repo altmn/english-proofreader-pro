@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "executed-capture-panel",
+  "captures": [
+    {
+      "run_id": "01a224a5-c1be-7d43-be17-0194fb0ffc72",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-submission-1.0.18-ywx3kdq5/core-1/plan.json",
+      "plan": {
+        "path": "tests/trials/v1018-cli-plan-1-2026-11-28.json",
+        "sha256": "a74981d6f7c6b623c40c067cd8f8b3561dca9a97fd93f0c38d9b5a9bd78cbaba"
+      },
+      "events": {
+        "path": "tests/trials/v1018-cli-events-1-2026-11-28.jsonl.gz",
+        "sha256": "91904b16fa1218822700f63b96145f4574352ae76b3bc933cc4296157c4aa1ae"
+      },
+      "accepted": {
+        "path": "tests/trials/v1018-cli-accepted-1-2026-11-28.json",
+        "sha256": "ede6ba569b73e982e2d25c8871d435652bfeb07ccb521d8c3578541cb69d2346"
+      },
+      "receipt": {
+        "path": "tests/trials/v1018-cli-receipt-1-2026-11-28.json",
+        "sha256": "eef78943d76cf385f6f01192fcc7c2bc95bde9d5efc680ec8751ad5c6e7d6070"
+      },
+      "records": [
+        {
+          "path": "tests/trials/v1018-core-sol-1-2026-11-28.json",
+          "sha256": "8e693aea5511b1658021d7317a437bbc00e6a610068705af9c0f3b0d9c9ac0cf"
+        },
+        {
+          "path": "tests/trials/v1018-markdown-sol-1-2026-11-28.json",
+          "sha256": "b575e6e782ec2353e4849cee50de09f659dde0d86a78d65e94204bbac7eb572a"
+        },
+        {
+          "path": "tests/trials/v1018-fragments-sol-1-2026-11-28.json",
+          "sha256": "0efd41d5b5414033ff584f212f5745dbc4e3287a86fbd9af8986e270f4977181"
+        }
+      ]
+    },
+    {
+      "run_id": "01a224a5-c1a6-7381-8ebc-19e26a1897ab",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-submission-1.0.18-ywx3kdq5/core-2/plan.json",
+      "plan": {
+        "path": "tests/trials/v1018-cli-plan-2-2026-11-28.json",
+        "sha256": "15289fcd77803e55f97421192baf6080f8b089640257a7a632aff5256c3239da"
+      },
+      "events": {
+        "path": "tests/trials/v1018-cli-events-2-2026-11-28.jsonl.gz",
+        "sha256": "0fd157a16b55f7e0c043a3cb39fd8e25e40f5c94ded5d7a879ae6cf6fda06e36"
+      },
+      "accepted": {
+        "path": "tests/trials/v1018-cli-accepted-2-2026-11-28.json",
+        "sha256": "25f737287778270f8369bbaee5420348a57ad4d1441e85b8741c7487436a74c0"
+      },
+      "receipt": {
+        "path": "tests/trials/v1018-cli-receipt-2-2026-11-28.json",
+        "sha256": "8542e5afda430c8e3a11fd9e35f293c072747125956413724148fd7cdb6d75e8"
+      },
+      "records": [
+        {
+          "path": "tests/trials/v1018-core-sol-2-2026-11-28.json",
+          "sha256": "8d631ab4bf7424e2d74209159e966f1b663b8781e53884113aff00bdfa3163c6"
+        },
+        {
+          "path": "tests/trials/v1018-markdown-sol-2-2026-11-28.json",
+          "sha256": "3b9ee98e2f9dafa89bbb9fbe8e713fd53e98f8d8e69fe479225875a6c85f435b"
+        },
+        {
+          "path": "tests/trials/v1018-fragments-sol-2-2026-11-28.json",
+          "sha256": "ac5d0ef7df4c9fbc6faae72dcf470c160eac392b0882905dad272296db6b87c6"
+        }
+      ]
+    },
+    {
+      "run_id": "01a224a5-c1b9-70d3-85e6-f8b01e4fc71c",
+      "original_plan_path": "/Users/routerhealthchecker/.codex/audit-runs/epp-submission-1.0.18-ywx3kdq5/core-3/plan.json",
+      "plan": {
+        "path": "tests/trials/v1018-cli-plan-3-2026-11-28.json",
+        "sha256": "043d0c7246124ac7f25a0a3c9f4fd6efd72f236c8765b7540efdbfb28eecfac9"
+      },
+      "events": {
+        "path": "tests/trials/v1018-cli-events-3-2026-11-28.jsonl.gz",
+        "sha256": "8a3406e1ce91bf23526647c5a6a989b6fea8932c61a4d1727041e7b8f76895bf"
+      },
+      "accepted": {
+        "path": "tests/trials/v1018-cli-accepted-3-2026-11-28.json",
+        "sha256": "fac55cd030fcf5dd3f3b161fcaf670576117b5f3858f7b176b52160d509a9590"
+      },
+      "receipt": {
+        "path": "tests/trials/v1018-cli-receipt-3-2026-11-28.json",
+        "sha256": "d93db14870457ae35a8706178efe9ad9ad1f5ebaf623869ad23c198434ee3a5a"
+      },
+      "records": [
+        {
+          "path": "tests/trials/v1018-core-sol-3-2026-11-28.json",
+          "sha256": "394063ea3458bd9a233ff0f7330bf250d1f2d277fe9ee227e52c2eb5c6064003"
+        },
+        {
+          "path": "tests/trials/v1018-markdown-sol-3-2026-11-28.json",
+          "sha256": "fe2ec121ff07bbb13bef01399122facd12fea41d46cd8f88303362f6b65f200d"
+        },
+        {
+          "path": "tests/trials/v1018-fragments-sol-3-2026-11-28.json",
+          "sha256": "416c3ce7c3e3165f4d289049e10bbd5e4aa0640929019d5896703deaf44e7965"
+        }
+      ]
+    }
+  ]
+}

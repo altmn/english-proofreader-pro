@@ -89,6 +89,24 @@ class RenderEvidenceTests(unittest.TestCase):
             "v1015-markdown-sol", "2026-11-28",
         )
 
+    def test_v1016_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1016-markdown-render-2026-11-28.json",
+            "v1016-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1017_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1017-markdown-render-2026-11-28.json",
+            "v1017-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1018_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1018-markdown-render-2026-11-28.json",
+            "v1018-markdown-sol", "2026-11-28",
+        )
+
     def test_native_chrome_clipboard_evidence_preserves_actual_source(self) -> None:
         proof = evaluate.load_json(
             ROOT / "tests/trials/native-markdown-chrome-1.0.15-2026-11-28.json", "native copy evidence")

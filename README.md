@@ -2,7 +2,7 @@
 
 # English Proofreader Pro
 
-Refine a draft or write something from scratch in American English.
+Polish American English text while keeping your meaning, voice, and formatting. Review a copyable result and a complete list of edits; already-correct text stays as it is. You can also request a rewrite, shortening, or a new draft.
 
 ```diff
 - A software issue at a single company put on hold all US real estate market.
@@ -10,6 +10,8 @@ Refine a draft or write something from scratch in American English.
 ```
 
 [Try it](#try-it) · [Get started](#get-started) · [Get help](#get-help) · [Update or remove](#update-disable-or-remove) · [Technical details](#technical-details)
+
+Before submitting text, replace real payment-card details, patient-identifying health information, government identifiers, passwords, and other live secrets with placeholders. The skill stops an entire submission containing apparent real restricted data and asks for sanitized text. Clearly fictional examples, nonfunctional placeholders, and generic health or technical discussion remain supported. See [Privacy](PRIVACY.md#text-to-exclude).
 
 ---
 

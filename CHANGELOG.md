@@ -2,6 +2,48 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [1.0.18] - 2026-11-28
+
+### Changed
+
+- Move the contextual restricted-data preflight immediately after Activation, before editing or drafting examples, while identifying the complete source first. Summarize the stop in skill discovery and distinguish product scope from user-overridable editing/style defaults.
+- Require the fixed sanitized-resubmission request alone: no automatic redaction, partial safe-sentence edit, count convention, or measurement prelude. Ordinary consent does not expand this scope; fictional/nonfunctional examples and contextual clarification remain supported.
+
+### Validation
+
+- The 1.0.17 native Chat check automatically redacted and edited a live-secret fixture before the fixed stop, and added a count-convention prelude in a separate count fixture. All fixture values were synthetic. Preserve these failures; 1.0.18 needs the focused native preflight gate before broader fresh captures. No fresh acceptance is claimed by this entry. The native fresh-draft format failure remains separate, and EPP-001's existing non-blocking policy is unchanged.
+
+## [1.0.17] - 2026-11-28
+
+### Private candidate
+
+- Saved for private acceptance testing; no GitHub release was published. Native Chat and Safari fresh-draft format failures remain recorded. A later native live-secret check violated the fixed-stop-only contract, leading to the focused 1.0.18 preflight change.
+
+### Changed
+
+- Make fresh drafts use the ordinary-chat plain-text code-block route in the skill discovery description and an early example, including emails and thank-you notes. Keep editable output available when the actual user explicitly requests it. Preserve supplied facts, the existing pronoun rule, and the absence of fictional Changes lists.
+
+### Validation
+
+- The private 1.0.16 Safari check returned a fresh draft in an editable writing block, violating the default output contract. The 1.0.17 prominence change did not clear that failure in native Chat/Safari. Preserve those outcomes and earlier source-bound checks as historical evidence; they do not accept changed 1.0.18 bytes. EPP-001 remains the existing non-blocking native-counting issue.
+
+## [1.0.16] - 2026-11-28
+
+### Private candidate
+
+- Saved for private acceptance testing; no GitHub release was published. A native Safari fresh-draft output-format failure led to the 1.0.17 repair.
+
+### Changed
+
+- Present the preservation, copyable-output, and complete-Changes workflow with the subtitle "Polish text, keep your voice." Keep exact counts and quantitative shortening conditional on successful bundled-helper execution.
+- Stop the whole submission when context indicates apparent real restricted personal information or live secrets. Request a sanitized resubmission before editing, quoting, counting, or using tools; do not silently redact or partially return the source. Use contextual clarification for material uncertainty and preserve normal handling of fictional examples, placeholders, sanitized text, and generic discussion.
+- Explain the new handling boundary in setup, privacy, architecture, and submission guidance without promising guaranteed detection, legal compliance, or directory approval.
+
+### Validation and release policy
+
+- Changed skill and manifest bytes require fresh source-bound evidence; historical passes are retained for their recorded candidates. See [validation evidence](tests/RESULTS.md) for actual results and remaining native-host limits.
+- EPP-001 remains a non-blocking known issue for native character and letter calculation. Deterministic helper correctness, evidence integrity, source isolation, literal clipboard fidelity, complete Changes, and other required regressions retain their existing checks.
+
 ## [1.0.15] - 2026-11-28
 
 ### Fixed

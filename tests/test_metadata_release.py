@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -73,8 +74,12 @@ class MetadataReleaseTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         for directory in ("scripts", "tests", "skills", "assets"):
             shutil.copytree(ROOT / directory, self.root / directory, ignore=shutil.ignore_patterns("__pycache__"))
-        for path in ("LICENSE", "PRIVACY.md"):
-            shutil.copyfile(ROOT / path, self.root / path)
+        shutil.copyfile(ROOT / "LICENSE", self.root / "LICENSE")
+        # The receipt accepts the historical policy, independent of later releases.
+        privacy = (ROOT / "tests/metadata-baseline-1.0.9-privacy.md").read_bytes()
+        self.assertEqual(hashlib.sha256(privacy).hexdigest(),
+                         RECEIPT["baseline_runtime_sha256"]["PRIVACY.md"])
+        (self.root / "PRIVACY.md").write_bytes(privacy)
         skill = SNAPSHOT["skill"]
         (self.root / skill["path"]).write_bytes(skill["text"].encode("utf-8"))
         for resource in SNAPSHOT["resources"]:

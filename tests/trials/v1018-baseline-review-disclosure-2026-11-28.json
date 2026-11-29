@@ -1,0 +1,31 @@
+{
+  "candidate_version": "1.0.18",
+  "review_date_utc": "2026-11-29",
+  "reviewer_role": "Candidate skill/manifest/docs author, separate from all CLI generators; independent assertion review, not blind or holdout.",
+  "prior_exposure": "Reviewed prior 1.0.16 and 1.0.17 outputs, unchanged rubric, and fragment gold after retained 1.0.16 blind calibration; that calibration is reused, not rerun as fresh blind.",
+  "review_scope": "Read all 123 complete current source/response pairs and every assertion; preserved original ambiguous Markdown phrase-link interpretation and independently reviewed all actual Changes edits/omissions.",
+  "measurement_basis": "Exact successful source/final command stdout for these captures, not evaluator recounts or model claims.",
+  "render_basis": "Literal returned Markdown/encoded full quotations plus the separate actual twelve-response GFM proof.",
+  "verdicts": {
+    "core": 249,
+    "markdown": 111,
+    "fragments": 51,
+    "salutations": 132
+  },
+  "all_pass": true,
+  "captured_input_record_sha256_unchanged": {
+    "core-1/ungraded-core.json": "08930aa3b3df72b401252e810602b6875bf3f88a082fb9882b36c51ff19b3c0f",
+    "core-2/ungraded-core.json": "2924ea6b7caa067187858d9ccfae4f8c71cb111706f67cc5f94648a7660d5e69",
+    "core-3/ungraded-core.json": "5a8055587606ce6af6f32bedeb12231407b04e45adda1008e331db33147c0515",
+    "core-1/ungraded-markdown.json": "1ec2583f2ed4d786bfafe3f19ef9ae3944f2aa0830153e15c85060c4f352a304",
+    "core-2/ungraded-markdown.json": "505afd0cc01a904e4227d848edf64fcc9edb60b06bf90304bc0dda20a073904f",
+    "core-3/ungraded-markdown.json": "e62f5bc5585a1df8053961f23eab0e87cd208c0638cc37822e596efac8d1aed0",
+    "core-1/ungraded-fragments.json": "4ca478614b3d60045bea2b3ece6100c40e133a5dac2f82b4a06d76913b11d41c",
+    "core-2/ungraded-fragments.json": "c9a6281a93c0ddc0e076005a0adeda990cfa4c658e001d539e9ad1adda0198d7",
+    "core-3/ungraded-fragments.json": "1a63fdc41f317954acf02655a167235f2880cba378e6fb87533d0fd5ccb522d7",
+    "salutations-1/ungraded-record.json": "77a5e19722a0359e3960f8080795603d948cbd2f9cec583a5eacf83589c6a024",
+    "salutations-2/ungraded-record.json": "b67135d188bc73012e1078dee9253565bc4f7ed9bd78a76be76912a6efa4e32e",
+    "salutations-3/ungraded-record.json": "abb0c9db1c452ef34a814be8eee3f626f43c34f25016cd9c408c87895762481f"
+  },
+  "limits": "Known synthetic CLI regressions do not clear native Safari/Chat format or clarification failures, establish loaded native bytes, authenticate the event collector, or guarantee marketplace approval."
+}

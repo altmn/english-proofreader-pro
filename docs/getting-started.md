@@ -12,6 +12,8 @@ For an AI-guided route, use the [setup prompts](../README.md#get-started). This 
 
 The release includes a plugin ZIP and detached SHA-256 checksum. Check package/version and checksum before import. Source changes after a release are not automatically included in it. An ordinary ChatGPT chat can explain the route; pasting a prompt does not install a plugin. Do not use the publisher submission portal as a personal installation workflow. See [OpenAI's plugin guidance](https://learn.chatgpt.com/docs/plugins).
 
+Before submitting text, replace real payment-card details, patient-identifying health information, government identifiers, passwords, and other live secrets with nonfunctional placeholders. If context indicates restricted data is present, the skill stops the whole submission and asks for sanitized text instead of automatically redacting or editing part of it. Clearly fictional examples and generic health or public technical discussion remain supported. This handling instruction does not prevent the host from receiving text already submitted. See [Privacy](../PRIVACY.md#text-to-exclude).
+
 ## Install in Codex from source
 
 You need Git, Python 3.11+, and a current Codex CLI with `codex plugin` support. No third-party Python packages or API keys are needed to build.
@@ -37,7 +39,7 @@ If the CLI rejects a reasoning setting, choose a supported setting or update the
 3. Try the [email example](../README.md#try-it). Expect revised text and actual changes for edited supplied text; already-correct text is left alone. New drafts do not receive fictional correction lists.
 4. Select the skill again for every message you want it to handle, including follow-ups.
 
-The new picker labels require installed-host verification. Discovery does not establish successful execution of a release. See [compatibility](host-compatibility.md) and [results](../tests/RESULTS.md).
+Discovery does not establish successful execution of a release. Check the intended entry and behavior in the host you use; a passing desktop observation does not establish mobile behavior. Exact counts and quantitative shortening require successful execution of the bundled helper. Without it, ordinary editing remains available and the skill must report the measurement limitation. See [compatibility](host-compatibility.md) and [results](../tests/RESULTS.md).
 
 ## Update, disable, or remove
 

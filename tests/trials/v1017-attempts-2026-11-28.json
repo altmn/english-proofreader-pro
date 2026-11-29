@@ -1,0 +1,93 @@
+{
+  "kind": "capture-attempt-dispositions",
+  "date": "2026-11-28",
+  "candidate": "1.0.17",
+  "runtime_sha256": {
+    "plugin.json": "0c5e6264ecbd1b0df3392eac85ea76948604b1c3a9ac9314a88b8e88a334c415",
+    "skills/proofreader-pro/SKILL.md": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "excluded_attempts": [],
+  "accepted_core_panel": {
+    "path": "tests/trials/v1017-panel-2026-11-28.json",
+    "sha256": "bbd7bc53447c28a37f3a3fcfd86b81b10562c439bb4df21b602afbecfa4ed66a"
+  },
+  "accepted_core_run_ids": [
+    "01a22484-65da-7cd0-8854-70045b37b52c",
+    "01a22484-65da-7093-8523-4ad793555e29",
+    "01a22484-65da-7592-96b9-5d183140fe6e"
+  ],
+  "accepted_salutation_runs": [
+    {
+      "run_id": "01a22488-3d47-7d61-aedd-434f87bd2ae7",
+      "events": {
+        "path": "tests/trials/v1017-salutations-events-1-2026-11-28.jsonl.gz",
+        "sha256": "f5eac43ea5ccbfc5159898b8f5490638091c0d0fdb1071c4dcc8817145468a43"
+      },
+      "events_uncompressed_sha256": "5d9e60528f88bdba7081ab2fecde7f5eb20a703065a830635a481f0805aff264",
+      "record": {
+        "path": "tests/trials/v1017-salutations-sol-1-2026-11-28.json",
+        "sha256": "1e293017f030246cbd69f61953daf9ace63ff88d7d92ea8ea40fb2c05f758252"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a22488-c661-7293-bb32-c27290be7f88",
+      "events": {
+        "path": "tests/trials/v1017-salutations-events-2-2026-11-28.jsonl.gz",
+        "sha256": "1fa1555978868197f24b26187b1251bcfe14d07439012964d005562c9b567632"
+      },
+      "events_uncompressed_sha256": "af9e203a95f06a65e29281ac7fae22e71d826a9e56f138d359c9ad17bdc0eb15",
+      "record": {
+        "path": "tests/trials/v1017-salutations-sol-2-2026-11-28.json",
+        "sha256": "5f242183b1be5874887b8f20ab64998dc526efe9a7a05b77f7e19def0f7d4168"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    },
+    {
+      "run_id": "01a22488-d989-7d90-bfb8-a2d4004b8003",
+      "events": {
+        "path": "tests/trials/v1017-salutations-events-3-2026-11-28.jsonl.gz",
+        "sha256": "8354463b455e7892070b553cfb194b37683c380ffa1e86e5cb9a33d8554932ec"
+      },
+      "events_uncompressed_sha256": "572aa1dea362e3db1b73446be4fa06091e4233067cad584448b385d707c30b07",
+      "record": {
+        "path": "tests/trials/v1017-salutations-sol-3-2026-11-28.json",
+        "sha256": "c74ce286c88c15fa117e66239a49c40fa91fcec4b707d6e6f12f74d2681ab04c"
+      },
+      "exit_code": 0,
+      "host_configuration_sha256": "069375f3502daaf379de74012858996f3537796b7010274d6cf02ee78b9f88a3",
+      "configuration_and_runtime_unchanged": true
+    }
+  ],
+  "boundary": {
+    "command_boundary": "passed",
+    "controller_bytes_unchanged": true,
+    "event_sha256": "cf35e8ba8394f0752ca043d3717abfdced3974b5bbb7cf570e700ec583834893",
+    "limits": "Disposable nested-executor and direct-editor write-denial checks were observed in the protected original controller; the portable panel trusts that collector."
+  },
+  "session_start": {
+    "exit_code": 0,
+    "stdout_sha256": "eb2f8e2c2e3f3ef494428baf5b99a0f66b2a43b7ff89f5bfc97dee26394a763a",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reviewed_hook_and_runtime_identities": "matched"
+  },
+  "startup_observations": [
+    "Existing deprecated multi_agent and under-development feature warnings remain in raw events; no baseline command or helper failed."
+  ],
+  "retry_scope": "No 1.0.17 baseline regeneration, semantic retry, configuration retry, or exclusion. All six captures completed against the same frozen runtime and stable launch configuration. The separate 1.0.16 native failure and all earlier evidence remain historical.",
+  "owned_capture_process_check": "No matching owned ephemeral CLI or controller process remained after completion.",
+  "review_disclosure": {
+    "path": "tests/trials/v1017-baseline-review-disclosure-2026-11-28.json",
+    "sha256": "677ac066090b6664bd80b387f35ce8580e0a98e3e21934e84545e599c242f18b"
+  },
+  "review_limits": "Reviewer authored candidate changes and reuses unchanged fragment calibration with prior 1.0.16 output/gold exposure disclosed. No fresh blind calibration is claimed. All new assertions were reviewed against complete literal responses; known synthetic cases do not establish native-host acceptance or clear its retained draft-format failure."
+}

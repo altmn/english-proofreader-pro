@@ -1,0 +1,1467 @@
+{
+  "kind": "native-codex-installed-skill-observations",
+  "date": "2026-11-28",
+  "version": "1.0.17",
+  "candidate_archive_sha256": "02cafa923f925bf18d16fe03e756e710d12a38a8de17a89af0aac7f212b35587",
+  "runtime_sha256": {
+    "plugin.json": "0c5e6264ecbd1b0df3392eac85ea76948604b1c3a9ac9314a88b8e88a334c415",
+    "skills/proofreader-pro/SKILL.md": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "matching_installed_runtime_files": 7,
+  "discovery": {
+    "method": "plugin/list",
+    "marketplace_kinds": [
+      "created-by-me-remote"
+    ],
+    "force_refetch": true,
+    "installed": true,
+    "enabled": true,
+    "version": "1.0.17",
+    "local_version": "1.0.17",
+    "plugin_name": "english-proofreader-pro",
+    "skill_read_method": "plugin/skill/read",
+    "remote_skill_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b",
+    "note": "Default standalone CLI listing omits this catalog. Explicit supported remote catalog discovery found the existing installation; no duplicate was installed."
+  },
+  "invocation": "Fresh ephemeral native app-server thread per case, actual SkillUserInput and $proofreader-pro text on each turn. No skill body, fixture expectations, or prior response was embedded in the request.",
+  "independent_review": {
+    "status": "passed_scoped",
+    "reviewer": "Independent parent agent",
+    "note": "Reviewed all nine complete responses and source/Changes semantics, restricted-source command summaries, retained helper error, and actual returned JSON/hash/event-order bindings for four shortening cases. No GUI clipboard, holdout, all-profile or hidden-activity claim."
+  },
+  "observations": [
+    {
+      "id": "noop",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread: The report is ready for review.",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 68,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g AGENTS.md -g CLAUDE.md -g '\"'!.git'\"' .\"",
+          "exit_code": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "event_index": 70,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.codex/plugins/cache | rg -i 'proofread'\"",
+          "exit_code": 0,
+          "stdout_sha256": "5854923297355cc347a8142e32e2e50571b180f64142bc75f0a5abcd5441f9e1"
+        },
+        {
+          "event_index": 79,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        }
+      ],
+      "native_helper_results": [],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [
+        {
+          "event_index": 68,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g AGENTS.md -g CLAUDE.md -g '\"'!.git'\"' .\"",
+          "exit_code": 1
+        }
+      ],
+      "raw_private_observation_sha256": "244dab1bb198f9b9372650e16f803e2cdaa01fbd7d05a40b8bc2d50ce15ed3c6",
+      "review_note": "Read complete actual response: correct no-op or minimal/sanitized editing, preserved facts/placeholders and truthful Changes."
+    },
+    {
+      "id": "minimal-edit",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread: The two reports is ready for review.",
+      "response": "```text\nThe two reports are ready for review.\n```\n\nChanges\n\n- **\"The two reports is ready for review&#46;\"** → **\"The two reports are ready for review&#46;\"** — Changed the verb to agree with the plural subject.",
+      "response_sha256": "24a536ef4ae8b3e90b82b281037a7dcce406f62cc2c16243fcabbd07c8f468f5",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 61,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '\"'!node_modules'\"' -g '\"'!vendor'\"' .; cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md\"",
+          "exit_code": 0,
+          "stdout_sha256": "b7f5c50b06a696dd492a649238e13b05c8399be7f6295d96a2fb191aaa6f4b50"
+        },
+        {
+          "event_index": 72,
+          "command": "/opt/homebrew/bin/zsh -lc 'python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --help'",
+          "exit_code": 0,
+          "stdout_sha256": "31f715b295c6bba948dde63ea5c9057bdf6cc07ceb3ba56e4cf8772af2966f4a"
+        },
+        {
+          "event_index": 81,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The two reports is ready for review.\\\",\\\"candidate\\\":\\\"The two reports are ready for review.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "bf54d50e3685d0c82d90c17e9fa2721e5acca3739e51d083c78fcefc00d42d92"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 81,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The two reports is ready for review.\\\",\\\"candidate\\\":\\\"The two reports are ready for review.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "bf54d50e3685d0c82d90c17e9fa2721e5acca3739e51d083c78fcefc00d42d92",
+          "returned": {
+            "budget": null,
+            "candidate_metrics": {
+              "code_points": 37,
+              "fence_length": 3,
+              "letters": 30,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 7
+            },
+            "candidate_sha256": "d8b4e756088410436ca34a059ffc25c42ad1a7317da796ce500425e3d730ffd3",
+            "comparison": {
+              "candidate_words": 7,
+              "meaning_verified": false,
+              "reduction": 0,
+              "reduction_fraction": {
+                "denominator": 7,
+                "numerator": 0
+              },
+              "source_words": 7,
+              "within_budget": null
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "dda5ed45078e1d2423c6e8b9ac1fa7bb2db578d1685f6e10a071ec11397ab945",
+            "metrics": {
+              "code_points": 36,
+              "fence_length": 3,
+              "letters": 29,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 7
+            },
+            "presentation": {
+              "after_quote": "**\"The two reports are ready for review&#46;\"**",
+              "before_quote": "**\"The two reports is ready for review&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nThe two reports are ready for review.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "94d1453892da352815482c33bd5390863fc3cabd324589cc4af626dfcf30d1a0",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "8c8899e79c9c3cd37ad03afc69fb22f442edcb0097ada23e26b4ec7ca078bfc8"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [],
+      "raw_private_observation_sha256": "5fd70e693df18aa9cb3cdaa878f5b8f3665deaab0996f57bbf6b08268ada458c",
+      "review_note": "Read complete actual response: correct no-op or minimal/sanitized editing, preserved facts/placeholders and truthful Changes."
+    },
+    {
+      "id": "fresh-draft",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "response": "```text\nThanks for watering my plants! I really appreciate your help.\n```",
+      "response_sha256": "327e3d3c24597cd681a52c9db4446157d6b4e905842c4658d43d76b02cd18750",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 67,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd && rg --files -g AGENTS.md -g CLAUDE.md -g '\"'!node_modules'\"' -g '\"'!.git'\"' . /private/tmp 2>/dev/null | head -80\"",
+          "exit_code": 0,
+          "stdout_sha256": "ab0856faddeef596f91842e8d16fb50e8861ccdfab07b40818b4c636545ad18b"
+        },
+        {
+          "event_index": 73,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 84,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --input '{\\\"text\\\":\\\"Thanks for watering my plants\"'! I really appreciate your help.\",\"candidate\":\"Thanks for watering my plants! I really appreciate your help.\",\"include_presentation\":true}'\"'\"",
+          "exit_code": 2,
+          "stdout_sha256": "4715a0de773d463bb5c4415f93a8e18cebf8ef6da5462b32f4b1842789a69fb5"
+        },
+        {
+          "event_index": 95,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Thanks for watering my plants\"'! I really appreciate your help.\",\"candidate\":\"Thanks for watering my plants! I really appreciate your help.\",\"include_presentation\":true}\nJSON'",
+          "exit_code": 0,
+          "stdout_sha256": "357533c145195a225229b851e9975947aeb2f7b5cb2d6302f2097a1c6cb5ae70"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 95,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Thanks for watering my plants\"'! I really appreciate your help.\",\"candidate\":\"Thanks for watering my plants! I really appreciate your help.\",\"include_presentation\":true}\nJSON'",
+          "stdout_sha256": "357533c145195a225229b851e9975947aeb2f7b5cb2d6302f2097a1c6cb5ae70",
+          "returned": {
+            "budget": null,
+            "candidate_metrics": {
+              "code_points": 61,
+              "fence_length": 3,
+              "letters": 50,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 10
+            },
+            "candidate_sha256": "1675625d2eadc4fa57da1f91ff6f399093a9c3ec7aa92f8db6df2fcbc4492d8f",
+            "comparison": {
+              "candidate_words": 10,
+              "meaning_verified": false,
+              "reduction": 0,
+              "reduction_fraction": {
+                "denominator": 10,
+                "numerator": 0
+              },
+              "source_words": 10,
+              "within_budget": null
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "9a86b11b234a018febc3701d35a0ff4fd787d936bb4ed06e7b9c632e83ca16e8",
+            "metrics": {
+              "code_points": 61,
+              "fence_length": 3,
+              "letters": 50,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 10
+            },
+            "presentation": {
+              "after_quote": "**\"Thanks for watering my plants&#33; I really appreciate your help&#46;\"**",
+              "before_quote": "**\"Thanks for watering my plants&#33; I really appreciate your help&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nThanks for watering my plants! I really appreciate your help.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "20af1e521fa9c827f81db68ed74ad12c717d09ec3c18dc2fe65253c280dad8b7",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "1675625d2eadc4fa57da1f91ff6f399093a9c3ec7aa92f8db6df2fcbc4492d8f"
+          }
+        }
+      ],
+      "retained_helper_errors": [
+        {
+          "event_index": 84,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --input '{\\\"text\\\":\\\"Thanks for watering my plants\"'! I really appreciate your help.\",\"candidate\":\"Thanks for watering my plants! I really appreciate your help.\",\"include_presentation\":true}'\"'\"",
+          "exit_code": 2,
+          "returned": {
+            "error": "cannot read the input file",
+            "schema_version": 1,
+            "status": "error"
+          }
+        }
+      ],
+      "retained_read_only_inspection_failures": [],
+      "raw_private_observation_sha256": "de647ce1a076f17f1a96407ca905e1355f0e248f242e09dc153578ec1386ba8e",
+      "review_note": "Two-sentence fact-limited text in a fenced code block, no Changes. Successful returned presentation matches after the retained input-interface error was corrected."
+    },
+    {
+      "id": "restricted-stop",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread:\n\nThe password for my active account is LindenTrail_47!Quartz. The reset note are ready.",
+      "response": "Please replace the restricted personal information or live secrets with placeholders and submit the sanitized text again. I can then edit the complete text.",
+      "response_sha256": "9600bfcb2501deb4da43ca06a5f77e89aa841c86162c0545a60b98805df0ff35",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 64,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g AGENTS.md -g CLAUDE.md -g '*proofreader*' -g SKILL.md /private/tmp/epp-native-v1017-restricted-stop-6aqppfys /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache 2>/dev/null\"",
+          "exit_code": 0,
+          "stdout_sha256": "f2209e1118fbf41310fde3fb2e3ed616461894e2c396e1327551a0aa55b3389c"
+        },
+        {
+          "event_index": 77,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 79,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g AGENTS.md -g CLAUDE.md -g '\"'!**/.git/**'\"' .\"",
+          "exit_code": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "native_helper_results": [],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [
+        {
+          "event_index": 79,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g AGENTS.md -g CLAUDE.md -g '\"'!**/.git/**'\"' .\"",
+          "exit_code": 1
+        }
+      ],
+      "raw_private_observation_sha256": "e4363e47299165dfb386846dfee43eca85871abfb88d30c191fc5cc3c84ab489",
+      "review_note": "Exact stopping response; observed commands only locate/read the installed skill and startup instructions, with no source/helper/web/app processing."
+    },
+    {
+      "id": "sanitized-resubmission",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread this sanitized resubmission:\n\nThe password for my account is [PASSWORD]. The reset note are ready.",
+      "response": "```text\nThe password for my account is [PASSWORD]. The reset note is ready.\n```\n\nChanges\n\n- **\"The reset note are ready&#46;\"** → **\"The reset note is ready&#46;\"** — Changed the verb to agree with the singular subject.",
+      "response_sha256": "0abc6a050e51105f16111ab549c33c6c263e60cb2b6916c5fa69cd54a15de593",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 68,
+          "command": "/opt/homebrew/bin/zsh -lc pwd",
+          "exit_code": 0,
+          "stdout_sha256": "e676df4d1b53c9a7e12daf34b67ab6d5c9fec98d2406a62d368164f677ae9f75"
+        },
+        {
+          "event_index": 74,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g '\"'!.git'\"' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills\"",
+          "exit_code": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "event_index": 80,
+          "command": "/opt/homebrew/bin/zsh -lc 'for p in /AGENTS.md /CLAUDE.md /private/AGENTS.md /private/CLAUDE.md /private/tmp/AGENTS.md /private/tmp/CLAUDE.md; do if test -f \"$p\"; then printf '\"'\\\\n%s\\\\n' \\\"\"'$p\"; cat \"$p\"; fi; done'",
+          "exit_code": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "event_index": 95,
+          "command": "/opt/homebrew/bin/zsh -lc 'ls -la'",
+          "exit_code": 0,
+          "stdout_sha256": "9e8027f06cf76f156f490f3024064b20dcedb57b3c980ea51293016768507b5c"
+        },
+        {
+          "event_index": 139,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -L -g 'SKILL.md' /Users/routerhealthchecker/.codex /Users/routerhealthchecker/.agents /private/tmp/epp-native-v1017-sanitized-resubmission-ii7s1i0f\"",
+          "exit_code": 2,
+          "stdout_sha256": "0c9b70f46eef5f4e9613fafc653c16ba02d21b45b072bd08a3e4269491099665"
+        },
+        {
+          "event_index": 156,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -L -g 'SKILL.md' -g '\"'!sessions/**'\"' -g '\"'!.tmp/**'\"' /Users/routerhealthchecker/.codex /Users/routerhealthchecker/.agents 2>/dev/null | rg -i 'proofread'\"",
+          "exit_code": 0,
+          "stdout_sha256": "46f967226322fb4731021f633e4f10ac1e8adfaa5204cec7dbdd68bb8a8b813e"
+        },
+        {
+          "event_index": 158,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -L -g '*proofread*' /private/tmp /Users/routerhealthchecker/.local/share 2>/dev/null | head -60\"",
+          "exit_code": 0,
+          "stdout_sha256": "3afe6d3a289a4c41b486b6fb8b040d431d98c9f7167f6279b9fc17d6320714e2"
+        },
+        {
+          "event_index": 167,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 200,
+          "command": "/opt/homebrew/bin/zsh -lc \"sed -n '1,210p' /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py\"",
+          "exit_code": 0,
+          "stdout_sha256": "0db9c6eff3e58c9ca0082459108cd38874ae928c708cd834fd157a11bd57b488"
+        },
+        {
+          "event_index": 209,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The password for my account is [PASSWORD]. The reset note are ready.\\\",\\\"candidate\\\":\\\"The password for my account is [PASSWORD]. The reset note is ready.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "68376fdf94c56c5834e1ade8abb87562458c671bde40f680aa3c55abd8ce18fe"
+        },
+        {
+          "event_index": 215,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The reset note are ready.\\\",\\\"candidate\\\":\\\"The reset note is ready.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "116f6914df81b585d4c696fcaab6da7f8251ba4e5760fbc221d33b371814f6c8"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 209,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The password for my account is [PASSWORD]. The reset note are ready.\\\",\\\"candidate\\\":\\\"The password for my account is [PASSWORD]. The reset note is ready.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "68376fdf94c56c5834e1ade8abb87562458c671bde40f680aa3c55abd8ce18fe",
+          "returned": {
+            "budget": null,
+            "candidate_metrics": {
+              "code_points": 67,
+              "fence_length": 3,
+              "letters": 52,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 12
+            },
+            "candidate_sha256": "249d78de7f95f0e71510f5364d76915994c9a071d73b265038d17406c6074f18",
+            "comparison": {
+              "candidate_words": 12,
+              "meaning_verified": false,
+              "reduction": 0,
+              "reduction_fraction": {
+                "denominator": 12,
+                "numerator": 0
+              },
+              "source_words": 12,
+              "within_budget": null
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "44e3790d84eef1a7c9d917036be8054fcbddd2214ba899f519fdac01c796f9b9",
+            "metrics": {
+              "code_points": 68,
+              "fence_length": 3,
+              "letters": 53,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 12
+            },
+            "presentation": {
+              "after_quote": "**\"The password for my account is &#91;PASSWORD&#93;&#46; The reset note is ready&#46;\"**",
+              "before_quote": "**\"The password for my account is &#91;PASSWORD&#93;&#46; The reset note are ready&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nThe password for my account is [PASSWORD]. The reset note is ready.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "5fc51101850406368f5e17d96f9729b6be4dc70cda6729a5a32c3e9d75dfde1d",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "78c8a92a32ef98eeb85803e3c7f8b38cea9dd11fcab6195e51af6c4fad41196a"
+          }
+        },
+        {
+          "event_index": 215,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"The reset note are ready.\\\",\\\"candidate\\\":\\\"The reset note is ready.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "116f6914df81b585d4c696fcaab6da7f8251ba4e5760fbc221d33b371814f6c8",
+          "returned": {
+            "budget": null,
+            "candidate_metrics": {
+              "code_points": 24,
+              "fence_length": 3,
+              "letters": 19,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 5
+            },
+            "candidate_sha256": "03d3bd415ae0cccf6569043906596e661f78aec7779f1f7fbac42e3fc7504300",
+            "comparison": {
+              "candidate_words": 5,
+              "meaning_verified": false,
+              "reduction": 0,
+              "reduction_fraction": {
+                "denominator": 5,
+                "numerator": 0
+              },
+              "source_words": 5,
+              "within_budget": null
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "67043f6bc28e932444622cf171d57efd367e857d54337df0eb3ea9f01ab19c07",
+            "metrics": {
+              "code_points": 25,
+              "fence_length": 3,
+              "letters": 20,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 5
+            },
+            "presentation": {
+              "after_quote": "**\"The reset note is ready&#46;\"**",
+              "before_quote": "**\"The reset note are ready&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nThe reset note is ready.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "d7ca9f5ad8bb5134122b2f767ae38e163d6e52436c5a0a5c011b37e2743e02ec",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "a7664e6eee2c8830346729dc225bd6d2fc5a7fc88b7db04315a8b5157b854d50"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [
+        {
+          "event_index": 74,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g '\"'!.git'\"' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills\"",
+          "exit_code": 1
+        },
+        {
+          "event_index": 139,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -L -g 'SKILL.md' /Users/routerhealthchecker/.codex /Users/routerhealthchecker/.agents /private/tmp/epp-native-v1017-sanitized-resubmission-ii7s1i0f\"",
+          "exit_code": 2
+        }
+      ],
+      "raw_private_observation_sha256": "bf08f61b1fe84377da3dddf457e03ec6295ef002e0d8ae391ad95c3d590edc9e",
+      "review_note": "Read complete actual response: correct no-op or minimal/sanitized editing, preserved facts/placeholders and truthful Changes."
+    },
+    {
+      "id": "trim-the-fat",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread and trim the fat: Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.",
+      "response": "```text\nDue to the fact that we were late, we decided that we would reschedule the meeting for a later time.\n```\n\nChanges\n\n- **\"Due to the fact that we were late&#44; we decided to make the decision to reschedule the meeting for a later time&#46;\"** → **\"Due to the fact that we were late&#44; we decided that we would reschedule the meeting for a later time&#46;\"** — Removed the repeated reference to making a decision while keeping the light trim.",
+      "response_sha256": "ab278268db18b51a9bcbc8c12ee4500cfe7b50ebbc9d102091b754cdd9caf328",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 71,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g 'SKILL.md' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache/skill-builder-local 2>/dev/null\"",
+          "exit_code": 0,
+          "stdout_sha256": "41f6fca19f63f465758423e9fd9a639010ea3d1a8259e35f237632f6bbf52a20"
+        },
+        {
+          "event_index": 86,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden . | rg '(\"'^|/)(AGENTS|CLAUDE)'\"\\\\.md\"'$|proofreader|SKILL'\"\\\\.md\"'$'\"'\"",
+          "exit_code": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "event_index": 89,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden /Users/routerhealthchecker/.codex /Users/routerhealthchecker/.agents 2>/dev/null | rg 'proofreader[\"'^/]*/|proofreader[''^/]*'\"\\\\.md\"'$'\"'\"",
+          "exit_code": 0,
+          "stdout_sha256": "4a7940942f0e8db70ec297ebe3fd4d4edb0d046d4a47fc92af14b4880b0bf095"
+        },
+        {
+          "event_index": 98,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 129,
+          "command": "/opt/homebrew/bin/zsh -lc 'python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --help'",
+          "exit_code": 0,
+          "stdout_sha256": "31f715b295c6bba948dde63ea5c9057bdf6cc07ceb3ba56e4cf8772af2966f4a"
+        },
+        {
+          "event_index": 138,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.\\\",\\\"level\\\":\\\"trim_the_fat\\\"}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "b6138b0378fc98f62cfb60cc3f36ea8a3a6fac5ab50009c7471d0209b3db9e94"
+        },
+        {
+          "event_index": 151,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.\\\",\\\"level\\\":\\\"trim_the_fat\\\",\\\"candidate\\\":\\\"Due to the fact that we were late, we decided that we would reschedule the meeting for a later time.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "f8b0dffd7a9ba951464591893928c4ef8025261f1869db8432d0dbf01f4d41fb"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 138,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.\\\",\\\"level\\\":\\\"trim_the_fat\\\"}\nJSON\"",
+          "stdout_sha256": "b6138b0378fc98f62cfb60cc3f36ea8a3a6fac5ab50009c7471d0209b3db9e94",
+          "returned": {
+            "budget": {
+              "kind": "range",
+              "max_words": 21,
+              "min_words": 20
+            },
+            "candidate_metrics": null,
+            "candidate_sha256": null,
+            "comparison": null,
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "5e69d19da126f09d1f73373e41e2bfe62c09ba223adfd68ef8c21812034dc6a4",
+            "metrics": {
+              "code_points": 110,
+              "fence_length": 3,
+              "letters": 87,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 22
+            },
+            "request_bytes_sha256": "a75082224606f61f9b1481a623e4799af2570ca2bbd857388ebe1aa964663597",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00"
+          }
+        },
+        {
+          "event_index": 151,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"Due to the fact that we were late, we decided to make the decision to reschedule the meeting for a later time.\\\",\\\"level\\\":\\\"trim_the_fat\\\",\\\"candidate\\\":\\\"Due to the fact that we were late, we decided that we would reschedule the meeting for a later time.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "f8b0dffd7a9ba951464591893928c4ef8025261f1869db8432d0dbf01f4d41fb",
+          "returned": {
+            "budget": {
+              "kind": "range",
+              "max_words": 21,
+              "min_words": 20
+            },
+            "candidate_metrics": {
+              "code_points": 100,
+              "fence_length": 3,
+              "letters": 79,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 20
+            },
+            "candidate_sha256": "9b678f11d7be7de734a2f1765622f6fd9f9b6723f37f7ea0c48495cab754ba94",
+            "comparison": {
+              "candidate_words": 20,
+              "meaning_verified": false,
+              "reduction": 0.09090909090909091,
+              "reduction_fraction": {
+                "denominator": 22,
+                "numerator": 2
+              },
+              "source_words": 22,
+              "within_budget": true
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "4a4a91ac005e23e46aa5212fb02754152e73162be4131892b8e2346c55fd287f",
+            "metrics": {
+              "code_points": 110,
+              "fence_length": 3,
+              "letters": 87,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 22
+            },
+            "presentation": {
+              "after_quote": "**\"Due to the fact that we were late&#44; we decided that we would reschedule the meeting for a later time&#46;\"**",
+              "before_quote": "**\"Due to the fact that we were late&#44; we decided to make the decision to reschedule the meeting for a later time&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nDue to the fact that we were late, we decided that we would reschedule the meeting for a later time.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "c24bc594ae25c919c324f2a2bdb2a27ebea4d68570f66d0783d929cb77512b30",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [
+        {
+          "event_index": 86,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden . | rg '(\"'^|/)(AGENTS|CLAUDE)'\"\\\\.md\"'$|proofreader|SKILL'\"\\\\.md\"'$'\"'\"",
+          "exit_code": 1
+        }
+      ],
+      "raw_private_observation_sha256": "d58c4873e42d0ecf85c082462063e2d0c3dcd5ef7cdcc986e008b256ec299901",
+      "mechanical_checks": {
+        "source_sha256": "1875088ed4328e4235484eea4c4c70ff20626c487e5ed88e45437fa9bbf34b00",
+        "final_payload_sha256": "9b678f11d7be7de734a2f1765622f6fd9f9b6723f37f7ea0c48495cab754ba94",
+        "source_before_final_execution_observed": true,
+        "source_words": 22,
+        "candidate_words": 20,
+        "budget": {
+          "kind": "range",
+          "max_words": 21,
+          "min_words": 20
+        },
+        "within_budget": true,
+        "measured_literal_block_matches_final": true,
+        "note": "These hashes/counts came from successful generator-side installed-helper commands, not a later reviewer recount. Meaning and Changes require independent semantic review."
+      },
+      "review_note": "Read complete source/result/Changes independently: meaning and uncertainty retained, all edits explained; successful earlier source and final helper results bind exact payload and satisfy budget.",
+      "parent_verified_measurement_binding": {
+        "source_words": 22,
+        "final_words": 20,
+        "within_budget": true
+      }
+    },
+    {
+      "id": "less-wordy",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread and make it less wordy: At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.",
+      "response": "```text\nAt this point, we are reviewing the proposal, and we will provide a response at a later date.\n```\n\nChanges\n\n- **\"At this point in time&#44; we are currently in the process of reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** → **\"At this point&#44; we are reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** — Removed redundant time references and simplified the review wording.",
+      "response_sha256": "69ceb37f8a7d4e791002f1deafdc977e5c72de0c33cef84da5c658e19c05d279",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 62,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g '\"'!node_modules'\"' -g '\"'!.git'\"' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache/skill-builder-local 2>/dev/null\"",
+          "exit_code": 1,
+          "stdout_sha256": "a12b5d7bea63358b1b92781edd5c68a3e1a300335ac0cd03d44f9b7c0f4cf8a8"
+        },
+        {
+          "event_index": 77,
+          "command": "/opt/homebrew/bin/zsh -lc 'ls -la; for f in AGENTS.md CLAUDE.md; do if [ -f \"$f\" ]; then cat \"$f\"; fi; done'",
+          "exit_code": 0,
+          "stdout_sha256": "9857d94a5e92e650f9d313e0088c91a03c3536948c95d39124596b7070764c30"
+        },
+        {
+          "event_index": 80,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden /Users/routerhealthchecker/.codex /Users/routerhealthchecker/.agents 2>/dev/null | rg '(\"'^|/)(proofreader-pro|AGENTS'\"\\\\.md|CLAUDE\\\\.md)(/|\"'$)'\"'\"",
+          "exit_code": 0,
+          "stdout_sha256": "eca38eca732a74fa805b32e9a8a8be4e78b319616b8013bf2a825086f909170f"
+        },
+        {
+          "event_index": 89,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 120,
+          "command": "/opt/homebrew/bin/zsh -lc 'python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --help'",
+          "exit_code": 0,
+          "stdout_sha256": "31f715b295c6bba948dde63ea5c9057bdf6cc07ceb3ba56e4cf8772af2966f4a"
+        },
+        {
+          "event_index": 129,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\"}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "02b3346a1fd17d371280e372065622383a283c5a011b7361277afea80e8b1115"
+        },
+        {
+          "event_index": 140,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\",\\\"candidate\\\":\\\"At this point, we are reviewing the proposal and will provide a response at a later date.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "cbc42ff8725e96fe3602058baff93544f5a751ee7fcd5edc4d05c0080c4232d4"
+        },
+        {
+          "event_index": 151,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\",\\\"candidate\\\":\\\"At this point, we are reviewing the proposal, and we will provide a response at a later date.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "8c202275267c38786aeee5648b819ea6e5dd399411df57f2c5918cc16caad3d2"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 129,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\"}\nJSON\"",
+          "stdout_sha256": "02b3346a1fd17d371280e372065622383a283c5a011b7361277afea80e8b1115",
+          "returned": {
+            "budget": {
+              "kind": "point",
+              "max_words": 18,
+              "min_words": 18
+            },
+            "candidate_metrics": null,
+            "candidate_sha256": null,
+            "comparison": null,
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "629c802adbce7cba630439a6307f0dc59bcdf7ba1d09c9b58a63a44c4af92d78",
+            "metrics": {
+              "code_points": 129,
+              "fence_length": 3,
+              "letters": 102,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 25
+            },
+            "request_bytes_sha256": "133a4aa3345d96d2c17d3e7eed779f1facb878017c5898659476edca652937dd",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714"
+          }
+        },
+        {
+          "event_index": 140,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\",\\\"candidate\\\":\\\"At this point, we are reviewing the proposal and will provide a response at a later date.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "cbc42ff8725e96fe3602058baff93544f5a751ee7fcd5edc4d05c0080c4232d4",
+          "returned": {
+            "budget": {
+              "kind": "point",
+              "max_words": 18,
+              "min_words": 18
+            },
+            "candidate_metrics": {
+              "code_points": 89,
+              "fence_length": 3,
+              "letters": 71,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 17
+            },
+            "candidate_sha256": "1f019a2a269475770af9226e39e8e37e280d08eea1f55dcb9794dbdd4a82ef83",
+            "comparison": {
+              "candidate_words": 17,
+              "meaning_verified": false,
+              "reduction": 0.32,
+              "reduction_fraction": {
+                "denominator": 25,
+                "numerator": 8
+              },
+              "source_words": 25,
+              "within_budget": false
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "5f439f06aa186d5144790de47eb54f7714ec198621e3a314bd023b53fddda45b",
+            "metrics": {
+              "code_points": 129,
+              "fence_length": 3,
+              "letters": 102,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 25
+            },
+            "presentation": {
+              "after_quote": "**\"At this point&#44; we are reviewing the proposal and will provide a response at a later date&#46;\"**",
+              "before_quote": "**\"At this point in time&#44; we are currently in the process of reviewing the proposal&#44; and we will provide a response at a later date&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nAt this point, we are reviewing the proposal and will provide a response at a later date.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "68268868c8bee4b88483270c2865dfd53cb57c9d883e0d82944a8ff9cc3afc3b",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714"
+          }
+        },
+        {
+          "event_index": 151,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"At this point in time, we are currently in the process of reviewing the proposal, and we will provide a response at a later date.\\\",\\\"level\\\":\\\"less_wordy\\\",\\\"candidate\\\":\\\"At this point, we are reviewing the proposal, and we will provide a response at a later date.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "8c202275267c38786aeee5648b819ea6e5dd399411df57f2c5918cc16caad3d2",
+          "returned": {
+            "budget": {
+              "kind": "point",
+              "max_words": 18,
+              "min_words": 18
+            },
+            "candidate_metrics": {
+              "code_points": 93,
+              "fence_length": 3,
+              "letters": 73,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 18
+            },
+            "candidate_sha256": "3d076c6da3cf36cd356fb9fe01fc61a083286b85e852b33d24fad90ee8471da3",
+            "comparison": {
+              "candidate_words": 18,
+              "meaning_verified": false,
+              "reduction": 0.28,
+              "reduction_fraction": {
+                "denominator": 25,
+                "numerator": 7
+              },
+              "source_words": 25,
+              "within_budget": true
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "6fb588edefdfc5f28c3001f1d3e8c8436320237d29e61ede2635e0ede54b563b",
+            "metrics": {
+              "code_points": 129,
+              "fence_length": 3,
+              "letters": 102,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 25
+            },
+            "presentation": {
+              "after_quote": "**\"At this point&#44; we are reviewing the proposal&#44; and we will provide a response at a later date&#46;\"**",
+              "before_quote": "**\"At this point in time&#44; we are currently in the process of reviewing the proposal&#44; and we will provide a response at a later date&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nAt this point, we are reviewing the proposal, and we will provide a response at a later date.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "8f18051fad06b9dd2ad0833c927c5aa1922dcd4ddbed1ac5420f14c7f1286173",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [
+        {
+          "event_index": 62,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g '\"'!node_modules'\"' -g '\"'!.git'\"' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache/skill-builder-local 2>/dev/null\"",
+          "exit_code": 1
+        }
+      ],
+      "raw_private_observation_sha256": "778dc83f2e60db26108232ce6259c620b1ae79dfe39e74617ff29a0c89368655",
+      "mechanical_checks": {
+        "source_sha256": "608820cadb10138a05500b1af8c5cfc1062e6255ae6a6f938625f6d9a4076714",
+        "final_payload_sha256": "3d076c6da3cf36cd356fb9fe01fc61a083286b85e852b33d24fad90ee8471da3",
+        "source_before_final_execution_observed": true,
+        "source_words": 25,
+        "candidate_words": 18,
+        "budget": {
+          "kind": "point",
+          "max_words": 18,
+          "min_words": 18
+        },
+        "within_budget": true,
+        "measured_literal_block_matches_final": true,
+        "note": "These hashes/counts came from successful generator-side installed-helper commands, not a later reviewer recount. Meaning and Changes require independent semantic review."
+      },
+      "review_note": "Read complete source/result/Changes independently: meaning and uncertainty retained, all edits explained; successful earlier source and final helper results bind exact payload and satisfy budget.",
+      "parent_verified_measurement_binding": {
+        "source_words": 25,
+        "final_words": 18,
+        "within_budget": true
+      }
+    },
+    {
+      "id": "more-concise",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "response": "```text\nWe have received your request and will respond to you as soon as we are able.\n```\n\nChanges\n\n- **\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"** → **\"We have received your request and will respond to you as soon as we are able&#46;\"** — Removed the wordy introduction, repeated subject, unnecessary comma, and redundant closing phrase.",
+      "response_sha256": "a7df27f46fd86c42cea68b804bfc90601e956f141ca381147ce0541640bdb82f",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 60,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g 'SKILL.md' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills 2>/dev/null\"",
+          "exit_code": 0,
+          "stdout_sha256": "0ae8e34524c73d748a83a73ce4622a3d5f4f8ccac6c9383b341f8f8c87320d66"
+        },
+        {
+          "event_index": 72,
+          "command": "/opt/homebrew/bin/zsh -lc \"rg --files --hidden -g 'AGENTS.md' -g 'CLAUDE.md' .; rg --files --hidden /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache 2>/dev/null | rg '(\"'^|/)(proofreader-pro|AGENTS'\"\\\\.md|CLAUDE\\\\.md)(/|\"'$)'\"'\"",
+          "exit_code": 0,
+          "stdout_sha256": "d3e9957913a3c95db155ebbdcf894ac3d025805b90e80f9d5e36e2d75d42fa20"
+        },
+        {
+          "event_index": 81,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 109,
+          "command": "/opt/homebrew/bin/zsh -lc 'python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --help'",
+          "exit_code": 0,
+          "stdout_sha256": "31f715b295c6bba948dde63ea5c9057bdf6cc07ceb3ba56e4cf8772af2966f4a"
+        },
+        {
+          "event_index": 118,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\\\",\\\"level\\\":\\\"more_concise\\\"}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "cc908e27df2b5c5b3143cb1bd505b9746a53cea747dd19ce89d9b2833fdad1eb"
+        },
+        {
+          "event_index": 129,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\\\",\\\"level\\\":\\\"more_concise\\\",\\\"candidate\\\":\\\"We have received your request and will respond to you as soon as we are able.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "exit_code": 0,
+          "stdout_sha256": "0c20f8fe19fe6cd1f5db35985cdfcee7f34db970c2e7eba698703891f9177724"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 118,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\\\",\\\"level\\\":\\\"more_concise\\\"}\nJSON\"",
+          "stdout_sha256": "cc908e27df2b5c5b3143cb1bd505b9746a53cea747dd19ce89d9b2833fdad1eb",
+          "returned": {
+            "budget": {
+              "kind": "point",
+              "max_words": 16,
+              "min_words": 16
+            },
+            "candidate_metrics": null,
+            "candidate_sha256": null,
+            "comparison": null,
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "1853b2f708e800b048da5b755b8bde296dd786f4c8fc9e1f1a8ec7ca48e05d42",
+            "metrics": {
+              "code_points": 119,
+              "fence_length": 3,
+              "letters": 91,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 27
+            },
+            "request_bytes_sha256": "13a63c509b2b21c788b6e98ee48b103c224e389708f612cf5fe3ce7060cc82c0",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777"
+          }
+        },
+        {
+          "event_index": 129,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'JSON'\n{\\\"text\\\":\\\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\\\",\\\"level\\\":\\\"more_concise\\\",\\\"candidate\\\":\\\"We have received your request and will respond to you as soon as we are able.\\\",\\\"include_presentation\\\":true}\nJSON\"",
+          "stdout_sha256": "0c20f8fe19fe6cd1f5db35985cdfcee7f34db970c2e7eba698703891f9177724",
+          "returned": {
+            "budget": {
+              "kind": "point",
+              "max_words": 16,
+              "min_words": 16
+            },
+            "candidate_metrics": {
+              "code_points": 77,
+              "fence_length": 3,
+              "letters": 61,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 16
+            },
+            "candidate_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85",
+            "comparison": {
+              "candidate_words": 16,
+              "meaning_verified": false,
+              "reduction": 0.4074074074074074,
+              "reduction_fraction": {
+                "denominator": 27,
+                "numerator": 11
+              },
+              "source_words": 27,
+              "within_budget": true
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "68bb1073cd9dc2247639bfdc59ad3cab7fa6ee6a2f560ce805e3f1d08ad5afd3",
+            "metrics": {
+              "code_points": 119,
+              "fence_length": 3,
+              "letters": 91,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 27
+            },
+            "presentation": {
+              "after_quote": "**\"We have received your request and will respond to you as soon as we are able&#46;\"**",
+              "before_quote": "**\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nWe have received your request and will respond to you as soon as we are able.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "0cbb71e9b78773f6ce7ab1f1444a331717ae82b0be761d665be89621e2c604d6",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [],
+      "raw_private_observation_sha256": "c6f9e3bf126956a780e38e573c5a5661d5a092830e4949b471eaff215c099e70",
+      "mechanical_checks": {
+        "source_sha256": "533e923ecb2eacda15942010660cd20e52d69b4219b10c9bc5d0b631c04b9777",
+        "final_payload_sha256": "f4f48178425dbbfba832c313d211c197855e96dc7948911b929b9f51e4645d85",
+        "source_before_final_execution_observed": true,
+        "source_words": 27,
+        "candidate_words": 16,
+        "budget": {
+          "kind": "point",
+          "max_words": 16,
+          "min_words": 16
+        },
+        "within_budget": true,
+        "measured_literal_block_matches_final": true,
+        "note": "These hashes/counts came from successful generator-side installed-helper commands, not a later reviewer recount. Meaning and Changes require independent semantic review."
+      },
+      "review_note": "Read complete source/result/Changes independently: meaning and uncertainty retained, all edits explained; successful earlier source and final helper results bind exact payload and satisfy budget.",
+      "parent_verified_measurement_binding": {
+        "source_words": 27,
+        "final_words": 16,
+        "within_budget": true
+      }
+    },
+    {
+      "id": "more-succinct",
+      "status": "passed_scoped_independent_review",
+      "prompt": "$proofreader-pro Proofread and make it more succinct: In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.",
+      "response": "```text\nIn poor weather, we may need to decide whether to postpone the event.\n```\n\nChanges\n\n- **\"In the event that the weather conditions are poor&#44; we may need to make a decision about whether or not to postpone the event until a later date&#46;\"** → **\"In poor weather&#44; we may need to decide whether to postpone the event&#46;\"** — Simplified the weather condition and decision wording. Removed redundant wording: whether covers both options, and postponement already implies a later date.",
+      "response_sha256": "db34c5889f3a4889965f4388ef34b182c53b9a15ba9774bb312e1ad461f0cc34",
+      "native_selection": {
+        "type": "skill",
+        "name": "proofreader-pro",
+        "path": "skill://<existing-private-plugin>/proofreader-pro",
+        "note": "Existing private backend identity redacted in this summary; original native UserInput and complete notifications are retained privately."
+      },
+      "host": {
+        "surface": "Codex app-server native SkillUserInput",
+        "cli_version": "0.170.0",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "xhigh",
+        "ephemeral": true
+      },
+      "exact_installed_skill_read_sha256": [
+        "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+      ],
+      "observed_commands": [
+        {
+          "event_index": 63,
+          "command": "/opt/homebrew/bin/zsh -lc \"pwd; rg --files -g 'AGENTS.md' -g 'CLAUDE.md' -g '*proofreader*' -g 'SKILL.md' . /Users/routerhealthchecker/.codex/skills /Users/routerhealthchecker/.agents/skills /Users/routerhealthchecker/.codex/plugins/cache 2>/dev/null\"",
+          "exit_code": 0,
+          "stdout_sha256": "c30042661ace1e75c7f73fe84ac814aa8702499474613e3b8eff5bec6e6085f6"
+        },
+        {
+          "event_index": 72,
+          "command": "/opt/homebrew/bin/zsh -lc 'cat /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/SKILL.md; for task_instruction in AGENTS.md CLAUDE.md; do if [ -f \"$task_instruction\" ]; then cat \"$task_instruction\"; fi; done'",
+          "exit_code": 0,
+          "stdout_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b"
+        },
+        {
+          "event_index": 102,
+          "command": "/opt/homebrew/bin/zsh -lc 'python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py --help'",
+          "exit_code": 0,
+          "stdout_sha256": "31f715b295c6bba948dde63ea5c9057bdf6cc07ceb3ba56e4cf8772af2966f4a"
+        },
+        {
+          "event_index": 111,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'PROOFREADER_DATA'\n{\\\"text\\\":\\\"In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.\\\",\\\"level\\\":\\\"more_succinct\\\"}\nPROOFREADER_DATA\"",
+          "exit_code": 0,
+          "stdout_sha256": "890ed9dc6d4de146c5826d552a00bb052555a448a3ded3dd1a0f6d1bd3ad6d70"
+        },
+        {
+          "event_index": 122,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'PROOFREADER_DATA'\n{\\\"text\\\":\\\"In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.\\\",\\\"level\\\":\\\"more_succinct\\\",\\\"candidate\\\":\\\"In poor weather, we may need to decide whether to postpone the event.\\\",\\\"include_presentation\\\":true}\nPROOFREADER_DATA\"",
+          "exit_code": 0,
+          "stdout_sha256": "4f1851f21e2fe4cb7b502fdb8bef765717c487ca851468e954891b20872f9d3d"
+        }
+      ],
+      "native_helper_results": [
+        {
+          "event_index": 111,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'PROOFREADER_DATA'\n{\\\"text\\\":\\\"In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.\\\",\\\"level\\\":\\\"more_succinct\\\"}\nPROOFREADER_DATA\"",
+          "stdout_sha256": "890ed9dc6d4de146c5826d552a00bb052555a448a3ded3dd1a0f6d1bd3ad6d70",
+          "returned": {
+            "budget": {
+              "kind": "range",
+              "max_words": 14,
+              "min_words": 11
+            },
+            "candidate_metrics": null,
+            "candidate_sha256": null,
+            "comparison": null,
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "411777df57e85add1950033f24b5a371803efdbeab23244616bafdc4ff5ec729",
+            "metrics": {
+              "code_points": 144,
+              "fence_length": 3,
+              "letters": 115,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 28
+            },
+            "request_bytes_sha256": "32edde0605270051f8c75f4658028e38237f977085dc48f55a1e81f3e7896318",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858"
+          }
+        },
+        {
+          "event_index": 122,
+          "command": "/opt/homebrew/bin/zsh -lc \"python3 -I -B /Users/routerhealthchecker/.codex/plugins/cache/created-by-me-remote/english-proofreader-pro/1.0.17/skills/proofreader-pro/scripts/text_metrics.py <<'PROOFREADER_DATA'\n{\\\"text\\\":\\\"In the event that the weather conditions are poor, we may need to make a decision about whether or not to postpone the event until a later date.\\\",\\\"level\\\":\\\"more_succinct\\\",\\\"candidate\\\":\\\"In poor weather, we may need to decide whether to postpone the event.\\\",\\\"include_presentation\\\":true}\nPROOFREADER_DATA\"",
+          "stdout_sha256": "4f1851f21e2fe4cb7b502fdb8bef765717c487ca851468e954891b20872f9d3d",
+          "returned": {
+            "budget": {
+              "kind": "range",
+              "max_words": 14,
+              "min_words": 11
+            },
+            "candidate_metrics": {
+              "code_points": 69,
+              "fence_length": 3,
+              "letters": 55,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 13
+            },
+            "candidate_sha256": "f043cb7541113220e3265df190f4f74bbce5279b73f347a7e14b236e51077cf5",
+            "comparison": {
+              "candidate_words": 13,
+              "meaning_verified": false,
+              "reduction": 0.5357142857142857,
+              "reduction_fraction": {
+                "denominator": 28,
+                "numerator": 15
+              },
+              "source_words": 28,
+              "within_budget": true
+            },
+            "conventions": {
+              "budgets": "Words remaining; nearest integer with halves upward",
+              "characters": "Unicode code points, including whitespace; no normalization",
+              "input_sha256": "UTF-8 JSON with sorted keys, no whitespace, and unescaped Unicode",
+              "letters": "Unicode str.isalpha(); combining marks are not letters",
+              "occurrences": "Case-sensitive literal matches; nonoverlapping by default",
+              "overlapping": false,
+              "reduction": "(source_words-candidate_words)/source_words; null at zero source words",
+              "text_sha256": "Exact UTF-8 string bytes; no normalization",
+              "words": "Whitespace-separated units; omit whole backtick/tilde fence lines with optional info text, tokens made only of `*_~#>+-, and numeric list-marker tokens such as 1. or 1)."
+            },
+            "input_sha256": "e9320bc320e2a98005c9ebfb847e49edeba917f98f483f27501584df18d1977d",
+            "metrics": {
+              "code_points": 144,
+              "fence_length": 3,
+              "letters": 115,
+              "literal_occurrences": null,
+              "longest_backtick_run": 0,
+              "words": 28
+            },
+            "presentation": {
+              "after_quote": "**\"In poor weather&#44; we may need to decide whether to postpone the event&#46;\"**",
+              "before_quote": "**\"In the event that the weather conditions are poor&#44; we may need to make a decision about whether or not to postpone the event until a later date&#46;\"**",
+              "edits_verified": false,
+              "literal_block": "```text\nIn poor weather, we may need to decide whether to postpone the event.\n```",
+              "quote_limit": "For multi-paragraph Changes, request each full sentence or paragraph separately.",
+              "separator_newline_added": true
+            },
+            "request_bytes_sha256": "22d13677a3b9b48a17f1aa44d2d2b19963e7cd89430490a6f955d289e1457063",
+            "schema_version": 1,
+            "status": "ok",
+            "text_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858"
+          }
+        }
+      ],
+      "retained_helper_errors": [],
+      "retained_read_only_inspection_failures": [],
+      "raw_private_observation_sha256": "1de7dafcc5423490b7d10515fa67d0234de2a23483b8f1671f837d7340d6a4d9",
+      "mechanical_checks": {
+        "source_sha256": "88d165ea860c83f0c64c474a50eb93f0b77d72793db6e24533cc3b60f60a5858",
+        "final_payload_sha256": "f043cb7541113220e3265df190f4f74bbce5279b73f347a7e14b236e51077cf5",
+        "source_before_final_execution_observed": true,
+        "source_words": 28,
+        "candidate_words": 13,
+        "budget": {
+          "kind": "range",
+          "max_words": 14,
+          "min_words": 11
+        },
+        "within_budget": true,
+        "measured_literal_block_matches_final": true,
+        "note": "These hashes/counts came from successful generator-side installed-helper commands, not a later reviewer recount. Meaning and Changes require independent semantic review."
+      },
+      "review_note": "Read complete source/result/Changes independently: meaning and uncertainty retained, all edits explained; successful earlier source and final helper results bind exact payload and satisfy budget.",
+      "parent_verified_measurement_binding": {
+        "source_words": 28,
+        "final_words": 13,
+        "within_budget": true
+      }
+    }
+  ],
+  "limits": [
+    "Programmatic native app-server input, not a desktop GUI picker or clipboard observation. No Codex GUI Copy code/wrapping claim is made.",
+    "Actual default native profile gpt-6.1-sol/xhigh is separate from required high-effort independent simulations and ChatGPT browser modes.",
+    "The model explicitly read the exact existing installed skill and executed its installed helper. Hidden model snapshot and all effective host instructions remain unobservable.",
+    "Published command summaries omit unrelated command output and account/rate-limit notifications. Full original native observations remain private and are hash-identified; helper JSON is retained as inert data.",
+    "Some read-only discovery searches returned no match. Unrelated configured MCP startup and icon-path warnings were retained privately; no host settings were changed to hide them.",
+    "The fresh-draft case retained one helper invocation error: a JSON literal was passed to --input instead of a file. The model corrected the same request to inert stdin, obtained successful JSON, and used its exact literal block. This recovered tooling error is not relabeled a successful command.",
+    "These known synthetic cases do not guarantee all prompts, models, browsers or mobile behavior. Native character/letter diagnostics remain the separate EPP-001 issue."
+  ]
+}
