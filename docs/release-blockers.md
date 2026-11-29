@@ -10,10 +10,12 @@ The portal requires valid uploaded metadata, successful required skill scans, re
 
 For this project, the remaining publishing prerequisites are:
 
-- Confirm submission access and verified developer identity.
+- Resolve the portal's current eligibility restriction: the saved 1.0.30 draft reports **“We are not accepting more skills-only submissions at this time.”** This is a blocking metadata finding, not a local quality assertion. OpenAI must reopen or explicitly approve an eligible path; source edits cannot clear it. Do not add a nominal MCP server to evade the restriction.
 - Complete the reviewed package/public-page checks and the portal's required checks, findings, attestations and review process.
-- Verify the intended icon on the actual listing/draft before publishing. This is also the maintainer's explicit publishing condition. Icon work remains deferred until identity verification; a small icon in an iOS mention does not verify the directory/detail-page artwork.
+- Recheck the intended listing icon before publishing. The November 29 saved directory draft displays the intended 1024×1024 WebP, including after reload; its fetched image SHA-256 matches the packaged asset. This satisfies the current draft-icon check, not proof of a future published listing. The private ChatGPT detail-page fallback remains separate.
 - Resolve any newly established material policy, security, package-integrity or core-functionality failure. Record its concrete evidence and applicable publishing requirement before treating it as a hold. A generic concern about model variability is insufficient.
+
+Individual verification shows **Approved** in organization settings, and the directory draft lists the intended developer, Alex Allen. The unchanged 1.0.30 ZIP was uploaded as a draft for eligibility/icon inspection; it is not submitted or published. Required skill checks were still running at the recorded observation. See the [sanitized portal observations](../tests/trials/directory-draft-v1030-2026-11-29.json). The existing private plugin and its audience remain unchanged.
 
 The current iOS observations establish **no additional publishing blocker**. This is a project assessment, not OpenAI approval or a prediction of its review outcome.
 

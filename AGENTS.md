@@ -28,7 +28,7 @@ Source-only edits, reviews, and local package preparation do not by themselves t
 - Until the first verified OpenAI public-directory publication, hold releases only for issues that block publishing. Put all other failures, incomplete checks and improvements in known issues and to-dos without requiring another waiver.
 - Base a publishing hold on a concrete applicable requirement and material evidence, or an explicit maintainer publishing condition. Routine native Changes details, extra commentary, counting/copy-verification gaps and untested host paths are not automatic holds. Keep product instructions and every original failed/unverified verdict truthful; this policy does not turn them into passes.
 - Preserve protected-branch, package/security and evidence-integrity checks. Follow [publishing-blocker disposition](docs/release-blockers.md); do not bypass required checks or invent a passing result.
-- User-provided 1.0.30 iOS app observations are recorded for iOS 27.2.1 on iPhone 13 Pro Max. Real mobile Safari is deferred. Icon work remains deferred until identity verification, and the intended listing icon must be visible before publishing.
+- User-provided 1.0.30 iOS app observations are recorded for iOS 27.2.1 on iPhone 13 Pro Max. Real mobile Safari is deferred. Individual identity verification and the intended icon on the saved directory draft were verified November 29, 2026. The portal currently blocks new skills-only submissions; do not bypass that restriction or add an artificial MCP server. Recheck the intended listing icon before publishing; the private ChatGPT detail-page fallback remains a separate known issue.
 
 ## Product invariants
 
