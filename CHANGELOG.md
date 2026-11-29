@@ -6,6 +6,7 @@ This file records notable changes to the repository's distributable package. An 
 
 ### Documentation and evidence
 
+- Investigate the private icon through ChatGPT's supported upload UI. Diagnostic private version 1.0.31 populates valid detail icon URLs, but the installed response still omits them and the visible icon remains generic. Record the failed reload/off-on refresh and prepare an unsent support report. Canonical source/directory candidate 1.0.30 and behavioral evidence remain unchanged; 1.0.31 is not a public package release.
 - Confirm individual identity approval and the intended icon on the saved 1.0.30 directory draft. Record the portal's blocking restriction on new skills-only submissions; retain the private ChatGPT icon fallback and pending skill scans separately. No review submission or publication occurred.
 - Record user-provided 1.0.30 iOS app results on iPhone 13 Pro Max / iOS 27.2.1, preserving case 4's uncertain source/fence transfer and all copy/tool/version limitations. Keep account screenshots out of the repository.
 - Until first OpenAI directory publication, limit release holds to publishing blockers; retain other failures and incomplete checks in known issues and to-dos. Real mobile Safari remains deferred; the later identity and directory-icon checks above supersede their earlier deferral.
