@@ -1,0 +1,7 @@
+{
+  "candidate": "1.0.17",
+  "review_basis": "Freshly read complete literal source, response, and every expectation for all 75 core-panel and 48 salutation case responses before writing these judgments. Actual successful generator final stdout supplied the budget/fence evidence; no reviewer recount substitutes for missing generator execution.",
+  "prior_exposure": "Reviewer authored the candidate skill/manifest changes, reviewed 1.0.16 baseline outputs, and has seen the fragment calibration oracle after the original blind 1.0.16 judgments matched it. The unchanged retained calibration is reused; this is not a fresh blind calibration claim.",
+  "transcription": "Prior evidence-note wording is reused only for unchanged supported facts. Capture-specific changed trim/less-wordy/pronoun outputs have fresh notes. No prior verdict file is imported, and no generated response or source binding is modified.",
+  "scope": "CLI simulation assertions only. Native Chat/Safari draft failures and current Work first-draft pass remain separate facts and are not cleared by these grades."
+}

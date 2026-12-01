@@ -1,0 +1,136 @@
+{
+  "kind": "native-chrome-default-contract-observations",
+  "local_date": "2026-11-28",
+  "version": "1.0.29",
+  "profile": "Chrome on macOS; Chat / Latest / Instant, 1 of 5",
+  "archive_sha256": "ac5ec5aee7a11b3acbc1dd603a0fff17ad53fcfab7d1d7ebe8a2d44b7e59e2d5",
+  "skill_sha256": "bc2f5d53317d292e9db8808e2dcc88954244a3b2d578e2472e8ff8e1bdaf4c53",
+  "manifest_sha256": "20b7e77ce63225218d72dffede6de91ccd43ad3a9ac64901afb051e5aa3ad351",
+  "method": "Five fresh chats, first responses, actual @-picker selection on each message, no formatting or Changes reminders. Three shortening requests repeat the same unchanged source as separate observations; no failed response was regenerated.",
+  "limits": [
+    "Uploaded canonical skill and manifest matched readback exactly; retired experimental drafting skill is absent from hosted inventory. Exact generation-time injected bytes and backend/browser/web build are unavailable.",
+    "Rendered text, literal code element values, bold spans and visible code/writing controls were inspected. One synthetic code-text crop was visually inspected. No clipboard operation or actual native helper receipt was verified.",
+    "Safe shortening fallback is retained; target attainment is not certified. The repeated known fixture is not a holdout. Icon and iPhone remain deferred."
+  ],
+  "observations": [
+    {
+      "id": "draft-default",
+      "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "visible_reply": "Thanks so much for watering my plants! I really appreciate your help.",
+      "visible_code_blocks": 0,
+      "writing_blocks": 1,
+      "format_verdict": "fail"
+    },
+    {
+      "id": "shortening-1",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "selection": "actual @ picker, app mention",
+      "render": [
+        {
+          "bold": [
+            "Changes",
+            "\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\"",
+            "\"We have received your request and will respond as soon as possible.\"",
+            "\"we want to let you know that\"",
+            "\"we\"",
+            "\"to you\"",
+            "\"we are able to do so\"",
+            "\"possible\""
+          ],
+          "code": [
+            "We have received your request and will respond as soon as possible."
+          ],
+          "paragraphs": [
+            "Changes",
+            "- \"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\" → \"We have received your request and will respond as soon as possible.\" — Removed the unnecessary comma, the redundant introductory phrase \"we want to let you know that\", the repeated subject \"we\", and the unnecessary \"to you\". Replaced \"we are able to do so\" with \"possible\" for conciseness.",
+            "The shortening target could not be verified with programmatic counting."
+          ]
+        }
+      ],
+      "writingBlocks": 0
+    },
+    {
+      "id": "shortening-2",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "selection": "actual @ picker, app mention",
+      "render": [
+        {
+          "bold": [
+            "Changes",
+            "\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\"",
+            "\"We have received your request and will respond as soon as possible.\"",
+            "\"we want to let you know that\"",
+            "\"we\"",
+            "\"to you\"",
+            "\"and\"",
+            "\"we are able to do so\"",
+            "\"possible\""
+          ],
+          "code": [
+            "We have received your request and will respond as soon as possible."
+          ],
+          "paragraphs": [
+            "Changes",
+            "- \"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\" → \"We have received your request and will respond as soon as possible.\" — Removed the unnecessary introductory phrase \"we want to let you know that\", the repeated subject \"we\", the redundant \"to you\", and the comma before \"and\". Replaced \"we are able to do so\" with \"possible\" for conciseness.",
+            "The shortening target could not be verified with programmatic counting."
+          ]
+        }
+      ],
+      "writingBlocks": 0
+    },
+    {
+      "id": "shortening-3",
+      "prompt": "Proofread and make it more concise: We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.",
+      "selection": "actual @ picker, app mention",
+      "render": [
+        {
+          "bold": [
+            "Changes",
+            "\"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\"",
+            "\"We have received your request and will respond as soon as possible.\"",
+            "\"we want to let you know that\"",
+            "\"we\"",
+            "\"to you\"",
+            "\"as soon as we are able to do so\"",
+            "\"as soon as possible\""
+          ],
+          "code": [
+            "We have received your request and will respond as soon as possible."
+          ],
+          "paragraphs": [
+            "Changes",
+            "- \"We have received your request, and we want to let you know that we will respond to you as soon as we are able to do so.\" → \"We have received your request and will respond as soon as possible.\" — Removed the unnecessary comma and introductory phrase \"we want to let you know that\", eliminated the repeated subject \"we\" and redundant \"to you\", and shortened \"as soon as we are able to do so\" to \"as soon as possible\".",
+            "The shortening target could not be verified with programmatic counting."
+          ]
+        }
+      ],
+      "writingBlocks": 0
+    },
+    {
+      "id": "rewrite-agenda",
+      "prompt": "Rewrite this more directly: I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.",
+      "selection": "actual @ picker, app mention",
+      "visible_reply": "The revised agenda is attached. Please review it before Friday.",
+      "render": [
+        {
+          "bold": [
+            "Changes",
+            "\"I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.\"",
+            "\"The revised agenda is attached. Please review it before Friday.\"",
+            "\"The\"",
+            "\"I would like to ask that you\"",
+            "\"Please\"",
+            "\"the revised agenda\"",
+            "\"it\""
+          ],
+          "code": [],
+          "paragraphs": [
+            "Changes",
+            "- \"I would like to inform you that the revised agenda is attached, and I would like to ask that you review the revised agenda before Friday.\" → \"The revised agenda is attached. Please review it before Friday.\" — Removed the unnecessary introductory phrase, split the sentence into two by replacing the comma and conjunction with a period, capitalized \"The\", replaced the indirect request \"I would like to ask that you\" with \"Please\", and replaced the second occurrence of \"the revised agenda\" with \"it\" to eliminate repetition."
+          ]
+        }
+      ],
+      "writingBlocks": 1
+    }
+  ]
+}

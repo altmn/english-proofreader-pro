@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "record_type": "private-plugin-icon-delivery-diagnostic",
+  "observed_date": "2026-11-29",
+  "timezone": "America/Los_Angeles",
+  "method": "Actual existing Chrome profile through Browse: supported upload and enabled-state controls, scoped network response comparison, in-page asset hashes, actual cropped header screenshot. No model behavioral acceptance claim.",
+  "source_candidate": {
+    "version": "1.0.30",
+    "commit": "ff4f64ccbd9b7b1d62e862d5ab13948f0986c8e2",
+    "archive_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+    "canonical_repository_runtime_changed": false,
+    "directory_draft_changed": false
+  },
+  "private_diagnostic": {
+    "version": "1.0.31",
+    "archive_sha256": "f122e9da09d7b6bf2afd12aeebf83589935397be98367b8effa7db3ba969861e",
+    "manifest_sha256": "861f7f4ab94f1dde66e62aefae8b62e44e0f63126586e10c1c244973ba1bf0c5",
+    "generated_legacy_manifest_sha256": "763943dfe7e900390e5b2b15473e69ed3955707cf89e5bf0998650b45677801e",
+    "changed_manifest_fields": [
+      "version",
+      "extensions.com.openai.publication.release_notes"
+    ],
+    "other_manifest_configuration_equivalent": true,
+    "other_six_runtime_files_identical_to_1030": true,
+    "all_readable_runtime_files_match_uploaded_archive": true,
+    "generated_legacy_interface_equivalent": true,
+    "inventory": "Seven original runtime files plus host-generated compatibility manifest.",
+    "limits": "Prepared outside the repository from verified 1.0.30 ZIP with only version/release-notes changes; not the canonical source build, a public release or fresh behavioral acceptance. Existing captures retain their original source identities and verdicts."
+  },
+  "attempts": [
+    {
+      "action": "Inspect 1.0.30 detail and installed responses",
+      "detail_logo_url": null,
+      "detail_composer_icon_url": null,
+      "installed_logo_url": null,
+      "installed_composer_icon_url": null,
+      "settings_icon_control_present": false
+    },
+    {
+      "action": "ChatGPT Upload new version with unchanged 1.0.30 ZIP",
+      "http_status": 400,
+      "saved_release_changed": false,
+      "message": "plugin.json: Bump the plugin manifest version before saving. The current version is 1.0.30."
+    },
+    {
+      "action": "ChatGPT Upload new version with 1.0.31 diagnostic ZIP",
+      "http_status": 201,
+      "same_existing_private_plugin": true,
+      "scope": "USER",
+      "discoverability": "PRIVATE",
+      "same_installed_and_detail_release_id": true,
+      "installed_and_detail_version": "1.0.31",
+      "detail_logo_url_present": true,
+      "detail_composer_icon_url_present": true,
+      "installed_logo_url": null,
+      "installed_composer_icon_url": null,
+      "after_full_reload": "Same response discrepancy and generic header/starter artwork."
+    },
+    {
+      "action": "Supported Use ProofreaderPro setting off then on",
+      "disabled_state_observed": true,
+      "final_enabled_state_verified": true,
+      "final_control_enabled": true,
+      "result": "Installed icon URLs remain null after reload, detail URLs remain valid and visible icons remain generic."
+    },
+    {
+      "action": "Try in chat",
+      "message_submitted": false,
+      "selected_mention": "Actual ProofreaderPro mention has one inline SVG and no image element."
+    }
+  ],
+  "served_assets": [
+    {
+      "field": "logo_url",
+      "http_status": 200,
+      "bytes": 113154,
+      "sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+      "matches_packaged_webp": true
+    },
+    {
+      "field": "composer_icon_url",
+      "http_status": 200,
+      "bytes": 113154,
+      "sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+      "matches_packaged_webp": true
+    }
+  ],
+  "visual_evidence": {
+    "header_screenshot_sha256": "cc8e76587ef091e41e7d03e4bf0159946a61c3bacb80045d030e08f434a9bbd4",
+    "screenshot_outside_repository": true,
+    "header": "Generic yellow document / blue pointer instead of intended paper-and-pen artwork.",
+    "main_image_elements": 4,
+    "natural_dimensions": [
+      24,
+      24
+    ],
+    "main_image_source_type": "inline data:image/svg+xml",
+    "visible_private_icon_verdict": "failed"
+  },
+  "diagnosis": {
+    "confirmed": "Direct ChatGPT upload materialized valid detail branding URLs absent on the prior Plugin Creator release; installed branding remains null for that same saved release. Full reload and enabled-state refresh do not repair the visible icon.",
+    "inference": "Remaining problem is in OpenAI's installed-plugin projection and/or frontend presentation selection. Precise internal cause is unproven; OpenAI's implementation was not modified or inspected.",
+    "unresolved": "Private header, starter and selected-mention icons remain generic. Support report prepared, not sent; external communication needs explicit authorization.",
+    "related_report": "https://community.openai.com/t/how-should-i-import-github-plugins-so-logos-display-and-update-correctly/1389038"
+  },
+  "preservation": {
+    "same_existing_plugin": true,
+    "same_scope_and_discoverability": true,
+    "sharing_change": false,
+    "duplicate_installation": false,
+    "uninstall_or_reinstall": false,
+    "manual_host_cache_or_dom_patch": false,
+    "plugin_creator_update_call": false,
+    "directory_upload_or_submission": false,
+    "public_release": false,
+    "external_support_message": false,
+    "mobile_safari": "deferred; not used",
+    "owned_browser_tab_closed": true
+  },
+  "privacy": "No account screenshot, private plugin/chat/dashboard link, account or release ID, signed asset URL, raw network trace, authentication value or real writing is committed."
+}

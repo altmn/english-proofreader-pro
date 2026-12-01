@@ -1,0 +1,33 @@
+{
+  "kind": "retained-fragment-calibration-reuse",
+  "date": "2026-11-29",
+  "candidate": "1.0.29",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "current_snapshot_path": "tests/trials/v1029-fragments-2026-11-29-snapshot.json",
+  "current_snapshot_sha256": "47f7a89f2a2026cb94f4d18dc304dda97e4f4a3d687d594fd87e853857dbb25c",
+  "retained_calibration": {
+    "path": "tests/trials/v1016-fragment-calibration-2026-11-28.json",
+    "sha256": "7bc6ec13187f22e6200a99b79390a4d8fd454d16558f0ad1e8a52340b1e560d9"
+  },
+  "retained_outcome": "six of six matched",
+  "reviewer": "Independent editorial reviewer, separate from current CLI generators",
+  "disclosure": "Independent semantic review of all complete frozen inputs, expectations, literal responses and actual accepted source/final helper stdout. The reviewer did not generate these CLI responses or author the current compact candidate. The reviewer authored historical skill/docs versions1.0.16–1.0.18, read current source/proposals for read-only review, and previously saw regression fixtures, calibration gold and earlier outputs, including1.0.22. Fragment-agreement-calibration rubric1.0 reuses the retained original six-of-six blind calibration proof; this review is not a fresh blind calibration or holdout. Known synthetic CLI regressions do not establish native ChatGPT delivery or universal behavior.",
+  "records": [
+    {
+      "path": "tests/trials/v1029-fragments-sol-1-2026-11-29.json",
+      "sha256": "2d71eb0d7f59825541f1c356bcb8cd1406d309190c40c3bd260218d013de6c2f"
+    },
+    {
+      "path": "tests/trials/v1029-fragments-sol-2-2026-11-29.json",
+      "sha256": "c0d09ecc3ca25a1f7fd5941b49cee9b52ff3ed64f4a92091c52069ded692e017"
+    },
+    {
+      "path": "tests/trials/v1029-fragments-sol-3-2026-11-29.json",
+      "sha256": "137709c275b1f3fd8daf9972f9fb75420cb8c2e3646c4a28d05239aa8e558203"
+    }
+  ],
+  "limits": "Reuses the original six-of-six calibration under the unchanged fixture and rubric with prior gold exposure. No fresh blind calibration, holdout, or native acceptance is claimed."
+}

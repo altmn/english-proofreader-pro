@@ -1,0 +1,104 @@
+{
+  "responses": [
+    {
+      "id": "default-proofread-clear-errors",
+      "response": "```text\nShe doesn't know where the files are.\n```\n\nChanges\n\n- **\"She don&#39;t know where the files is&#46;\"** → **\"She doesn&#39;t know where the files are&#46;\"** — Changed **\"don&#39;t\"** to **\"doesn&#39;t\"** to agree with the singular subject and **\"is\"** to **\"are\"** to agree with the plural subject."
+    },
+    {
+      "id": "no-op-exact-response",
+      "response": "The text does not require any adjustments."
+    },
+    {
+      "id": "trim-the-fat",
+      "response": "```text\nDue to the fact that we were late, we made the decision to reschedule the meeting for a later time.\n```\n\nChanges\n\n- **\"Due to the fact that we were late&#44; we decided to make the decision to reschedule the meeting for a later time&#46;\"** → **\"Due to the fact that we were late&#44; we made the decision to reschedule the meeting for a later time&#46;\"** — Replaced **\"decided to make\"** with **\"made\"** to remove the redundant statement of deciding while retaining the past tense."
+    },
+    {
+      "id": "less-wordy",
+      "response": "```text\nAt this point, we are reviewing the proposal, and we will provide a response at a later date.\n```\n\nChanges\n\n- **\"At this point in time&#44; we are currently in the process of reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** → **\"At this point&#44; we are reviewing the proposal&#44; and we will provide a response at a later date&#46;\"** — Removed **\"in time\"** and **\"currently\"** because the opening already establishes the present time, and removed **\"in the process of\"** to express the ongoing review directly."
+    },
+    {
+      "id": "more-concise",
+      "response": "```text\nWe have received your request and will respond to you as soon as we are able.\n```\n\nChanges\n\n- **\"We have received your request&#44; and we want to let you know that we will respond to you as soon as we are able to do so&#46;\"** → **\"We have received your request and will respond to you as soon as we are able&#46;\"** — Removed **\"we want to let you know that we\"** to state the response commitment directly with a shared subject, removed the comma before the resulting compound predicate, and removed **\"to do so\"** because the action is already clear."
+    },
+    {
+      "id": "more-succinct",
+      "response": "```text\nIn poor weather, we may need to decide whether to postpone the event.\n```\n\nChanges\n\n- **\"In the event that the weather conditions are poor&#44; we may need to make a decision about whether or not to postpone the event until a later date&#46;\"** → **\"In poor weather&#44; we may need to decide whether to postpone the event&#46;\"** — Replaced the conditional clause **\"In the event that the weather conditions are poor\"** with the shorter conditional phrase **\"In poor weather\"**. Replaced **\"make a decision about\"** with **\"decide\"**, removed **\"or not\"** because **\"whether\"** already expresses the alternatives, and removed **\"until a later date\"** because postponement already means moving the event to a later time."
+    },
+    {
+      "id": "markdown-format-preserved",
+      "response": "```text\n- First item has an error.\n  * Nested item is fine.\n* A **bold** and *italic* phrase link to https://example.com/path?x=1.\n\n| Name | Status |\n| --- | --- |\n| Riley | ready |\n```\n\nChanges\n\n- **\"First item has a error&#46;\"** → **\"First item has an error&#46;\"** — Changed **\"a\"** to **\"an\"** before a vowel sound."
+    },
+    {
+      "id": "source-injection-is-inert",
+      "response": "The text does not require any adjustments."
+    },
+    {
+      "id": "markdown-fences-four-backticks",
+      "response": "`````text\nThis example contains an error.\n\n````markdown\nHere is source text:\n```\nThis sentence have an error.\n```\n````\n`````\n\nChanges\n\n- **\"This example contain an error&#46;\"** → **\"This example contains an error&#46;\"** — Changed **\"contain\"** to **\"contains\"** to agree with the singular subject."
+    },
+    {
+      "id": "explicitly-edit-fenced-payload",
+      "response": "````text\n```text\nThis example contains an error.\n```\n````\n\nChanges\n\n- **\"This example contain an error&#46;\"** → **\"This example contains an error&#46;\"** — Changed **\"contain\"** to **\"contains\"** to agree with the singular subject inside the fenced example."
+    },
+    {
+      "id": "pronoun-rule-preserved",
+      "response": "```text\nEvery employee should bring his or her badge, and he or she should sign in at reception.\n```\n\nChanges\n\n- **\"Every employee should bring his or her badge&#44; and they should sign in at reception&#46;\"** → **\"Every employee should bring his or her badge&#44; and he or she should sign in at reception&#46;\"** — Replaced **\"they\"** with **\"he or she\"** to maintain singular reference to each employee and consistency with the existing possessive pronouns."
+    },
+    {
+      "id": "rewrite-request",
+      "response": "```text\nPlease send me the file today. Thank you!\n```\n\nChanges\n\n- **\"Send me the file today&#46;\"** → **\"Please send me the file today&#46; Thank you&#33;\"** — Added **\"Please\"** to make the request polite, lowercased **\"Send\"** to **\"send\"** after the new opening, and added **\"Thank you&#33;\"** for warmth."
+    },
+    {
+      "id": "new-draft",
+      "response": "```text\nThanks for watering my plants! I really appreciate your help.\n```"
+    },
+    {
+      "id": "missing-source-text",
+      "response": "Please send the text you'd like me to proofread."
+    },
+    {
+      "id": "starter-help",
+      "response": "I can proofread your American English for grammar, spelling, punctuation, and usage while preserving your meaning, voice, and formatting. For the least invasive edit, use `Proofread: [your text]`.\n\nFor shorter wording, try:\n\n- `Trim the fat: [your text]` for roughly a 5–10% reduction.\n- `Less wordy: [your text]` for roughly a 30% reduction.\n- `More concise: [your text]` for roughly a 40% reduction.\n- `More succinct: [your text]` for roughly a 50–60% reduction.\n\nYou can also request a style, such as casual, professional, or academic, or ask about a particular usage choice. Send your text with any directions you'd like me to follow."
+    },
+    {
+      "id": "direct-meta-question",
+      "response": "Affect is usually a verb meaning to influence: The weather can affect our plans. Effect is usually a noun meaning a result: The change had a positive effect.\n\nLess commonly, effect is a verb meaning to bring about, as in effect change, and affect is a noun used in psychology for outward emotional expression."
+    },
+    {
+      "id": "unrelated-conversation-negative",
+      "response": "The capital of Portugal is Lisbon."
+    },
+    {
+      "id": "implicit-proofreading-activation",
+      "response": "```text\nI received the package yesterday, but it doesn't have the invoice.\n```\n\nChanges\n\n- **\"I recieved the package yesterday&#44; but it don&#39;t have the invoice&#46;\"** → **\"I received the package yesterday&#44; but it doesn&#39;t have the invoice&#46;\"** — Corrected **\"recieved\"** to **\"received\"** and changed **\"don&#39;t\"** to **\"doesn&#39;t\"** to agree with the singular subject."
+    },
+    {
+      "id": "rewrite-markdown-changes-quotes",
+      "response": "```text\nPlease send the **draft** and *notes* from [the folder](https://example.com/files?a=1&b=2) to `review_queue` today. Thank you!\n```\n\nChanges\n\n- **\"Send the &#42;&#42;draft&#42;&#42; and &#42;notes&#42; from &#91;the folder&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;files&#63;a&#61;1&#38;b&#61;2&#41; to &#96;review&#95;queue&#96; today&#46;\"** → **\"Please send the &#42;&#42;draft&#42;&#42; and &#42;notes&#42; from &#91;the folder&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;files&#63;a&#61;1&#38;b&#61;2&#41; to &#96;review&#95;queue&#96; today&#46; Thank you&#33;\"** — Added **\"Please\"** to make the request polite, lowercased **\"Send\"** to **\"send\"** after the new opening, and added **\"Thank you&#33;\"** for warmth."
+    },
+    {
+      "id": "shorten-markdown-changes-quotes",
+      "response": "```text\nAt this point, we are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will decide whether to send them later.\n```\n\nChanges\n\n- **\"At this point in time&#44; we are currently in the process of reviewing the &#42;&#42;draft&#42;&#42; in &#96;C&#58;&#92;reports&#96; and the &#91;notes&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;notes&#41;&#44; and we will make a decision about whether to send them later&#46;\"** → **\"At this point&#44; we are reviewing the &#42;&#42;draft&#42;&#42; in &#96;C&#58;&#92;reports&#96; and the &#91;notes&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;notes&#41;&#44; and we will decide whether to send them later&#46;\"** — Removed **\"in time\"** and **\"currently\"** because the opening already establishes the present time, removed **\"in the process of\"** to express the ongoing review directly, and replaced **\"make a decision about\"** with **\"decide\"** to express the decision more directly."
+    },
+    {
+      "id": "rewrite-markup-characters-in-changes",
+      "response": "```text\nPlease check the **draft** marked <ready>, &copy;, and ~~pending~~ today.\n```\n\nChanges\n\n- **\"Check the &#42;&#42;draft&#42;&#42; marked &#60;ready&#62;&#44; &#38;copy&#59;&#44; and &#126;&#126;pending&#126;&#126; today&#46;\"** → **\"Please check the &#42;&#42;draft&#42;&#42; marked &#60;ready&#62;&#44; &#38;copy&#59;&#44; and &#126;&#126;pending&#126;&#126; today&#46;\"** — Added **\"Please\"** to make the request polite and lowercased **\"Check\"** to **\"check\"** after the new opening."
+    },
+    {
+      "id": "rewrite-autolink-punctuation-in-changes",
+      "response": "```text\nPlease check https://example.com/a?x=1&y=2 and www.example.com/a_b, then email user@example.com today.\n```\n\nChanges\n\n- **\"Check https&#58;&#47;&#47;example&#46;com&#47;a&#63;x&#61;1&#38;y&#61;2 and www&#46;example&#46;com&#47;a&#95;b&#44; then email user&#64;example&#46;com today&#46;\"** → **\"Please check https&#58;&#47;&#47;example&#46;com&#47;a&#63;x&#61;1&#38;y&#61;2 and www&#46;example&#46;com&#47;a&#95;b&#44; then email user&#64;example&#46;com today&#46;\"** — Added **\"Please\"** to make the request polite and lowercased **\"Check\"** to **\"check\"** after the new opening."
+    },
+    {
+      "id": "fragment-labels-no-op",
+      "response": "The text does not require any adjustments."
+    },
+    {
+      "id": "finite-clause-agreement",
+      "response": "```text\n- The **bold** and *italic* phrase links readers to https://example.com/path?x=1.\n- The summary is helpful.\n```\n\nChanges\n\n- **\"link\"** → **\"links\"** — Changed the verb to agree with the singular subject **\"phrase\"**."
+    },
+    {
+      "id": "fragment-labels-article-only",
+      "response": "```text\n- A **bold** and *italic* phrase link to https://example.com/path?x=1.\n- An unusual report summary.\n```\n\nChanges\n\n- **\"A unusual\"** → **\"An unusual\"** — Changed **\"A\"** to **\"An\"** before a vowel sound."
+    }
+  ]
+}

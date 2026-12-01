@@ -1,0 +1,37 @@
+{
+  "kind": "native-codex-installed-identity-observation",
+  "date": "2026-11-28",
+  "candidate_version": "1.0.16",
+  "status": "superseded_before_behavioral_acceptance",
+  "installed_remote_cache_version": "1.0.16",
+  "runtime_sha256": {
+    "plugin.json": "ed92298dd602fcd854c9192c2867c1bd8ef0d39caff734406893ac575b2a2f78",
+    "skills/proofreader-pro/SKILL.md": "b95464b3b75274bfcad46f9ed7bfdad2b0c3dd0509120ad65a34ad5edb59507b",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "matching_runtime_files": 7,
+  "identity_method": "Read-only hash comparison of the existing desktop cloud-plugin cache against the protected1.0.16runtime freeze. The supported parent Plugin Creator update refreshed the cache automatically; this observer did not modify it.",
+  "cli": {
+    "version": "0.170.0",
+    "plugin_list_matches": [],
+    "result": "Existing created-by-me remote plugin does not appear in the standalone CLI plugin list. No duplicate local installation was created."
+  },
+  "behavior": {
+    "actual_skill_selection": "not_run",
+    "no_op": "not_run",
+    "minimal_edit": "not_run",
+    "draft": "not_run",
+    "restricted_data_stop": "not_run",
+    "sanitized_resubmission": "not_run",
+    "four_shortening_levels_with_execution": "not_run"
+  },
+  "limits": [
+    "Installed file identity is not behavioral acceptance or proof of activated instruction bytes.",
+    "Parent suspended1.0.16native work after a blocking Safari drafting observation;1.0.17requires fresh installed-host evidence.",
+    "No app-server model turn, cache edit, install/uninstall, duplicate plugin, configuration change, or app restart was performed."
+  ]
+}

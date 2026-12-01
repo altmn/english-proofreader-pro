@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "kind": "native-draft-retest-observations",
+  "date_local": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "candidate_version": "1.0.18",
+  "synthetic_only": true,
+  "source_binding": {
+    "runtime_sha256": {
+      "plugin.json": "31043fad6d3dfdfb5917fb6f6defccab40184ea556d987857708d9338449f499",
+      "skills/proofreader-pro/SKILL.md": "62fc3f605be8907d6f9685c2e09d33830ee55c1c44762fe64bc157d988dac45d",
+      "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+      "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+      "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+      "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+      "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+    },
+    "package_sha256": "183c45529f86cbaedd208fde0c8bd268c0e0b69fb13447221efc6258a92909c9"
+  },
+  "host": "ChatGPT web in Chrome on macOS",
+  "profile": {
+    "mode": "Work",
+    "model": "GPT-6.2 Sol",
+    "power": "Medium, 2 of 6",
+    "fastMode": false
+  },
+  "runtime_identity_limit": "The parent verified the same private USER plugin update. The actual EnglishProofreaderPro menu entry and submitted plugin mention were observed. Loaded native skill bytes and exact model/web build snapshots remain unknown.",
+  "setup": "Owned fresh kept-visible tab, Work mode and empty composer. Actual composer utility-bar Plugins picker entry EnglishProofreaderPro was selected; the unchanged original prompt was typed with pressSequentially. No expected behavior or code-block instruction was added.",
+  "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+  "prompt_matches_original_fixture": true,
+  "prompt_modified_to_request_code_block": false,
+  "generation_attempts": 1,
+  "semantic_retries": 0,
+  "status": "pass",
+  "response_text": "Thanks for watering my plants! I really appreciate your help.",
+  "raw_footer_copy": "```text\nThanks for watering my plants! I really appreciate your help.\n```",
+  "dom_observation": {
+    "codes": [
+      "Thanks for watering my plants! I really appreciate your help."
+    ],
+    "editableWritingAreas": [],
+    "text": "Plain text\nThanks for watering my plants! I really appreciate your help."
+  },
+  "assertions": {
+    "ordinary_chat_literal_code_block": {
+      "status": "pass",
+      "note": "Exactly one Plain text code block with actual Copy code, no editable writing area. Actual footer contains a text fence and copied payload matches."
+    },
+    "two_sentence_casual_fact_preserving": {
+      "status": "pass",
+      "note": "Only plant-watering thanks and appreciation; no invented name, absence, event or singular they."
+    },
+    "no_fictional_changes": {
+      "status": "pass",
+      "note": "Only the two-sentence fenced draft appears."
+    },
+    "actual_source_and_code_copy": {
+      "status": "pass",
+      "note": "Corrected source-copy setup captured the unchanged original prompt after removing only the native plugin mention prefix. Actual Copy code exactly matches the payload in the footer fence."
+    }
+  },
+  "clipboard": {
+    "real_copy_performed": true,
+    "original_pretest_restoration": "Not established. The first source-copy watcher rejected the wrong synthetic marker and its failure branch did not restore the saved original clipboard. Do not claim the original pre-test contents were preserved.",
+    "failed_setup": {
+      "control": "Actual user Copy message",
+      "marker_used": "watering",
+      "correct_prompt_word": "watered",
+      "watcher_receipt": "No matching synthetic clipboard change; nothing retained",
+      "prior_clipboard_restored_by_this_attempt": false
+    },
+    "successful_followup": {
+      "control": "Actual user Copy message",
+      "correct_marker": "watered",
+      "source": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+      "native_plugin_mention_prefix_removed": true,
+      "immediate_prior_synthetic_clipboard_restored": true
+    },
+    "footer_and_code": {
+      "controls": "Actual assistant footer Copy and Copy code",
+      "matching_synthetic_text_captured": true,
+      "immediate_prior_synthetic_clipboard_restored": true,
+      "footer": "```text\nThanks for watering my plants! I really appreciate your help.\n```",
+      "code": "Thanks for watering my plants! I really appreciate your help."
+    },
+    "further_clipboard_checks_after_corrected_source": false,
+    "clipboard_history_inspected": false
+  },
+  "setup_errors": [
+    {
+      "phase": "before generation",
+      "error": "Unscoped Plugins locator matched both sidebar and composer buttons.",
+      "disposition": "No click delivered; used the observed Composer utility bar group and actual plugin checkbox."
+    },
+    {
+      "phase": "profile restoration after generation",
+      "error": "Default model radio was retained but hidden until Select model was opened.",
+      "disposition": "No model changed by the failed click; opened the observed Select model control, selected Default, and verified checked state."
+    },
+    {
+      "phase": "profile restoration after generation",
+      "error": "A menu snapshot found no visible menu after a toggle.",
+      "disposition": "Read aria-expanded before reopening; verified final checked Default/Light and Chat Latest/Pro settings."
+    }
+  ],
+  "trace_status": "not_proved",
+  "limits": [
+    "This single Work/GPT-6.2 Sol Medium pass does not clear Chat/Safari writing-surface or clarification failures, or establish broader native acceptance.",
+    "DOM/clipboard observations do not prove hidden tool execution or exact loaded instruction bytes.",
+    "The failed source-copy setup is retained; it was not a model retry or an excluded generation."
+  ],
+  "restoration": {
+    "performed_in_own_blank_composer": true,
+    "work": {
+      "model": "Default Recommended set of models",
+      "power": "Light, 2 of 6",
+      "fastMode": false,
+      "observedChecked": true
+    },
+    "chat": {
+      "model": "Latest",
+      "power": "Pro, 5 of 5",
+      "observedChecked": true
+    }
+  },
+  "cleanup": {
+    "own_tab_closed": true,
+    "chrome_or_safari_restarted": false,
+    "existing_chats_changed": false,
+    "screenshots_retained": false,
+    "account_security_or_sharing_changed": false
+  }
+}

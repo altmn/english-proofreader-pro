@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "record_type": "directory-draft-observations",
+  "observed_date": "2026-11-29",
+  "timezone": "America/Los_Angeles",
+  "reviewer": "root",
+  "method": "Actual authenticated dashboard and private ChatGPT UI through the existing Chrome profile using Browse; scoped DOM reads, visual header screenshots and SHA-256 of the displayed directory image fetched in the page. Screenshots and account identifiers are not committed.",
+  "package": {
+    "version": "1.0.30",
+    "source_commit": "97b3094f6e00271c66727310f30a289542b54d60",
+    "source_status": "Clean current feature branch before documentation update; not merged master and not a final reviewed release build.",
+    "zip_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+    "runtime_file_count": 7,
+    "runtime_changed": false,
+    "validation": "Local release validate/build passed; rebuilt ZIP matches the previously tested candidate; libwebp dwebp decoded the icon successfully."
+  },
+  "identity": {
+    "user_report": "Identity verification done.",
+    "dashboard_observation": ["Verified", "Individual", "You are verifying as a solo developer.", "Approved"],
+    "draft_developer": "Alex Allen",
+    "separate_identity_picker_observed": false,
+    "limit": "Individual approval and the visible draft developer name were verified; no separate identity picker appeared during this upload. Reconfirm the publishing identity before final submission."
+  },
+  "draft": {
+    "upload_count": 1,
+    "version_label": "Metadata & skills version 1.0.30 · Draft",
+    "review_status": "Needs attention",
+    "publication_status": "Not published",
+    "display_name": "ProofreaderPro",
+    "subtitle": "Polish text, keep your voice",
+    "package_name": "english-proofreader-pro",
+    "category": "Productivity",
+    "capabilities": ["Proofreading", "Editing", "Rewriting", "Drafting"],
+    "configured_four_urls_visible": true,
+    "skill_inventory": ["proofreader-pro"],
+    "limits": [
+      "Upload accepted a feature-branch package for diagnosis; it does not replace final merged-source, public-page or release checks.",
+      "Commerce, country targeting, translations and every backend identity binding were not separately verified in a saved review-information view.",
+      "No private installation was created; the portal directory draft is separate from the existing private plugin."
+    ]
+  },
+  "icon": {
+    "asset": "assets/icon.webp",
+    "sha256": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "bytes": 113154,
+    "natural_dimensions": [1024, 1024],
+    "display_dimensions": [48, 48],
+    "directory_header_visual": "Intended paper-and-pen artwork, not the generic private-plugin symbol.",
+    "persisted_after_reload": true,
+    "served_image_http_status": 200,
+    "served_image_sha256_matches_packaged_asset": true,
+    "manual_icon_upload_performed": false,
+    "asset_change_performed": false,
+    "draft_icon_verdict": "pass",
+    "private_chatgpt_current_observation": "Generic yellow document/blue pointer header remains; all four main image elements use inline data:image/svg+xml with 24x24 natural dimensions. Existing private plugin remains 1.0.30 and PRIVATE / USER in the supported metadata connector.",
+    "private_icon_issue_resolved": false,
+    "published_listing_verified": false
+  },
+  "findings": {
+    "blocking_metadata": ["We are not accepting more skills-only submissions at this time."],
+    "restriction_docs_url": "https://developers.openai.com/plugins/plugin-guidelines",
+    "skill_scan_status": "Checking skills…; 0 of 1 skills checked",
+    "scan_pass_claimed": false,
+    "review_dialog_requirements": [
+      "Wait for every automated check to pass before submitting.",
+      "Resolve the blocking findings shown for this plugin before submitting."
+    ],
+    "submit_disabled": true,
+    "attestations_checked": 0,
+    "attestations_present": 6,
+    "disposition": "Publishing blocker: OpenAI currently does not accept this new skills-only submission. Await an eligibility/access change or an explicitly approved path; do not invent an MCP server to bypass the restriction."
+  },
+  "actions_not_performed": [
+    "No legal/policy attestation",
+    "No submission for review or public publication",
+    "No merge or GitHub release",
+    "No private-plugin update, duplicate private installation or sharing change",
+    "No external support message",
+    "No real mobile Safari test"
+  ],
+  "evidence_limits": [
+    "This companion records scoped dashboard observations, not formal intended-host behavioral acceptance or universal approval.",
+    "The directory draft icon is verified; future published artwork must still be checked.",
+    "Pending scans do not imply success, failure or absence of future findings.",
+    "No account screenshots, private dashboard/chat links, signed asset URLs, authentication values or real writing are included."
+  ]
+}

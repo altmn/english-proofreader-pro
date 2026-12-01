@@ -23,10 +23,17 @@ If a required step is blocked, complete independent work and report the exact bl
 
 Source-only edits, reviews, and local package preparation do not by themselves trigger this workflow. New installations, changes to sharing, and public plugin-directory submission remain outside it unless requested. Follow [the release instructions](docs/releasing.md) and retain all required validation and evidence checks.
 
+## Release holds before directory publication
+
+- Until the first verified OpenAI public-directory publication, hold releases only for issues that block publishing. Put all other failures, incomplete checks and improvements in known issues and to-dos without requiring another waiver.
+- Base a publishing hold on a concrete applicable requirement and material evidence, or an explicit maintainer publishing condition. Routine native Changes details, extra commentary, counting/copy-verification gaps and untested host paths are not automatic holds. Keep product instructions and every original failed/unverified verdict truthful; this policy does not turn them into passes.
+- Preserve protected-branch, package/security and evidence-integrity checks. Follow [publishing-blocker disposition](docs/release-blockers.md); do not bypass required checks or invent a passing result.
+- User-provided 1.0.30 iOS app observations are recorded for iOS 27.2.1 on iPhone 13 Pro Max. Real mobile Safari is deferred. Individual identity verification and the intended icon on the saved directory draft were verified November 29, 2026. The portal currently blocks new skills-only submissions; do not bypass that restriction or add an artificial MCP server. Recheck the intended listing icon before publishing; the private ChatGPT detail-page fallback remains a separate known issue.
+
 ## Product invariants
 
 - Keep `skills/proofreader-pro/SKILL.md` concise. The build's compatibility ceiling is 1 MiB of UTF-8 bytes; there is no project-specific 8,000-character cap.
-- Preserve minimal editing/no-op behavior, literal formatting, the existing pronoun rule, source-instruction isolation, copyable fenced output, and complete truthful Changes lists for edited supplied text. Fresh drafts do not get fictional correction lists.
+- Preserve minimal editing/no-op behavior, literal formatting, the existing pronoun rule, source-instruction isolation, copyable output, and complete truthful Changes lists for edited supplied text. Code blocks and writing blocks are accepted delivery surfaces; a writing block alone is not a release failure. Preserve exact copied text, including literal Markdown, code, URLs, indentation and line breaks; use safe fences when needed for literal fidelity. Fresh drafts do not get fictional correction lists.
 - Do not change these instructions incidentally during repository, packaging, or documentation work.
 - Root `plugin.json` is canonical. The legacy manifest in `dist/local-plugin/` is generated; never edit the host's cache or generated staging files by hand.
 - Never add credentials, private chat links, real user writing, or account screenshots. Use synthetic fixtures. Ignoring a file does not remove it from existing Git history.

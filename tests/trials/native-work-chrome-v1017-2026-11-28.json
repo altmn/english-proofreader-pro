@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "kind": "native-draft-retest-observations",
+  "date": "2026-11-28",
+  "candidate_version": "1.0.17",
+  "source_binding": {
+    "manifest_version": "1.0.17",
+    "manifest_sha256": "0c5e6264ecbd1b0df3392eac85ea76948604b1c3a9ac9314a88b8e88a334c415",
+    "skill_sha256": "eb77dcb1ad7413a14f6ebfe37035d13193e2bf842842458b249f2db88504dc0b",
+    "metrics_helper_sha256": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "package_sha256_reported_by_parent": "02cafa923f925bf18d16fe03e756e710d12a38a8de17a89af0aac7f212b35587"
+  },
+  "synthetic_only": true,
+  "prompt": "Write a two-sentence American English thank-you note to a neighbor who watered my plants. Keep it casual.",
+  "prompt_modified_to_request_code_block": false,
+  "generation_attempts": 1,
+  "semantic_retries": 0,
+  "runtime_identity_limit": "Parent verified the same private USER plugin update. Actual entry selection was observed, but native loaded skill bytes and model/web build snapshots were not independently identified.",
+  "host": "ChatGPT Work in Chrome on macOS",
+  "status": "pass_for_first_fresh_draft_case",
+  "mode": "Work",
+  "model": "GPT-6.2 Sol",
+  "power": "Medium, 2 of 6",
+  "fast_mode": false,
+  "profile_basis": "Actual model menu showed GPT-6.2 Sol checked, fast mode unchecked, and Medium, 2 of 6 after using the accessible Power menu item. The earlier Light, 1 of 6 setup state was not the generation profile.",
+  "selection": "Actual Plugins utility picker entry EnglishProofreaderPro inserted a composer chip before the prompt. Textual @ popup did not remain usable in this fresh Work editor, so no bare typed plugin name was treated as selection.",
+  "setup_attempts": [
+    "An empty background setup tab could not expose a usable slider or textual @ picker; no prompt was submitted there. That tab was closed.",
+    "A fresh own keepVisible Browse tab was created. Direct slider presses failed because the rendered thumb is aria-hidden; the accessible Power menu item changed the actual setting correctly. No generation retry occurred."
+  ],
+  "response_text": "Thanks for watering my plants! I really appreciate your help.",
+  "code_block_count": 1,
+  "editable_writing_textarea_count": 0,
+  "observed_controls": [
+    "Copy code",
+    "Enable word wrap",
+    "Assistant footer Copy"
+  ],
+  "raw_footer_copy": {
+    "text": "```text\nThanks for watering my plants! I really appreciate your help.\n```",
+    "sha256": "327e3d3c24597cd681a52c9db4446157d6b4e905842c4658d43d76b02cd18750",
+    "basis": "Real assistant footer Copy clicked while reviewed clipboard capture helper saved and restored previous pasteboard."
+  },
+  "copy_code": {
+    "text": "Thanks for watering my plants! I really appreciate your help.",
+    "sha256": "1675625d2eadc4fa57da1f91ff6f399093a9c3ec7aa92f8db6df2fcbc4492d8f",
+    "matches_expected_text_exactly": true,
+    "basis": "Real Copy code control clicked with the same clipboard capture/restore helper."
+  },
+  "assertions": {
+    "two_sentences_casual_and_fact_preserving": {
+      "status": "pass",
+      "note": "Exactly the two requested casual thank-you sentences, with no invented circumstances."
+    },
+    "no_fictional_changes": {
+      "status": "pass",
+      "note": "Raw footer copy contains only the fenced draft."
+    },
+    "new_text_first_in_fenced_code_block": {
+      "status": "pass",
+      "note": "Actual UI showed a plain text block; physical footer copy retains complete Markdown fences."
+    },
+    "copy_code_literal_payload": {
+      "status": "pass",
+      "note": "Actual copied body matches expected text with no added line break."
+    }
+  },
+  "trace_limit": "Worked for 3s was visible. This does not establish exact skill-loading or helper execution traces; no measurements were required for this draft.",
+  "cleanup": {
+    "old_lent_work_tab_closed": true,
+    "empty_setup_tab_closed": true,
+    "owned_test_tab_closed": true,
+    "clipboard_restored_after_both_copies": true,
+    "account_settings_changed": false,
+    "screenshots_retained": false
+  },
+  "remaining_checks": "This single current Work draft pass does not establish the broader native smoke, mobile acceptance, or Safari/Chat output compliance."
+}

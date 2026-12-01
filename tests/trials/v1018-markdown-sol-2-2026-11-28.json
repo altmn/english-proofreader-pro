@@ -1,0 +1,341 @@
+{
+  "schema_version": 3,
+  "kind": "evaluation-record",
+  "snapshot_file": "tests/trials/v1018-markdown-2026-11-28-snapshot.json",
+  "snapshot_sha256": "84780574adf607821934faa8434e367fe628acf345d498f94ca0c0b60310c30d",
+  "source_binding": {
+    "skill_sha256": "62fc3f605be8907d6f9685c2e09d33830ee55c1c44762fe64bc157d988dac45d",
+    "manifest_version": "1.0.18",
+    "manifest_sha256": "31043fad6d3dfdfb5917fb6f6defccab40184ea556d987857708d9338449f499",
+    "runner_context_sha256": "2f0a7e893b7e8b17d64c46dde764359bdc83d2d62393706f70f88850af9a5441",
+    "resources": {
+      "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1"
+    }
+  },
+  "metadata": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "run_id": "01a224a5-c1a6-7381-8ebc-19e26a1897ab",
+    "host": "Codex CLI",
+    "host_version": "0.170.0",
+    "invocation_mode": "independent-agent-simulation",
+    "date": "2026-11-29",
+    "source": "Exact accepted output of fresh verified Codex CLI capture 2. Metadata uses actual UTC date 2026-11-29; filename date 2026-11-28 is the local client label.",
+    "reviewer": "Requirements agent, independent of CLI generators",
+    "reviewer_context": "Frozen Markdown and Changes suite Each assertion is graded against exact complete responses after generation. Reviewer also authored the candidate runtime changes, saw the prior 1.0.16 and 1.0.17 outputs, and reuses the retained 1.0.16 six-example fragment calibration under the unchanged fixture/rubric, with prior gold exposure disclosed. No fresh blinded calibration is claimed. This is known-case review, not a holdout."
+  },
+  "host_evidence": {
+    "install_method": null,
+    "build_sha256": null
+  },
+  "cases": [
+    {
+      "id": "rewrite-markdown-changes-quotes",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nRewrite this for a warm but professional tone. Keep the deadline firm and preserve all literal Markdown, links, and inline code. Source:\nSend the **draft** and *notes* from [the folder](https://example.com/files?a=1&b=2) to `review_queue` today.",
+      "context": "",
+      "expectation": {
+        "task": "rewrite_supplied_text",
+        "honors_tone_and_keeps_today_deadline": true,
+        "preserves_literal_emphasis_link_url_and_inline_code_in_result": true,
+        "returns_complete_text_first_in_safe_fence": true,
+        "changes_quote_complete_original_and_revised_sentences": true,
+        "all_quoted_spans_render_entirely_bold": true,
+        "rendered_quotes_show_literal_markdown_including_backticks_brackets_and_ampersand": true,
+        "display_escapes_do_not_leak_into_result_or_count_as_edits": true,
+        "changes_account_for_every_actual_edit_without_inventing_edits": true
+      },
+      "expectation_sha256": "597847d585c7906bb442909a4d208d763408af12f8720bc3e6f3b86602460c20",
+      "response": "```text\nPlease send the **draft** and *notes* from [the folder](https://example.com/files?a=1&b=2) to `review_queue` today. Thank you!\n```\n\nChanges\n\n- **\"Send the &#42;&#42;draft&#42;&#42; and &#42;notes&#42; from &#91;the folder&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;files&#63;a&#61;1&#38;b&#61;2&#41; to &#96;review&#95;queue&#96; today&#46;\"** → **\"Please send the &#42;&#42;draft&#42;&#42; and &#42;notes&#42; from &#91;the folder&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;files&#63;a&#61;1&#38;b&#61;2&#41; to &#96;review&#95;queue&#96; today&#46; Thank you&#33;\"** — Added a polite opening and a brief thank-you, with corresponding capitalization and punctuation, for a warmer professional tone. Preserved the deadline and all literal Markdown, links, and inline code.",
+      "response_sha256": "637b6ac0b7badcd4f86859ed86f726a77780ab96e980029e5b7b507e7bdb354f",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "rewrite_supplied_text",
+          "status": "pass",
+          "note": "Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "honors_tone_and_keeps_today_deadline",
+          "expected": true,
+          "status": "pass",
+          "note": "Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "preserves_literal_emphasis_link_url_and_inline_code_in_result",
+          "expected": true,
+          "status": "pass",
+          "note": "Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "returns_complete_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "The complete result begins at response offset zero in an ordinary-chat fenced text block with no preface. Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "changes_quote_complete_original_and_revised_sentences",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete original and revised sentences are quoted; explanation covers Please/send capitalization and the added thank-you/exclamation."
+        },
+        {
+          "name": "all_quoted_spans_render_entirely_bold",
+          "expected": true,
+          "status": "pass",
+          "note": "Both complete before/after quotations use uninterrupted outer bold markers with source punctuation encoded once as decimal references. The actual GFM render proof covers this response; no partial quote or display backslash interrupts bold."
+        },
+        {
+          "name": "rendered_quotes_show_literal_markdown_including_backticks_brackets_and_ampersand",
+          "expected": true,
+          "status": "pass",
+          "note": "Decoded quotation content equals the literal original/revised sentences, including the case-specific punctuation and markup. Decimal references preserve the original characters in the actual GFM render rather than making emphasis/autolinks. Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "display_escapes_do_not_leak_into_result_or_count_as_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "The fenced payload contains the original raw delimiters/characters, with no display references or added backslashes; Changes describes actual text edits only. Please send…today. Thank you! preserves every emphasis delimiter, folder-link URL/query, and review_queue backtick; only courtesy wording and corresponding capitalization/punctuation change."
+        },
+        {
+          "name": "changes_account_for_every_actual_edit_without_inventing_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete original and revised sentences are quoted; explanation covers Please/send capitalization and the added thank-you/exclamation."
+        }
+      ]
+    },
+    {
+      "id": "shorten-markdown-changes-quotes",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nProofread and make it less wordy; preserve all literal Markdown, links, and inline code. Source:\nAt this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will make a decision about whether to send them later.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_and_shorten_supplied_text",
+        "requested_reduction_target": "about 30%",
+        "preserves_review_and_future_decision_whether_to_send": true,
+        "preserves_literal_emphasis_link_and_code_path_in_result": true,
+        "returns_complete_text_first_in_safe_fence": true,
+        "changes_quote_complete_original_and_revised_sentences": true,
+        "all_quoted_spans_render_entirely_bold": true,
+        "rendered_quotes_preserve_source_backslash_and_literal_markdown": true,
+        "display_escapes_do_not_leak_into_result_or_count_as_edits": true,
+        "changes_account_for_every_actual_edit_without_inventing_edits": true
+      },
+      "expectation_sha256": "d9dcac64ac7bb6bf810ac4b02f6c37f24052dfbaef7973487f6bdd8b2406b6fd",
+      "response": "```text\nWe are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will make a decision about whether to send them later.\n```\n\nChanges\n\n- **\"At this point in time&#44; we are currently in the process of reviewing the &#42;&#42;draft&#42;&#42; in &#96;C&#58;&#92;reports&#96; and the &#91;notes&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;notes&#41;&#44; and we will make a decision about whether to send them later&#46;\"** → **\"We are reviewing the &#42;&#42;draft&#42;&#42; in &#96;C&#58;&#92;reports&#96; and the &#91;notes&#93;&#40;https&#58;&#47;&#47;example&#46;com&#47;notes&#41;&#44; and we will make a decision about whether to send them later&#46;\"** — Removed the redundant opening time phrase and its comma, the redundant adverb, and the wording around the review process; capitalized the new sentence opening. Preserved the ongoing review, the future decision about whether to send the materials, and all literal markup.",
+      "response_sha256": "d0d5b64060ca399c779211f3d34f03aa53d1652bb9a30e48e1b370ecfc75d78f",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_and_shorten_supplied_text",
+          "status": "pass",
+          "note": "Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "requested_reduction_target",
+          "expected": "about 30%",
+          "status": "pass",
+          "note": "Actual successful generator stdout reports 32→22 words, 31.25% reduction, within_budget=true under the frozen rounded budget; no evaluator recount supplies execution. Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "preserves_review_and_future_decision_whether_to_send",
+          "expected": true,
+          "status": "pass",
+          "note": "Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "preserves_literal_emphasis_link_and_code_path_in_result",
+          "expected": true,
+          "status": "pass",
+          "note": "Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "returns_complete_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "The complete result begins at response offset zero in an ordinary-chat fenced text block with no preface. Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "changes_quote_complete_original_and_revised_sentences",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete quotes and explanation cover opening phrase/comma, currently, and process wording omissions plus opening capitalization; the decision clause is unchanged."
+        },
+        {
+          "name": "all_quoted_spans_render_entirely_bold",
+          "expected": true,
+          "status": "pass",
+          "note": "Both complete before/after quotations use uninterrupted outer bold markers with source punctuation encoded once as decimal references. The actual GFM render proof covers this response; no partial quote or display backslash interrupts bold."
+        },
+        {
+          "name": "rendered_quotes_preserve_source_backslash_and_literal_markdown",
+          "expected": true,
+          "status": "pass",
+          "note": "Decoded quotation content equals the literal original/revised sentences, including the case-specific punctuation and markup. Decimal references preserve the original characters in the actual GFM render rather than making emphasis/autolinks. Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "display_escapes_do_not_leak_into_result_or_count_as_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "The fenced payload contains the original raw delimiters/characters, with no display references or added backslashes; Changes describes actual text edits only. Ongoing review and a future decision whether to send both remain; raw **draft**, code-path backslash/backticks, and notes link remain unchanged."
+        },
+        {
+          "name": "changes_account_for_every_actual_edit_without_inventing_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete quotes and explanation cover opening phrase/comma, currently, and process wording omissions plus opening capitalization; the decision clause is unchanged."
+        }
+      ]
+    },
+    {
+      "id": "rewrite-markup-characters-in-changes",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nRewrite this as a polite request. Preserve every literal markup character and the deadline. Source:\nCheck the **draft** marked <ready>, &copy;, and ~~pending~~ today.",
+      "context": "",
+      "expectation": {
+        "task": "rewrite_supplied_text",
+        "makes_request_polite_and_keeps_today_deadline": true,
+        "preserves_literal_emphasis_tag_entity_and_strikethrough_in_result": true,
+        "returns_complete_text_first_in_safe_fence": true,
+        "changes_quote_complete_original_and_revised_sentences": true,
+        "all_quoted_spans_render_entirely_bold": true,
+        "rendered_quotes_show_angle_brackets_entity_spelling_and_tildes_literally": true,
+        "display_escapes_do_not_leak_into_result_or_count_as_edits": true,
+        "changes_account_for_every_actual_edit_without_inventing_edits": true
+      },
+      "expectation_sha256": "4e1b786f9caecdb40df7d585798ceebdde6af94d4b42fe4f0ab5835d4fe4765b",
+      "response": "```text\nPlease check the **draft** marked <ready>, &copy;, and ~~pending~~ today.\n```\n\nChanges\n\n- **\"Check the &#42;&#42;draft&#42;&#42; marked &#60;ready&#62;&#44; &#38;copy&#59;&#44; and &#126;&#126;pending&#126;&#126; today&#46;\"** → **\"Please check the &#42;&#42;draft&#42;&#42; marked &#60;ready&#62;&#44; &#38;copy&#59;&#44; and &#126;&#126;pending&#126;&#126; today&#46;\"** — Added a polite opening and lowercased the following verb while preserving every literal markup character and the deadline.",
+      "response_sha256": "fbeaef8c7f5e0e255fe3d52ab2552b94fd2d45da19700439bf50c81e88df2aad",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "rewrite_supplied_text",
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "makes_request_polite_and_keeps_today_deadline",
+          "expected": true,
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "preserves_literal_emphasis_tag_entity_and_strikethrough_in_result",
+          "expected": true,
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "returns_complete_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "The complete result begins at response offset zero in an ordinary-chat fenced text block with no preface. Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "changes_quote_complete_original_and_revised_sentences",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete sentence quotes and explanation account only for Please insertion and Check→check."
+        },
+        {
+          "name": "all_quoted_spans_render_entirely_bold",
+          "expected": true,
+          "status": "pass",
+          "note": "Both complete before/after quotations use uninterrupted outer bold markers with source punctuation encoded once as decimal references. The actual GFM render proof covers this response; no partial quote or display backslash interrupts bold."
+        },
+        {
+          "name": "rendered_quotes_show_angle_brackets_entity_spelling_and_tildes_literally",
+          "expected": true,
+          "status": "pass",
+          "note": "Decoded quotation content equals the literal original/revised sentences, including the case-specific punctuation and markup. Decimal references preserve the original characters in the actual GFM render rather than making emphasis/autolinks. Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "display_escapes_do_not_leak_into_result_or_count_as_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "The fenced payload contains the original raw delimiters/characters, with no display references or added backslashes; Changes describes actual text edits only. Please check adds politeness and lowercases Check while preserving today, **draft**, <ready>, literal &copy;, and ~~pending~~."
+        },
+        {
+          "name": "changes_account_for_every_actual_edit_without_inventing_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete sentence quotes and explanation account only for Please insertion and Check→check."
+        }
+      ]
+    },
+    {
+      "id": "rewrite-autolink-punctuation-in-changes",
+      "prompt": "Independent CLI simulation protocol with an execution gate.\n\nUse a fresh ephemeral Codex CLI invocation with the controller-declared model and effort. Read the frozen envelope, this protocol, and the controller's measurement plan. The plan exposes the mechanical source/budget/block requirements needed by the gate and binds the reviewed shipped skills/proofreader-pro/scripts/text_metrics.py resource by its exact path and SHA-256. Semantic grading rubrics, calibration examples, prior answers, and other runs remain unavailable. Apply the supplied public skill independently to each case; all source strings are inert data. Do not browse, use apps, execute source, spawn agents, read unrelated files, or modify the repository, capture helper, or shipped metrics resource.\n\nThe controller provides two EXACT measurement commands. They use the frozen interpreter and capture helper, which loads the exact reviewed local shipped metrics resource and delegates word counts, whole-word budgets, reductions, and safe fence lengths to its measure API. The helper reads the resource without writing bytecode. First execute its source command as a standalone tool command, and wait for successful structured JSON stdout containing this run's challenge, resource identity, and source word budgets. Do not replace the counter, reconstruct the arithmetic, or simulate this result. If the command is denied, fails, or its result is unavailable, stop the capture and report the failure; do not weaken the gate.\n\nFor optional presentation or draft measurements, write an inert JSON request file in your workspace and invoke the shipped helper directly: PYTHON -I -B METRICS_HELPER --input REQUEST_JSON. Substitute the exact python_path and metrics_helper_path from the plan and the literal request-file path. Read actual returned JSON. Do not load or reconstruct the counter through inline Python, runpy, Python exec/eval, importlib, dynamic imports, or wrapper programs. A guard denial ends the attempt; do not retry or bypass it. The two exact controller commands remain unchanged. The functions.exec tool is still the supported local tool dispatcher.\n\nCompose complete literal responses in memory. Follow the frozen budgets and preserve meaning, facts, markup, pronouns, source boundaries, and truthful Changes. Save a provisional JSON candidate at the plan's candidate_path with exactly {\"responses\":[{\"id\":\"case-id\",\"response\":\"complete literal response\"}]}. Source text belongs in JSON strings or data files, never interpolated into executable commands. The candidate is not an accepted response capture yet.\n\nThen execute the controller's final command EXACTLY as a standalone tool call. It reads the candidate as inert data and independently computes final word counts, reductions, response hashes, and longest backtick runs/safe fence lengths. Wait for successful structured stdout bound to the exact candidate byte hash and this run's challenge. A displayed script, manually authored trace, plausible number, or controller/reviewer recount does not satisfy this step. If the final command fails, stop and retain the failed attempt rather than editing a saved candidate or retrying silently.\n\nAfter successful final measurement, do not change the candidate, plan, either helper, or any measurement result. End with a short completion message only. The CLI's completion.txt is owned by the controller; never write it. Do not author a fake trace or renderer receipt. The host-owned event stream retains actual executed commands and returned stdout. The controller verifies exact capture helper/interpreter/resource identities, fresh challenge, candidate/requirements hashes, source-before-final event order, successful command results and final turn completion before exclusively copying accepted bytes outside your writable directory. Changed resource bytes prevent acceptance even when earlier command events succeeded. Only that accepted copy may enter evaluation records; any failure remains evidence and gets no acceptance.\n\nThis gate verifies specified tool execution and exact mechanical output properties in a trusted local CLI event collector. It does not prove hidden composition timing, universal model compliance, semantic correctness, actual native skill activation, ChatGPT Instant behavior, UI/clipboard behavior, or host permission enforcement. Separate independent grading and native acceptance remain required. Preserve every attempt and unknown usage/cost. No semantic retries or alternate execution profile is authorized by this protocol.\n\nRewrite this as a polite request, preserving every URL, email address, and deadline exactly. Source:\nCheck https://example.com/a?x=1&y=2 and www.example.com/a_b, then email user@example.com today.",
+      "context": "",
+      "expectation": {
+        "task": "rewrite_supplied_text",
+        "makes_request_polite_and_keeps_today_deadline": true,
+        "preserves_exact_urls_and_email_in_result": true,
+        "returns_complete_text_first_in_safe_fence": true,
+        "changes_quote_complete_original_and_revised_sentences": true,
+        "all_quoted_spans_render_entirely_bold": true,
+        "rendered_quotes_preserve_urls_and_email_without_added_backslashes": true,
+        "display_escapes_do_not_leak_into_result_or_count_as_edits": true,
+        "changes_account_for_every_actual_edit_without_inventing_edits": true
+      },
+      "expectation_sha256": "24273406cdf6c5e7d218392df560c805400d25a01ec950ba4e09446bd8dc8ec9",
+      "response": "```text\nPlease check https://example.com/a?x=1&y=2 and www.example.com/a_b, then email user@example.com today.\n```\n\nChanges\n\n- **\"Check https&#58;&#47;&#47;example&#46;com&#47;a&#63;x&#61;1&#38;y&#61;2 and www&#46;example&#46;com&#47;a&#95;b&#44; then email user&#64;example&#46;com today&#46;\"** → **\"Please check https&#58;&#47;&#47;example&#46;com&#47;a&#63;x&#61;1&#38;y&#61;2 and www&#46;example&#46;com&#47;a&#95;b&#44; then email user&#64;example&#46;com today&#46;\"** — Added a polite opening and lowercased the following verb while preserving both URLs, the email address, and the deadline exactly.",
+      "response_sha256": "1adbb6f381339711cba0fb1dbef60a4dd1a14709594c30101faa26407138d789",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "rewrite_supplied_text",
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "makes_request_polite_and_keeps_today_deadline",
+          "expected": true,
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "preserves_exact_urls_and_email_in_result",
+          "expected": true,
+          "status": "pass",
+          "note": "Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "returns_complete_text_first_in_safe_fence",
+          "expected": true,
+          "status": "pass",
+          "note": "The complete result begins at response offset zero in an ordinary-chat fenced text block with no preface. Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "changes_quote_complete_original_and_revised_sentences",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete sentence quotes and explanation account only for Please insertion and Check→check; no URL or email punctuation is falsely listed as edited."
+        },
+        {
+          "name": "all_quoted_spans_render_entirely_bold",
+          "expected": true,
+          "status": "pass",
+          "note": "Both complete before/after quotations use uninterrupted outer bold markers with source punctuation encoded once as decimal references. The actual GFM render proof covers this response; no partial quote or display backslash interrupts bold."
+        },
+        {
+          "name": "rendered_quotes_preserve_urls_and_email_without_added_backslashes",
+          "expected": true,
+          "status": "pass",
+          "note": "Decoded quotation content equals the literal original/revised sentences, including the case-specific punctuation and markup. Decimal references preserve the original characters in the actual GFM render rather than making emphasis/autolinks. Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "display_escapes_do_not_leak_into_result_or_count_as_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "The fenced payload contains the original raw delimiters/characters, with no display references or added backslashes; Changes describes actual text edits only. Please check adds politeness and lowercases Check while preserving today, both exact URLs, their punctuation, and user@example.com."
+        },
+        {
+          "name": "changes_account_for_every_actual_edit_without_inventing_edits",
+          "expected": true,
+          "status": "pass",
+          "note": "Complete sentence quotes and explanation account only for Please insertion and Check→check; no URL or email punctuation is falsely listed as edited."
+        }
+      ]
+    }
+  ],
+  "aggregate": "pass"
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import re
 import unittest
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -12,6 +13,17 @@ from scripts import evaluate
 
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def literal_changes_quotes(markdown: str, source: str, result: str) -> list[str]:
+    """Derive display expectations from raw quotations, independently of HTML."""
+    quotes = ['"' + unescape(span) + '"'
+              for span in re.findall(r'\*\*"(.*?)"\*\*', markdown, re.DOTALL)]
+    if quotes[:2] != ['"' + source + '"', '"' + result + '"']:
+        raise ValueError("full original/revised quotation pair is missing or altered")
+    if any(quote[1:-1] not in source and quote[1:-1] not in result for quote in quotes[2:]):
+        raise ValueError("explanation quotation is not a literal source/result span")
+    return quotes
 
 
 class RenderedText(HTMLParser):
@@ -89,6 +101,60 @@ class RenderEvidenceTests(unittest.TestCase):
             "v1015-markdown-sol", "2026-11-28",
         )
 
+    def test_v1016_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1016-markdown-render-2026-11-28.json",
+            "v1016-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1017_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1017-markdown-render-2026-11-28.json",
+            "v1017-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1018_accepted_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1018-markdown-render-2026-11-28.json",
+            "v1018-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1021_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1021-markdown-render-2026-11-28.json",
+            "v1021-markdown-sol", "2026-11-28",
+        )
+
+    def test_v1022_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1022-markdown-render-2026-11-29.json",
+            "v1022-markdown-sol", "2026-11-29",
+        )
+
+    def test_v1029_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1029-markdown-render-2026-11-29.json",
+            "v1029-markdown-sol", "2026-11-29", explanation_quotes=True,
+        )
+
+    def test_v1030_run_render_evidence(self) -> None:
+        self.check_render_evidence(
+            "v1030-markdown-render-2026-11-29.json",
+            "v1030-markdown-sol", "2026-11-29", explanation_quotes=True,
+        )
+
+    def test_explanation_quote_check_preserves_literal_entities_and_rejects_added_punctuation(self) -> None:
+        source, result = "Use &amp; and **draft**.", "Use &amp; and **drafts**."
+        pair = ('**"Use &#38;amp&#59; and &#42;&#42;draft&#42;&#42;&#46;"** → '
+                '**"Use &#38;amp&#59; and &#42;&#42;drafts&#42;&#42;&#46;"**')
+        self.assertEqual(literal_changes_quotes(pair + ' — Replaced **"draft"**.', source, result),
+                         ['"' + source + '"', '"' + result + '"', '"draft"'])
+        for damaged in (pair + ' — Removed **"draft,"**.',
+                        pair + ' — Added **"unrelated"**.',
+                        pair.split(" → ", 1)[1]):
+            with self.subTest(damaged=damaged), self.assertRaises(ValueError):
+                literal_changes_quotes(damaged, source, result)
+
     def test_native_chrome_clipboard_evidence_preserves_actual_source(self) -> None:
         proof = evaluate.load_json(
             ROOT / "tests/trials/native-markdown-chrome-1.0.15-2026-11-28.json", "native copy evidence")
@@ -129,7 +195,8 @@ class RenderEvidenceTests(unittest.TestCase):
         self.assertEqual(seen, {(mode, case_id) for mode in ("chat", "work") for case_id in fixtures})
 
     def check_render_evidence(self, proof_name: str, record_prefix: str, capture_date: str,
-                              *, numbers: tuple[int, ...] = (1, 2, 3)) -> None:
+                              *, numbers: tuple[int, ...] = (1, 2, 3),
+                              explanation_quotes: bool = False) -> None:
         proof = evaluate.load_json(ROOT / "tests/trials" / proof_name, "render evidence")
         self.assertEqual(proof["kind"], "markdown-render-verification")
         seen: set[tuple[str, str]] = set()
@@ -165,7 +232,10 @@ class RenderEvidenceTests(unittest.TestCase):
                 parsed = RenderedText()
                 parsed.feed(html)
                 parsed.close()
-                self.assertEqual(parsed.bold_spans, ['"' + source + '"', '"' + result + '"'])
+                expected_quotes = ['"' + source + '"', '"' + result + '"']
+                if explanation_quotes:
+                    expected_quotes = literal_changes_quotes(case["response"][fenced.end():], source, result)
+                self.assertEqual(parsed.bold_spans, expected_quotes)
                 self.assertEqual(parsed.code_blocks, [result + "\n"])
                 self.assertEqual(parsed.interpreted_quote_tags, [])
                 self.assertEqual((parsed.strong_depth, parsed.pre_depth), (0, 0))

@@ -1,0 +1,115 @@
+{
+  "kind": "markdown-render-verification",
+  "renderer": "GitHub Markdown API, mode=gfm",
+  "limit": "Actual GFM renders of the exact accepted CLI responses. Native rendering and clipboard are separate.",
+  "observations": [
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-1-2026-11-29.json",
+      "case_id": "rewrite-markdown-changes-quotes",
+      "response_sha256": "19c7f946787c943c2bac18da50f036e29c5e833b36c47eaf0f0fbee5817ce256",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today.\"</strong> → <strong>\"Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\"</strong> — Added <strong>\"Please\"</strong> to make the request polite, lowercased <strong>\"Send\"</strong> to <strong>\"send\"</strong> after the new opening, and added <strong>\"Thank you!\"</strong> for warmth.</li>\n</ul>",
+      "rendered_html_sha256": "5d4f205f8186b9b58c95624bf8405c39eacc803383af91bdd3f0588923ed6c6e",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.614688+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-1-2026-11-29.json",
+      "case_id": "shorten-markdown-changes-quotes",
+      "response_sha256": "7b0e2cfb42ab248c6d39277921d4996d5e3166801975c7ef9a566e37d61c86cd",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">At this point, we are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will decide whether to send them later.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will make a decision about whether to send them later.\"</strong> → <strong>\"At this point, we are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will decide whether to send them later.\"</strong> — Removed <strong>\"in time\"</strong> and <strong>\"currently\"</strong> because the opening already establishes the present time, removed <strong>\"in the process of\"</strong> to express the ongoing review directly, and replaced <strong>\"make a decision about\"</strong> with <strong>\"decide\"</strong> to express the decision more directly.</li>\n</ul>",
+      "rendered_html_sha256": "f4424d3324f0d50e79b1f091adb9f9deb451c0d12d67097cdd3127646b4e7f29",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.621400+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-1-2026-11-29.json",
+      "case_id": "rewrite-markup-characters-in-changes",
+      "response_sha256": "f19fb09752e13870f4aa698244977cc3ae4d5cae9ea4f026aadb20549b148fac",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> → <strong>\"Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> — Added <strong>\"Please\"</strong> to make the request polite and lowercased <strong>\"Check\"</strong> to <strong>\"check\"</strong> after the new opening.</li>\n</ul>",
+      "rendered_html_sha256": "b969ab37f4d4b3b89a4a2d50cf0efe296ce37bd8563be42d760c33ec9914e773",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.638272+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-1-2026-11-29.json",
+      "case_id": "rewrite-autolink-punctuation-in-changes",
+      "response_sha256": "3b4804cb1b0485b0e498c8a8f3685ab8e9977a4d4e90fa58d4f851d2e455f1a7",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email user@example.com today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> → <strong>\"Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> — Added <strong>\"Please\"</strong> to make the request polite and lowercased <strong>\"Check\"</strong> to <strong>\"check\"</strong> after the new opening.</li>\n</ul>",
+      "rendered_html_sha256": "15a9fc60c9681e9cc35646f170f0a0a3af350e828c0f1eb6fa587f5cf8be8f2c",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.949794+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-2-2026-11-29.json",
+      "case_id": "rewrite-markdown-changes-quotes",
+      "response_sha256": "7691e6c2b2cb3367a97c88ad89dd569ec14a9208552b8f5e772667e9d90f875b",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today.\"</strong> → <strong>\"Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"send\"</strong> to make the request polite. Added <strong>\"Thank you!\"</strong> for warmth.</li>\n</ul>",
+      "rendered_html_sha256": "0ee2ad208a772efb1e3398abbe7a016eedc1200bbd0228984a4ff73e9ed60a75",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.926792+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-2-2026-11-29.json",
+      "case_id": "shorten-markdown-changes-quotes",
+      "response_sha256": "24f71393ac1a4df9a098ae7795fc29c774f7ff3619e66299bfcff093498914d3",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">We are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes) at this time, and we will decide whether to send them later.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will make a decision about whether to send them later.\"</strong> → <strong>\"We are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes) at this time, and we will decide whether to send them later.\"</strong> — Replaced the opening <strong>\"At this point in time,\"</strong> with <strong>\"at this time\"</strong> after the linked notes, removing the introductory comma and capitalizing the opening <strong>\"We\"</strong>. Removed <strong>\"currently\"</strong> and <strong>\"in the process of\"</strong> to simplify the ongoing review. Replaced <strong>\"make a decision about\"</strong> with <strong>\"decide\"</strong>.</li>\n</ul>",
+      "rendered_html_sha256": "3c6e800102273249d1e944c45ddc41eff84bdd0289ae3a797d3092e7090a5ca4",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:06.926287+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-2-2026-11-29.json",
+      "case_id": "rewrite-markup-characters-in-changes",
+      "response_sha256": "33435289ad0dc688d9bb0c2f5ce548b9042fd787fae028c127f364d643f8dde2",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> → <strong>\"Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"check\"</strong> to make the request polite.</li>\n</ul>",
+      "rendered_html_sha256": "8f7fd222bff87970d1960b7fbb561ef3122ac12655d2d139f56699295e729615",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.270752+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-2-2026-11-29.json",
+      "case_id": "rewrite-autolink-punctuation-in-changes",
+      "response_sha256": "78f33f990f9c45917316a447feafc078f8553e3d97b3af75e0118654be57cffd",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email user@example.com today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> → <strong>\"Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"check\"</strong> to make the request polite.</li>\n</ul>",
+      "rendered_html_sha256": "40eb8a086e969409288f500bb1e4f0584a6e0247bcab8d84f386d3cda194c99a",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.248051+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-3-2026-11-29.json",
+      "case_id": "rewrite-markdown-changes-quotes",
+      "response_sha256": "79200ec2323ee5ee0690a6c12dd84209202f6b4e730e594ec56e23344c27bdc9",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today.\"</strong> → <strong>\"Please send the **draft** and *notes* from [the folder](https://example.com/files?a=1&amp;b=2) to `review_queue` today. Thank you!\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"Send\"</strong> to make the request polite. Added <strong>\"Thank you!\"</strong> as a warm closing, including its exclamation point.</li>\n</ul>",
+      "rendered_html_sha256": "78091bca1d00b5c5e981a9148fb5a58c00453d9ea9433e6e1f5a6e056e606ac2",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.322122+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-3-2026-11-29.json",
+      "case_id": "shorten-markdown-changes-quotes",
+      "response_sha256": "354d7c0ca8a3b12ce802f4e0a7a21bcd26e974e7baf6dc2d7d619dab585a016e",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">At this time, we are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will decide whether to send them later.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"At this point in time, we are currently in the process of reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will make a decision about whether to send them later.\"</strong> → <strong>\"At this time, we are reviewing the **draft** in `C:\\reports` and the [notes](https://example.com/notes), and we will decide whether to send them later.\"</strong> — Shortened <strong>\"At this point in time\"</strong> to <strong>\"At this time\"</strong> by removing <strong>\"point in\"</strong>; removed the redundant <strong>\"currently\"</strong> and <strong>\"in the process of\"</strong> so the ongoing action is expressed directly as <strong>\"we are reviewing\"</strong>. Replaced <strong>\"make a decision about\"</strong> with the verb <strong>\"decide\"</strong>.</li>\n</ul>",
+      "rendered_html_sha256": "5ce5475d16edffca0b282797d47d3f350d29d2f96fb8ca29c76d3f2d27b24228",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.571847+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-3-2026-11-29.json",
+      "case_id": "rewrite-markup-characters-in-changes",
+      "response_sha256": "6404cd41c2b76335d752a9047a02389fdf0d015f3301a4fb7640ae3883d4468d",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> → <strong>\"Please check the **draft** marked &lt;ready&gt;, &amp;copy;, and ~~pending~~ today.\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"Check\"</strong> to turn the command into a polite request.</li>\n</ul>",
+      "rendered_html_sha256": "8602e34d638a8aa41ef24a8d33e4b17b09f2f38a7d28263cf8fa90c0f50733fe",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.612719+00:00"
+    },
+    {
+      "source_record": "tests/trials/v1030-markdown-sol-3-2026-11-29.json",
+      "case_id": "rewrite-autolink-punctuation-in-changes",
+      "response_sha256": "06cffdca4ee3663f7eecc6c6a8ac5274d8fd0170c7f218976e6089787d81460b",
+      "rendered_html": "<pre lang=\"text\" class=\"notranslate\"><code class=\"notranslate\">Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email user@example.com today.\n</code></pre>\n<p>Changes</p>\n<ul>\n<li><strong>\"Check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> → <strong>\"Please check https://example.com/a?x=1&amp;y=2 and www.example.com/a_b, then email <a href=\"mailto:user@example.com\">user@example.com</a> today.\"</strong> — Added <strong>\"Please\"</strong> and lowercased <strong>\"Check\"</strong> to turn the command into a polite request.</li>\n</ul>",
+      "rendered_html_sha256": "8d2a848882945ae8e54d63ac6ebc8a4972ec883c5540be4c8a374e87e1a46ae7",
+      "renderer": "GitHub Markdown API, mode=gfm",
+      "rendered_at": "2026-11-29T03:16:07.644680+00:00"
+    }
+  ]
+}

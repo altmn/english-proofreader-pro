@@ -1,5 +1,11 @@
 # Host compatibility
 
+## Current iOS observations and release disposition
+
+The user supplied eight screenshots for the ChatGPT iOS app, package 1.0.30, iOS 27.2.1 and iPhone 13 Pro Max. Visible core editing/drafting, the fixed restricted-data stop, sanitized text and the shortening fallback are supported. Case 4 includes checklist text in the sent input and a two-backtick closer in the supplied response; exact literal transfer remains unverified. Physical Copy actions, app/model versions and hidden tool activity were not supplied. Real mobile Safari is explicitly deferred. See the [scoped iOS record](../tests/trials/native-ios-v1030-2026-11-28.json).
+
+Until first OpenAI directory publication, current minor quality failures and missing host/copy evidence are backlog items rather than automatic release holds. Preserve their actual verdicts and use the [publishing-blocker policy](release-blockers.md) for any material hold. These observations neither establish every host path nor claim OpenAI approval.
+
 ## Skill size
 
 There is no 8,000-character project cap on `SKILL.md`. OpenAI's [skills guide](https://learn.chatgpt.com/docs/build-skills) distinguishes the initial discovery list's fallback 8,000-character budget from the selected skill's full instructions. Keep instructions concise for clarity and context use. The release validator uses a 1 MiB UTF-8 file ceiling as a packaging compatibility safeguard, following the bundled plugin-authoring guidance; this is not a claim of a universal skill-body limit across hosts.
@@ -18,7 +24,7 @@ The private 1.0.9 [Work-mode smoke checks](../tests/trials/resource-counting-saf
 
 Invoke the skill on every turn you want it to handle. This includes follow-up revisions, questions about the current text, counting requests, and new drafts. A previous mention does not keep the plugin or skill selected for the next message. Use a fresh picker selection or explicit skill mention on each turn rather than relying on conversation context or automatic matching.
 
-The stable plugin ID remains `english-proofreader-pro`. Its plugin picker label is `EnglishProofreaderPro`; the bundled skill's picker label is `ProofreaderPro`. ChatGPT's `@` menu can select [plugins](https://learn.chatgpt.com/docs/build-plugins) and [skills](https://learn.chatgpt.com/docs/build-skills). These labels provide the two requested no-space names through those supported metadata fields. They do not register arbitrary aliases or guarantee that an unselected typed `@` string activates the plugin. Verify both entries after installation.
+The plugin and bundled skill both display as **ProofreaderPro**. The stable plugin ID is `english-proofreader-pro`. In ChatGPT's `@` menu, select the [plugin](https://learn.chatgpt.com/docs/build-plugins) or its [skill](https://learn.chatgpt.com/docs/build-skills) if the host offers a separate skill entry. Older versions of the plugin display as **EnglishProofreaderPro**.
 
 In the November 25 Safari observation, searching `@ProofreaderPro` returned the plugin entry but no separate skill entry. The plugin's Skills detail opened the current instructions for inspection; it offered no direct invocation action. A distinct older custom GPT in the picker was not used. Plugin selection and an instruction viewer do not establish which skill bytes the model activated on a turn.
 
@@ -50,7 +56,9 @@ After a lifecycle change, start a fresh chat or CLI session and check the intend
 
 ## Copyable text and wrapping
 
-The skill requests a plain-text code block with the host's Copy code button and soft wrapping when available. ChatGPT/Codex normally render Markdown fences as native code blocks; there is no separate package field that enables their UI controls. A native literal-block facility may be used when the host exposes one; safe Markdown fences are the portable fallback. Soft wrapping must not insert line breaks into the copied text. Copy/clipboard behavior and nested fences require intended-host checks.
+The 1.0.30 package accepts both code blocks and writing blocks for ordinary prose. It uses safe fences for literal Markdown, code, nested fences or formatting a writing block could interpret. Changes stay outside either block; fresh drafts have no Changes. Soft wrapping must not insert line breaks into copied text. Copy/clipboard fidelity requires intended-host checks on the surface actually used.
+
+No extra user instruction is needed to accept a writing block. On 1.0.30, the default Chrome draft and agenda rewrite use writing blocks and both actual Copy payloads are exact. The agenda Changes omit one capitalization explanation; a separate literal diagnostic has an unrequested afterword and no completed output-copy check. The email starter has no format reminder. Native Codex final checks pass with exact skill reads and real source/final measurements; its progress commentary remains separate. These are bounded observations. [Current Chrome observations](../tests/trials/native-proofreaderpro-v1030-2026-11-28.json) · [Codex observations](../tests/trials/native-codex-v1030-2026-11-28.json)
 
 ## Programmatic counts
 

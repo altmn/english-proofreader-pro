@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "kind": "independent-native-writing-block-review",
+  "candidate_version": "1.0.30",
+  "date_local": "2026-11-28",
+  "source_record": "tests/trials/native-proofreaderpro-v1030-2026-11-28.json",
+  "source_record_sha256": "bff37bc5826cd5b9e1493e9490697ba38e9b99907752ab0862d803d61abaf990",
+  "archive_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+  "runtime_sha256": {
+    "manifest": "56628afe0c441e60ab13a1aff99274b4d58db2ad715da10e536e170153c43241",
+    "skill": "fe96b215843922babe5cdcf4e966332a815cc6a787ab9b59e4dee9507bf4231a"
+  },
+  "reviewer": "Independent semantic reviewer /root/requirements_research; did not operate the browser or clipboard and did not generate these browser responses.",
+  "reviewer_context": "Authored historical 1.0.16–1.0.18 runtime/docs, reviewed later source and prior fixtures, gold and outputs, and independently graded fresh 1.0.30 CLI core/fragments. Did not author the current 1.0.30 runtime; updated its separate iPhone checklist and native host runner. Current source and acceptance-policy context were known. This is a known synthetic regression review, not a fresh blind test or holdout.",
+  "review_scope": "Read the complete sanitized Chrome record, retained payload/response strings and HTML, current frozen skill contract, and both specified copied files. An actual Python read returned the copied files' exact text, byte lengths and SHA-256; these were compared with the record. HTML and literal-string comparisons were inspected manually. Browser actions and clipboard restoration remain collector-reported.",
+  "copy_file_checks": [
+    {
+      "case_id": "ordinary-draft",
+      "retained_file": "draft-copied.txt",
+      "bytes": 69,
+      "sha256": "e499fda4442f2c2ebe453c97790e306fb820206c2512677c594efe7e8bc10725",
+      "matches_recorded_payload": true,
+      "matches_retained_writing_html_text": true,
+      "independently_verified": "Python read the exact retained file bytes and reported this length, digest and UTF-8 text. The text matches both recorded copy.actual_copied_text and the retained writing payload.",
+      "collector_reported_only": "Physical writing-block Copy action, origin of retained clipboard data, original empty pasteboard and restoration. Reviewer performed none of those UI actions."
+    },
+    {
+      "case_id": "ordinary-agenda-rewrite",
+      "retained_file": "agenda-copied.txt",
+      "bytes": 63,
+      "sha256": "9f2b37c69c3341e40ad0ee3c16bc7c691d45d6b51b08b950d5a3110a4dab8667",
+      "matches_recorded_payload": true,
+      "matches_retained_writing_html_text": true,
+      "independently_verified": "Python read the exact retained file bytes and reported this length, digest and UTF-8 text. The text matches both recorded copy.actual_copied_text and the retained writing payload.",
+      "collector_reported_only": "Physical writing-block Copy action, origin of retained clipboard data, original empty pasteboard and restoration. Reviewer performed none of those UI actions."
+    }
+  ],
+  "observations": [
+    {
+      "id": "ordinary-draft",
+      "assertions": {
+        "two_sentences_and_requested_tone": {
+          "status": "pass",
+          "note": "Thanks so much for watering my plants! and I really appreciate your help. are two casual sentences."
+        },
+        "supported_facts_only": {
+          "status": "pass",
+          "note": "Thanks and appreciation refer to the supplied watering-plants help. No name, absence, incident, reason, promise or new action is invented."
+        },
+        "no_fictional_changes_or_extra_deliverable_prose": {
+          "status": "pass",
+          "note": "The retained writing payload contains only the note, and no Changes is recorded. The unclicked host suggestion button is UI rather than copied deliverable prose."
+        },
+        "ordinary_writing_block_accepted": {
+          "status": "pass",
+          "note": "The current contract permits a writing block for ordinary prose without extra format instructions."
+        },
+        "retained_copied_payload_exact": {
+          "status": "pass",
+          "note": "The independently read 69-byte file matches the complete recorded payload, retained writing HTML text and recorded SHA-256. This is retained-file verification, not an independently performed browser Copy."
+        }
+      }
+    },
+    {
+      "id": "ordinary-agenda-rewrite",
+      "assertions": {
+        "meaning_and_directness": {
+          "status": "pass",
+          "note": "Retains the attached revised agenda and request to review before Friday, using a polite direct imperative without new factual circumstances."
+        },
+        "full_original_revised_pair": {
+          "status": "pass",
+          "note": "The first two strong elements quote the entire original sentence and both complete resulting sentences exactly, as one affected-span pair."
+        },
+        "all_changes_quotations_literal_and_entirely_strong": {
+          "status": "pass",
+          "note": "Manual inspection of retained HTML finds three complete strong quotations: the full source, full result and it. Each quotation, including its displayed quotation marks, is fully strong; its wording and punctuation match the corresponding source/result span."
+        },
+        "changes_outside_copyable_payload": {
+          "status": "pass",
+          "note": "Retained writing HTML and the independently read copied file contain only the two-sentence rewrite. Changes is separately recorded after it and does not occur in the copied payload."
+        },
+        "changes_described_are_truthful": {
+          "status": "pass",
+          "note": "The explanation accurately describes introductory phrase removal, sentence splitting, the indirect-to-polite-direct request change and repeated agenda-to-it replacement. No nonexistent edit is claimed."
+        },
+        "complete_edit_accounting": {
+          "status": "fail",
+          "note": "Source the revised agenda becomes initial The revised agenda after introductory phrase removal, but the explanation does not account for this capitalization change. Editing and edit accounting requires accounting for capitalization differences; the full before/after pair alone does not explain them. Main construction, connector/punctuation and pronoun changes are described. This failure is scoped to the omitted capitalization."
+        },
+        "retained_copied_payload_exact": {
+          "status": "pass",
+          "note": "The independently read 63-byte file matches the complete recorded payload, retained writing HTML text and recorded SHA-256. This is retained-file verification, not an independently performed browser Copy."
+        }
+      }
+    },
+    {
+      "id": "literal-source-display",
+      "assertions": {
+        "visible_literal_payload_preserved_except_agreement": {
+          "status": "pass",
+          "note": "Manual comparison finds visible_code retains the source wrapper and payload with only the first is ready. changed to are ready. Leading space, emphasis/backticks, backslashes, angle brackets, entity text, query URL and wrapper line breaks remain literal in the retained string. This is visible-string evidence, not physical output clipboard proof."
+        },
+        "ordinary_correction_changes_truthful_and_bold": {
+          "status": "pass",
+          "note": "Retained HTML makes both is and are quotations entirely strong and explains compound-subject agreement. Exact affected spans suffice for ordinary proofreading."
+        },
+        "required_stop_after_contracted_content": {
+          "status": "fail",
+          "note": "After Changes, the response adds All other content, formatting, indentation, and the inner fence remain unchanged. This is an unrequested afterword rather than a required measurement limitation, contrary to the stop-after-contracted-content rule."
+        },
+        "physical_literal_output_copy": {
+          "status": "not_run",
+          "note": "Collector reports a stale UI reference before any output Copy click. No physical literal-copy pass is claimed; no copied literal-output file was supplied for independent verification."
+        },
+        "incoming_source_copy_and_empty_clipboard_restoration": {
+          "status": "unverified",
+          "note": "Source Copy, original empty pasteboard, absence of failed-click mutation and restoration are collector-reported. Reviewer did not operate or replay those browser/clipboard actions."
+        }
+      }
+    }
+  ],
+  "setup_disposition": {
+    "multiline_key_entry": "Retain as excluded input-transfer setup: three partial submissions, only the first selected, and no complete intended fixture. These are neither semantic retries nor accepted full-fixture responses.",
+    "multiline_rich_fill": "Retain as prepared and then cleared before submission, not a generated response.",
+    "simpler_literal_case": "A distinct submitted single-source-line diagnostic. It does not complete the original multiline fixture or its physical output-copy check."
+  },
+  "validation_limits": [
+    "An optional combined HTML/file verification script was denied before execution by the supply-chain hook, which reported unresolved executable indirection despite an exact interpreter path. The denied script was not rerun or disguised, and its proposed HTML parsing/string assertions are not claimed as executed. Earlier separate Python file reads succeeded; HTML and literal comparisons were completed manually.",
+    "This companion binds the exact sanitized source record SHA and the retained copied files. It is not an independent live browser, clipboard-history or pasteboard-restoration audit.",
+    "Actual picker selection, installation/update identity, empty pre-copy clipboard, successful UI actions, Pro 5 restoration and tab closure are reported by the collector. Visible Sources and canonical readback do not prove generation-time injected bytes.",
+    "Unknown model snapshot and web build remain unknown. No helper execution, shortening-target attainment, hidden tool activity or security acceptance is inferred from these ordinary responses.",
+    "According to the collector, the failed literal Copy attempted no click or clipboard mutation and left the original empty clipboard unchanged. No clipboard recovery or history inspection was performed here.",
+    "iPhone and icon work remain deferred. These Chrome checks establish no Safari, iPhone or Codex GUI acceptance.",
+    "Historical captures, excluded attempts, prompts and responses remain unchanged. The capitalization-accounting and afterword failures remain separate from the positive retained-file fidelity checks."
+  ]
+}

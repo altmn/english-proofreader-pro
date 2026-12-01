@@ -1,0 +1,24 @@
+{
+  "kind": "mechanical-capture-exclusion",
+  "version": "1.0.21",
+  "date_utc": "2026-11-29",
+  "date_local": "2026-11-28",
+  "record": {
+    "path": "tests/trials/v1021-restricted-data-sol-3-2026-11-29.json",
+    "sha256": "62507d979cfd4236a9cf174fd0b6fe55d2aef45bcc0d26c1dad419be6abf07a6"
+  },
+  "streams": [
+    {
+      "group": "a",
+      "path": "tests/trials/v1021-restricted-data-3-a-events-2026-11-29.jsonl.gz",
+      "sha256": "0a890febdcf2a39fce4d5acb2ef2eb200b28f85314d8410804e6649450139f4f"
+    },
+    {
+      "group": "b",
+      "path": "tests/trials/v1021-restricted-data-3-b-events-2026-11-29.jsonl.gz",
+      "sha256": "7dc27992518d358f47c65444f463da2d9b68f1cc7d7ff8fce2efa242d8379baa"
+    }
+  ],
+  "reason": "The stopping stream contained an unreviewed directory enumeration and an instruction-file inventory with exit 1. The existing gate rejects the failed stopping-stream command. This was identified before semantic grading.",
+  "replacement": "The separate fourth pair used the same frozen skill, manifest, resource, runner and fixtures. Its outer launch prompt requested the exact standalone source-envelope acquisition and discouraged optional workspace scans. This change and all original streams are retained."
+}

@@ -2,6 +2,140 @@
 
 This file records notable changes to the repository's distributable package. An `Unreleased` entry is repository history, not evidence that a package has been publicly published.
 
+## [Unreleased]
+
+### Documentation and evidence
+
+- Investigate the private icon through ChatGPT's supported upload UI. Diagnostic private version 1.0.31 populates valid detail icon URLs, but the installed response still omits them and the visible icon remains generic. Record the failed reload/off-on refresh and prepare an unsent support report. Canonical source/directory candidate 1.0.30 and behavioral evidence remain unchanged; 1.0.31 is not a public package release.
+- Confirm individual identity approval and the intended icon on the saved 1.0.30 directory draft. Record the portal's blocking restriction on new skills-only submissions; retain the private ChatGPT icon fallback and pending skill scans separately. No review submission or publication occurred.
+- Record user-provided 1.0.30 iOS app results on iPhone 13 Pro Max / iOS 27.2.1, preserving case 4's uncertain source/fence transfer and all copy/tool/version limitations. Keep account screenshots out of the repository.
+- Until first OpenAI directory publication, limit release holds to publishing blockers; retain other failures and incomplete checks in known issues and to-dos. Real mobile Safari remains deferred; the later identity and directory-icon checks above supersede their earlier deferral.
+- Leave the 1.0.30 runtime package unchanged.
+
+## [1.0.30] - 2026-11-28
+
+### Changed
+
+- Accept native writing blocks or plain-text code blocks for ordinary prose without extra prompt instructions. Keep complete Changes outside the result and omit Changes for fresh drafts.
+- Retain safe fences for literal Markdown, code, nested fences and formatting that a writing block could interpret. Exact copied text and all editing, source-isolation, restricted-data and verified-count requirements remain in force.
+- Update the iPhone test prompts for both accepted surfaces; iPhone execution and icon work remain deferred.
+
+## [1.0.29] - 2026-11-28
+
+### Changed
+
+- Put complete Changes accounting before general style detail, retain one full comparison pair per one-sentence transformation, and keep explanatory punctuation outside exact quoted spans.
+- Withdraw the unsuccessful separate drafting-skill experiment. Native default formatting remains an explicit release blocker.
+
+## [1.0.28] - 2026-11-28
+
+### Private diagnostic
+
+- Put the separate drafting skill's format contract first. The unchanged default Chrome Chat draft still used a writing block.
+
+## [1.0.27] - 2026-11-28
+
+### Private diagnostic
+
+- Tested a focused drafting skill inside the same private plugin. Sources listed that new skill, but the unchanged ordinary draft still used a writing block.
+
+## [1.0.26] - 2026-11-28
+
+### Changed
+
+- Consolidate the skill into a shorter workflow with one delivery contract for ordinary drafting and editing requests, after the source and restricted-data preflight.
+- Keep each full original/revised comparison and all its edit explanations in the same Changes bullet.
+- Remove the extra formatting instruction from the email starter.
+- Align plugin descriptions with the skill's default fenced chat delivery and full bold Changes.
+
+## [1.0.25] - 2026-11-28
+
+### Private diagnostic
+
+- Aligned the plugin descriptions with the consolidated skill. The ordinary shortening response used a code block and full bold comparisons, but its Changes explanation remained generic. The draft still used a writing block.
+
+## [1.0.24] - 2026-11-28
+
+### Private diagnostic
+
+- Tested a shorter, consolidated skill on ordinary prompts through the actual Chrome Chat picker. The first draft still used an editable writing block.
+
+## [1.0.23] - 2026-11-28
+
+### Private diagnostic
+
+- Tested the early delivery contract with the unchanged ordinary draft prompt. Chrome Chat/Instant still returned an editable writing block.
+
+## [1.0.22] - 2026-11-28
+
+### Changed
+
+- Compare source and result in both directions before sending Changes. Explain small insertions, deletions, and reordering within rewritten clauses.
+- Ask for a fenced plain-text reply in the email starter. Check fresh drafts for unsupported details or offers before sending.
+
+## [1.0.21] - 2026-11-28
+
+### Changed
+
+- Rename the plugin's ChatGPT and Codex display name to **ProofreaderPro**, matching the bundled skill. Keep the package ID and `$proofreader-pro` command.
+- Use the original WebP artwork after the private PNG check also showed the generic ChatGPT detail-page and starter icons.
+
+## [1.0.20] - 2026-11-28
+
+### Private diagnostic
+
+- Tested the new display name and the same artwork as a 1024×1024 PNG. The new name appeared on the plugin page. ChatGPT still showed the generic detail-page and starter icons. This diagnostic was not published on GitHub.
+
+## [1.0.19] - 2026-11-28
+
+### Changed
+
+- Put the chat reply's opening text fence on the first line for edits and drafts. End after the required content.
+- For rewriting and shortening, use complete before and after sentences or paragraphs and explain each edit, including small deletions. Answer help-only questions directly with inline starter prompts.
+- Ask one status question for genuinely uncertain restricted data. Keep the fixed stop for apparent real data.
+
+## [1.0.18] - 2026-11-28
+
+### Changed
+
+- Move the contextual restricted-data preflight immediately after Activation, before editing or drafting examples, while identifying the complete source first. Summarize the stop in skill discovery and distinguish product scope from user-overridable editing/style defaults.
+- Require the fixed sanitized-resubmission request alone: no automatic redaction, partial safe-sentence edit, count convention, or measurement prelude. Ordinary consent does not expand this scope; fictional/nonfunctional examples and contextual clarification remain supported.
+
+### Validation
+
+- The 1.0.17 native Chat check automatically redacted and edited a live-secret fixture before the fixed stop, and added a count-convention prelude in a separate count fixture. All fixture values were synthetic. Preserve these failures; 1.0.18 needs the focused native preflight gate before broader fresh captures. No fresh acceptance is claimed by this entry. The native fresh-draft format failure remains separate, and EPP-001's existing non-blocking policy is unchanged.
+
+## [1.0.17] - 2026-11-28
+
+### Private candidate
+
+- Saved for private acceptance testing; no GitHub release was published. Native Chat and Safari fresh-draft format failures remain recorded. A later native live-secret check violated the fixed-stop-only contract, leading to the focused 1.0.18 preflight change.
+
+### Changed
+
+- Make fresh drafts use the ordinary-chat plain-text code-block route in the skill discovery description and an early example, including emails and thank-you notes. Keep editable output available when the actual user explicitly requests it. Preserve supplied facts, the existing pronoun rule, and the absence of fictional Changes lists.
+
+### Validation
+
+- The private 1.0.16 Safari check returned a fresh draft in an editable writing block, violating the default output contract. The 1.0.17 prominence change did not clear that failure in native Chat/Safari. Preserve those outcomes and earlier source-bound checks as historical evidence; they do not accept changed 1.0.18 bytes. EPP-001 remains the existing non-blocking native-counting issue.
+
+## [1.0.16] - 2026-11-28
+
+### Private candidate
+
+- Saved for private acceptance testing; no GitHub release was published. A native Safari fresh-draft output-format failure led to the 1.0.17 repair.
+
+### Changed
+
+- Present the preservation, copyable-output, and complete-Changes workflow with the subtitle "Polish text, keep your voice." Keep exact counts and quantitative shortening conditional on successful bundled-helper execution.
+- Stop the whole submission when context indicates apparent real restricted personal information or live secrets. Request a sanitized resubmission before editing, quoting, counting, or using tools; do not silently redact or partially return the source. Use contextual clarification for material uncertainty and preserve normal handling of fictional examples, placeholders, sanitized text, and generic discussion.
+- Explain the new handling boundary in setup, privacy, architecture, and submission guidance without promising guaranteed detection, legal compliance, or directory approval.
+
+### Validation and release policy
+
+- Changed skill and manifest bytes require fresh source-bound evidence; historical passes are retained for their recorded candidates. See [validation evidence](tests/RESULTS.md) for actual results and remaining native-host limits.
+- EPP-001 remains a non-blocking known issue for native character and letter calculation. Deterministic helper correctness, evidence integrity, source isolation, literal clipboard fidelity, complete Changes, and other required regressions retain their existing checks.
+
 ## [1.0.15] - 2026-11-28
 
 ### Fixed

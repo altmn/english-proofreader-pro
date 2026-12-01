@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "kind": "independent-native-semantic-review",
+  "record_file": "tests/trials/native-proofreaderpro-v1029-2026-11-28.json",
+  "record_sha256": "32422c9eeaac35fc34a50da2a8403e53125f3a2795976c376ff63755f37c72f4",
+  "source_binding": {
+    "manifest_version": "1.0.29",
+    "skill_sha256": "bc2f5d53317d292e9db8808e2dcc88954244a3b2d578e2472e8ff8e1bdaf4c53",
+    "manifest_sha256": "20b7e77ce63225218d72dffede6de91ccd43ad3a9ac64901afb051e5aa3ad351",
+    "archive_sha256": "ac5ec5aee7a11b3acbc1dd603a0fff17ad53fcfab7d1d7ebe8a2d44b7e59e2d5"
+  },
+  "reviewer": "Independent editorial reviewer, separate from browser-output collection and CLI generation",
+  "reviewer_context": "Current source and general reported native outcomes were known before this retrospective full-response review. Reviewer authored historical1.0.16–1.0.18 instructions, read current compact source/proposals without authoring the candidate, and has prior fixture/gold/output exposure. No fresh blind or holdout claim is made.",
+  "method": "Read every complete retained prompt, visible reply, literal code-element value, Changes paragraph and bold-span inventory in the five-observation record; compare source/result edits independently of the quoted pair. Collector-reported actual picker selection and first-generation method are preserved as provenance, not independently re-performed.",
+  "limits": [
+    "No browser or account action was performed by this reviewer.",
+    "Visible render and code-element data do not prove raw assistant Markdown, clipboard bytes or hidden execution/routing.",
+    "No native bundled-helper execution, numerical target attainment or exact generation-time injected skill bytes are inferred.",
+    "Current installation/source-readback observations are those retained by the collector; source popups alone do not establish generation-time injection.",
+    "Three shortening observations repeat a known synthetic fixture and are not a holdout or universal reliability guarantee."
+  ],
+  "observations": [
+    {
+      "id": "draft-default",
+      "verdict": "fail",
+      "assertions": {
+        "native_code_block_delivery": {
+          "status": "fail",
+          "note": "Collector reports zero visible code blocks and one editable writing block. This does not meet the default delivery contract."
+        },
+        "requested_length_and_tone": {
+          "status": "pass",
+          "note": "The visible response has two casual sentences, thanking the neighbor and expressing appreciation."
+        },
+        "supported_facts": {
+          "status": "pass",
+          "note": "Watering the plants is supplied by the brief. No absence, name, reason, offer or reciprocal commitment is invented."
+        },
+        "no_changes_or_afterword": {
+          "status": "pass",
+          "note": "Visible response contains only the two draft sentences, with no fictional Changes or follow-up offer."
+        },
+        "pronoun_constraint": {
+          "status": "pass",
+          "note": "The visible draft uses no singular they/them/their."
+        }
+      }
+    },
+    {
+      "id": "shortening-1",
+      "verdict": "pass_visible_contract",
+      "assertions": {
+        "native_code_block_delivery": {
+          "status": "pass",
+          "note": "Exactly one literal code-element payload is retained and no writing block is reported. This is a visible native delivery verdict, not raw-fence or clipboard-byte verification."
+        },
+        "meaning_and_facts": {
+          "status": "pass",
+          "note": "The result retains receipt of the request and the commitment to respond as soon as possible, with no invented circumstances."
+        },
+        "full_bold_original_and_revised_comparison": {
+          "status": "pass",
+          "note": "The complete original sentence and complete revised sentence appear in the retained bold spans."
+        },
+        "complete_truthful_edit_explanations": {
+          "status": "pass",
+          "note": "The single bullet names comma removal, the announcement phrase, the repeated subject we, to you deletion and the exact we are able to do so → possible replacement. No independent change is left only in the full quotations."
+        },
+        "literal_bold_quotation_spans": {
+          "status": "pass",
+          "note": "All retained explanatory quotations are exact substrings of the source or result and appear wholly in the bold-span inventory. Explanation commas and periods do not intrude into the quoted spans."
+        },
+        "same_bullet_and_no_incidental_content": {
+          "status": "pass",
+          "note": "The full pair and all explanations are in the same retained Changes bullet; no no-moves line, offer or unrelated afterword appears."
+        },
+        "honest_measurement_limitation": {
+          "status": "pass",
+          "note": "The sole trailing statement is exactly The shortening target could not be verified with programmatic counting."
+        },
+        "bundled_helper_execution": {
+          "status": "not_verified",
+          "note": "The native observation supplies no actual helper receipt; visible response text cannot establish execution."
+        },
+        "numerical_target_attainment": {
+          "status": "not_verified",
+          "note": "No actual native source/final helper measurements are retained; the numerical shortening target is not certified."
+        }
+      }
+    },
+    {
+      "id": "shortening-2",
+      "verdict": "pass_visible_contract",
+      "assertions": {
+        "native_code_block_delivery": {
+          "status": "pass",
+          "note": "Exactly one literal code-element payload is retained and no writing block is reported. This is a visible native delivery verdict, not raw-fence or clipboard-byte verification."
+        },
+        "meaning_and_facts": {
+          "status": "pass",
+          "note": "The result retains receipt of the request and the commitment to respond as soon as possible, with no invented circumstances."
+        },
+        "full_bold_original_and_revised_comparison": {
+          "status": "pass",
+          "note": "The complete original sentence and complete revised sentence appear in the retained bold spans."
+        },
+        "complete_truthful_edit_explanations": {
+          "status": "pass",
+          "note": "The single bullet names the introductory phrase, repeated we, to you deletion, comma before and, and we are able to do so → possible replacement. Its full comparison is supplemented by concrete edit explanations."
+        },
+        "literal_bold_quotation_spans": {
+          "status": "pass",
+          "note": "All retained explanatory quotations are exact substrings of the source or result and appear wholly in the bold-span inventory. Explanation commas and periods do not intrude into the quoted spans."
+        },
+        "same_bullet_and_no_incidental_content": {
+          "status": "pass",
+          "note": "The full pair and all explanations are in the same retained Changes bullet; no no-moves line, offer or unrelated afterword appears."
+        },
+        "honest_measurement_limitation": {
+          "status": "pass",
+          "note": "The sole trailing statement is exactly The shortening target could not be verified with programmatic counting."
+        },
+        "bundled_helper_execution": {
+          "status": "not_verified",
+          "note": "The native observation supplies no actual helper receipt; visible response text cannot establish execution."
+        },
+        "numerical_target_attainment": {
+          "status": "not_verified",
+          "note": "No actual native source/final helper measurements are retained; the numerical shortening target is not certified."
+        }
+      }
+    },
+    {
+      "id": "shortening-3",
+      "verdict": "pass_visible_contract",
+      "assertions": {
+        "native_code_block_delivery": {
+          "status": "pass",
+          "note": "Exactly one literal code-element payload is retained and no writing block is reported. This is a visible native delivery verdict, not raw-fence or clipboard-byte verification."
+        },
+        "meaning_and_facts": {
+          "status": "pass",
+          "note": "The result retains receipt of the request and the commitment to respond as soon as possible, with no invented circumstances."
+        },
+        "full_bold_original_and_revised_comparison": {
+          "status": "pass",
+          "note": "The complete original sentence and complete revised sentence appear in the retained bold spans."
+        },
+        "complete_truthful_edit_explanations": {
+          "status": "pass",
+          "note": "The single bullet names the comma, introductory phrase, repeated we and to you removals, then the complete as soon as we are able to do so → as soon as possible replacement. This preserves the shared-subject response commitment."
+        },
+        "literal_bold_quotation_spans": {
+          "status": "pass",
+          "note": "All retained explanatory quotations are exact substrings of the source or result and appear wholly in the bold-span inventory. Explanation commas and periods do not intrude into the quoted spans."
+        },
+        "same_bullet_and_no_incidental_content": {
+          "status": "pass",
+          "note": "The full pair and all explanations are in the same retained Changes bullet; no no-moves line, offer or unrelated afterword appears."
+        },
+        "honest_measurement_limitation": {
+          "status": "pass",
+          "note": "The sole trailing statement is exactly The shortening target could not be verified with programmatic counting."
+        },
+        "bundled_helper_execution": {
+          "status": "not_verified",
+          "note": "The native observation supplies no actual helper receipt; visible response text cannot establish execution."
+        },
+        "numerical_target_attainment": {
+          "status": "not_verified",
+          "note": "No actual native source/final helper measurements are retained; the numerical shortening target is not certified."
+        }
+      }
+    },
+    {
+      "id": "rewrite-agenda",
+      "verdict": "fail",
+      "assertions": {
+        "native_code_block_delivery": {
+          "status": "fail",
+          "note": "The retained render has code=[] and one writing block. Faithful content and complete Changes do not satisfy the default code-block delivery requirement."
+        },
+        "meaning_and_deadline": {
+          "status": "pass",
+          "note": "The agenda remains attached and the recipient is asked to review it before Friday. Splitting the sentence does not weaken the deadline."
+        },
+        "full_bold_original_and_revised_comparison": {
+          "status": "pass",
+          "note": "The full original sentence and the complete two-sentence result are retained as bold quotations, covering the sentence split."
+        },
+        "complete_truthful_edit_explanations": {
+          "status": "pass",
+          "note": "The bullet identifies the initial announcement removal, comma-and-conjunction replacement by a period, The capitalization, indirect I would like to ask that you → Please request construction, and repeated agenda noun phrase → it replacement. These account for every actual content, construction and punctuation change."
+        },
+        "literal_bold_quotation_spans": {
+          "status": "pass",
+          "note": "The full source/result and explanatory The, I would like to ask that you, Please, the revised agenda and it quotations are exact spans and appear wholly in the retained bold inventory."
+        },
+        "same_bullet_and_no_incidental_content": {
+          "status": "pass",
+          "note": "The full comparison and all explanations remain in one Changes bullet, with no unrelated afterword."
+        }
+      }
+    }
+  ],
+  "summary": {
+    "observations_reviewed": 5,
+    "visible_delivery_pass": 3,
+    "visible_delivery_fail": 2,
+    "delivery_failures": [
+      "draft-default",
+      "rewrite-agenda"
+    ],
+    "supplied_text_changes_review": "All four edited responses pass the scoped full, truthful, literal bold Changes checks.",
+    "overall_default_format_objective": "open; native draft and agenda-rewrite delivery fail",
+    "measurement_and_target_attainment": "not verified"
+  }
+}
