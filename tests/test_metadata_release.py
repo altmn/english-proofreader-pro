@@ -17,6 +17,20 @@ SNAPSHOT = json.loads((ROOT / RECEIPT["baseline_snapshot"]["path"]).read_text())
 BASELINE = json.loads(SNAPSHOT["manifest"]["text"])
 
 
+class MergedBaselineTests(unittest.TestCase):
+    def test_source_receipt_requires_commit_and_additional_evidence(self):
+        receipt = json.loads((ROOT / "tests/metadata-release-1.0.32.json").read_text())
+        self.assertEqual(receipt["schema_version"], 2)
+        for key in ("restricted_panel", "salutation_records", "baseline_source_url"):
+            invalid = dict(receipt)
+            del invalid[key]
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "invalid metadata-only receipt"):
+                checker.verify_candidate(ROOT, invalid)
+        receipt["baseline_commit"] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "invalid baseline source URL"):
+            checker.verify_candidate(ROOT, receipt)
+
+
 class ManifestEquivalenceTests(unittest.TestCase):
     def candidate(self):
         candidate = copy.deepcopy(BASELINE)

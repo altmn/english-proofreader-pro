@@ -4,13 +4,20 @@ This file records notable changes to the repository's distributable package. An 
 
 ## [Unreleased]
 
+## [1.0.32] - 2026-12-17
+
+### Changed
+
+- Align the package with private ProofreaderPro 1.0.32. Only the version and release notes changed since the merged 1.0.30 candidate. The icon is unchanged and its display in ChatGPT remains unverified.
+- Since the last GitHub release (1.0.15), the skill accepts writing blocks for ordinary prose, protects literal formatting with safe fences, and checks for restricted data before editing. See the intervening entries for details.
+- Reuse the retained 1.0.30 evidence against the merged source. No new behavioral acceptance is claimed.
+
 ### Documentation and evidence
 
 - Investigate the private icon through ChatGPT's supported upload UI. Diagnostic private version 1.0.31 populates valid detail icon URLs, but the installed response still omits them and the visible icon remains generic. Record the failed reload/off-on refresh and prepare an unsent support report. Canonical source/directory candidate 1.0.30 and behavioral evidence remain unchanged; 1.0.31 is not a public package release.
 - Confirm individual identity approval and the intended icon on the saved 1.0.30 directory draft. Record the portal's blocking restriction on new skills-only submissions; retain the private ChatGPT icon fallback and pending skill scans separately. No review submission or publication occurred.
 - Record user-provided 1.0.30 iOS app results on iPhone 13 Pro Max / iOS 27.2.1, preserving case 4's uncertain source/fence transfer and all copy/tool/version limitations. Keep account screenshots out of the repository.
 - Until first OpenAI directory publication, limit release holds to publishing blockers; retain other failures and incomplete checks in known issues and to-dos. Real mobile Safari remains deferred; the later identity and directory-icon checks above supersede their earlier deferral.
-- Leave the 1.0.30 runtime package unchanged.
 
 ## [1.0.30] - 2026-11-28
 
