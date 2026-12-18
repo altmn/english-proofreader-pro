@@ -21,11 +21,12 @@ Before submitting text, replace real payment-card details, patient-identifying h
 Once installed, select the skill at the beginning of **each message** you want it to handle, including follow-up edits.
 
 ### How to invoke
-Choose the matching menu entry rather than just typing its name. If it does not appear, start with [setup help](#get-started).
+If the skill is missing, start with [setup help](#get-started).
 | Where you are writing | How to select it |
 | --- | --- |
 | ChatGPT in your browser, or the **ChatGPT tab** in the desktop app | Type `@` and choose **ProofreaderPro**. |
 | The **Codex tab**, Codex app, or Codex CLI | Include `$proofreader-pro`, or choose **ProofreaderPro** in the skill picker (`/skills` in the CLI). |
+| Claude web | Start with `Use proofreader-pro to proofread:` and add your text. Check the activity summary for skill use. |
 
 ### Proofreading prompt examples
 
@@ -181,10 +182,10 @@ See [updating, disabling, and uninstalling](docs/getting-started.md#update-disab
 
 - **ChatGPT:** use a supported plugin installation available to your account. Select through `@` in the browser or ChatGPT tab.
 - **Codex:** the source checkout provides a local development marketplace. Select through `$proofreader-pro` or the skill picker.
-- **Claude web:** add a ZIP of the complete `skills/proofreader-pro` folder through **Customize → Skills**, then enable it. Use a skill-folder ZIP, not the OpenAI plugin ZIP. See [Claude's skill instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+- **Claude web:** from the repository root, run `python3 -m scripts.build_claude` to package the skill with Claude-specific model advice. Open **Plugins → Add → Upload plugin** and choose `dist/proofreader-pro.zip`. Check that the preview names `proofreader-pro`, then choose **Upload**. For an existing copy, use **Upload new version** from its menu. See [Claude's skill instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 - **Claude Code:** put the complete skill folder in `~/.claude/skills/proofreader-pro/` for personal use, then invoke `/proofreader-pro`. See [Claude Code's skill instructions](https://code.claude.com/docs/en/skills).
 
-The Claude routes follow those hosts' documented skill formats; this project's package and counting helper have not been verified in Claude.
+In a Claude Pro web test with Opus 5.5 at Medium, Claude reported using the skill and running its counting script. It correctly counted seven words in a Markdown sample. This check did not cover Claude Code or verify the remote script’s file identity.
 
 ### What model to choose
 
