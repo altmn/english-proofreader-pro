@@ -68,8 +68,12 @@ def verify_manifest(candidate: dict[str, Any], baseline: dict[str, Any], version
 
 
 def verify_candidate(root: Path, receipt: dict[str, Any]) -> tuple[bytes, Path]:
-    require(set(receipt) == RECEIPT_FIELDS and type(receipt["schema_version"]) is int
-            and receipt["schema_version"] == 1 and receipt["kind"] == "metadata-only-release",
+    schema = receipt.get("schema_version")
+    fields = RECEIPT_FIELDS
+    if schema == 2:
+        fields = (fields - {"baseline_release_url"}) | {"baseline_source_url", "restricted_panel", "salutation_records"}
+    require(set(receipt) == fields and type(schema) is int
+            and schema in (1, 2) and receipt["kind"] == "metadata-only-release",
             "invalid metadata-only receipt")
     require(isinstance(receipt["baseline_commit"], str)
             and re.fullmatch(r"[0-9a-f]{40}", receipt["baseline_commit"]) is not None,
@@ -77,9 +81,13 @@ def verify_candidate(root: Path, receipt: dict[str, Any]) -> tuple[bytes, Path]:
     require(isinstance(receipt["baseline_archive_sha256"], str)
             and re.fullmatch(r"[0-9a-f]{64}", receipt["baseline_archive_sha256"]) is not None,
             "invalid baseline archive identity")
-    require(receipt["baseline_release_url"] ==
-            "https://github.com/altmn/english-proofreader-pro/releases/tag/v" + receipt["baseline_version"],
-            "invalid baseline release URL")
+    repo = "https://github.com/altmn/english-proofreader-pro/"
+    if schema == 2:
+        require(receipt["baseline_source_url"] == repo + "commit/" + receipt["baseline_commit"],
+                "invalid baseline source URL")
+    else:
+        require(receipt["baseline_release_url"] == repo + "releases/tag/v" + receipt["baseline_version"],
+                "invalid baseline release URL")
     _, snapshot_bytes = read_ref(root, receipt["baseline_snapshot"])
     snapshot = protocol.parse(snapshot_bytes)
     evaluate.validate_snapshot(snapshot)
@@ -123,6 +131,12 @@ def check_release(root: Path, receipt: dict[str, Any]) -> dict[str, Any]:
                     "path": record["snapshot_file"], "sha256": record["snapshot_sha256"]})
                 snapshot = protocol.parse(snapshot_bytes)
                 grouped[snapshot["fixture_source"]].append(reference["path"])
+        if receipt["schema_version"] == 2:
+            records = receipt["salutation_records"]
+            require(isinstance(records, list) and len(records) >= 3, "missing salutation records")
+            grouped["tests/salutation-cases.json"] = [
+                read_ref(baseline_root, ref)[0].as_posix() for ref in records
+            ]
         commands = [
             [sys.executable, "scripts/evaluate.py", "validate-suite", *records,
              "--fixtures", fixture, "--model", "gpt-6.1-sol", "--reasoning-effort", "high",
@@ -131,6 +145,9 @@ def check_release(root: Path, receipt: dict[str, Any]) -> dict[str, Any]:
             for fixture, records in grouped.items()
         ]
         commands.append([sys.executable, "scripts/check_capture_evidence.py", panel_path.as_posix()])
+        if receipt["schema_version"] == 2:
+            restricted, _ = read_ref(baseline_root, receipt["restricted_panel"])
+            commands.append([sys.executable, "scripts/check_restricted_data_evidence.py", restricted.as_posix()])
         for command in commands:
             result = subprocess.run(command, cwd=baseline_root, capture_output=True, text=True, check=False)
             require(result.returncode == 0, "baseline evidence validation failed: " + result.stdout + result.stderr)

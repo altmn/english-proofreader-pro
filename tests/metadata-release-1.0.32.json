@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "kind": "metadata-only-release",
+  "version": "1.0.32",
+  "baseline_version": "1.0.30",
+  "baseline_commit": "605c4142cb3b73d0612d4350aff1029c9beaf334",
+  "baseline_source_url": "https://github.com/altmn/english-proofreader-pro/commit/605c4142cb3b73d0612d4350aff1029c9beaf334",
+  "baseline_archive_sha256": "87f9a4a8198a4a423e1dea2e82231060843b1a47587a9af347ad0c85499ddb91",
+  "baseline_snapshot": {
+    "path": "tests/trials/v1030-core-2026-11-29-snapshot.json",
+    "sha256": "26f0a90ade7fc63db23cecb58f67c00d3bd0f68eb6c8c2666406227658d29dcb"
+  },
+  "baseline_panel": {
+    "path": "tests/trials/v1030-panel-2026-11-29.json",
+    "sha256": "51333617a5ab15c98f9f9512d1ff2bb31eea6f67687c236a4d2923feed046e89"
+  },
+  "restricted_panel": {
+    "path": "tests/trials/v1030-restricted-data-panel-2026-11-29.json",
+    "sha256": "bc1c7f3897766aa2055d259dd574ff117a0a030e8b6c516f06717ebbd59b4636"
+  },
+  "salutation_records": [
+    {
+      "path": "tests/trials/v1030-salutations-sol-1-2026-11-29.json",
+      "sha256": "d10057dc27fe1262c63727290d581e21f93464f21245a0d40204798a5cc52368"
+    },
+    {
+      "path": "tests/trials/v1030-salutations-sol-2-2026-11-29.json",
+      "sha256": "659ecd477a2db6a3ffb182aface156211826710f6fd7e61e08357ab0f0bdd956"
+    },
+    {
+      "path": "tests/trials/v1030-salutations-sol-3-2026-11-29.json",
+      "sha256": "82c175d68b9bd023e72436082fc246d4045e6f5114217cd161ae262cc89cf788"
+    }
+  ],
+  "baseline_runtime_sha256": {
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "plugin.json": "56628afe0c441e60ab13a1aff99274b4d58db2ad715da10e536e170153c43241",
+    "skills/proofreader-pro/SKILL.md": "fe96b215843922babe5cdcf4e966332a815cc6a787ab9b59e4dee9507bf4231a",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1"
+  }
+}
