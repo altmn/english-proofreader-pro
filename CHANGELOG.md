@@ -4,6 +4,14 @@ This file records notable changes to the repository's distributable package. An 
 
 ## [Unreleased]
 
+## [1.0.33] - 2026-12-18
+
+### Added
+
+- Ship a separate Claude skill ZIP with the bundled counting helper. For routine proofreading, Claude recommends its default model and effort. Updated setup and upgrade instructions cover the Plugins menu.
+- Claude web smoke tests covered a Markdown count, minimal correction, embedded instructions, unchanged prose, setup advice and shortening. Clipboard fidelity and remote helper identity remain unverified.
+- The OpenAI package changes only its version and release notes. Its behavioral evidence remains historical.
+
 ## [1.0.32] - 2026-12-17
 
 ### Changed

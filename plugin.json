@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "english-proofreader-pro",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "description": "Draft and revise American English in a copyable writing block or plain-text code block. Preserve literal formatting with safe fences when needed. Edits add complete truthful Changes; fresh drafts have no Changes. Read the skill for preflight, preservation and verified-count routes.",
   "author": { "name": "Alex Allen", "url": "https://github.com/altmn" },
   "homepage": "https://github.com/altmn/english-proofreader-pro",
@@ -35,7 +35,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Reprocess the unchanged packaged icon through the existing private ChatGPT plugin upload path. Editing behavior and all other package configuration remain unchanged; this is an icon-delivery diagnostic, not a claim of a confirmed repair."
+        "release_notes": "Add a separate Claude web package with host-specific setup advice. OpenAI editing behavior and settings remain unchanged."
       }
     }
   }

@@ -74,15 +74,15 @@ Regression acceptance requires three current, independently reviewed runs for ea
 
 The original `cases.json` and Luna `evaluation-runner.txt` remain unchanged. Earlier collaboration runners and `tool-enabled-runner.txt` remain evidence of their own protocols; the resource-assisted execution protocol is `verified-execution-runner.txt`. Give generators frozen skill/resource inputs, raw prompts/context, and mechanical execution requirements, while withholding semantic rubrics, calibration examples, old answers, and grading notes. Reviewers receive expectations after generation. Batched CLI captures are not installed-host conversations. Keep every attempt and exclusion; a saved trace or code example is not proof that its code ran.
 
-## Metadata-only 1.0.32 release
+## OpenAI metadata-only 1.0.33 release
 
-The [receipt](metadata-release-1.0.32.json) identifies the merged 1.0.30 source and its locally verified ZIP. Only version and publication notes changed. The six other runtime files must match byte for byte.
+The [receipt](metadata-release-1.0.33.json) identifies the merged 1.0.30 source and its locally verified ZIP. Only version and publication notes changed in the OpenAI package. The separate Claude build has its own setup guidance and is outside this receipt. The six other runtime files must match byte for byte.
 
 ```sh
-python3 scripts/check_metadata_release.py tests/metadata-release-1.0.32.json
+python3 scripts/check_metadata_release.py tests/metadata-release-1.0.33.json
 ```
 
-The checker restores the frozen manifest in a temporary copy and runs all four simulation suites, execution checks and restricted-data checks there. These captures are historical for 1.0.32, with no new model runs or native acceptance. Existing host issues remain open. Future behavior changes require fresh evidence.
+The checker restores the frozen manifest in a temporary copy and runs all four simulation suites, execution checks and restricted-data checks there. These captures are historical for 1.0.33, with no new model runs or native acceptance. Existing host issues remain open. Future behavior changes require fresh evidence.
 
 ## Documentation-only 1.0.11 release
 
@@ -109,7 +109,7 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-# Run these two commands in the merged 1.0.30 checkout. For 1.0.32 use the receipt above.
+# Run these two commands in the merged 1.0.30 checkout. For 1.0.33 use the receipt above.
 python3 scripts/check_capture_evidence.py tests/trials/v1030-panel-2026-11-29.json
 python3 scripts/check_restricted_data_evidence.py tests/trials/v1030-restricted-data-panel-2026-11-29.json
 ```
