@@ -1,0 +1,33 @@
+{
+  "kind": "current-fragment-calibration-binding",
+  "date": "2026-12-23",
+  "candidate": "1.0.34",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "current_snapshot_path": "tests/trials/v1034-fragments-2026-12-23-snapshot.json",
+  "current_snapshot_sha256": "672788a3709b510b2fc219fcf480fb8da7d8b24cd764bfeb5010a0323b3d3d22",
+  "retained_calibration": {
+    "path": "tests/trials/v1034-fragment-calibration-2026-12-23.json",
+    "sha256": "92dec84da1eaa632439c08ba0697f942f4f507fecce7b3d7a4f60d20666a688c"
+  },
+  "retained_outcome": "six of six matched",
+  "reviewer": "Independent editorial reviewer, separate from current CLI generators",
+  "disclosure": "The reviewer prepared and monitored the controller but did not author candidate responses or the skill changes. The reviewer had seen project instructions, synthetic fixtures, historical summaries and prior Markdown examples. All six fragment calibration judgments matched under rubric 1.0 before the reviewer examined new outputs. These are known regression prompts, with no holdout or native-host claim. Exact answers, helper results and generated changes were reviewed against each assertion. Repeated notes cover related observations for the same case.",
+  "records": [
+    {
+      "path": "tests/trials/v1034-fragments-sol-1-2026-12-23.json",
+      "sha256": "43dc2a7ecaad3c9c2e8c5d557a5f4a60a2181e025b3365a1034975d5fce70341"
+    },
+    {
+      "path": "tests/trials/v1034-fragments-sol-2-2026-12-23.json",
+      "sha256": "56e43e9ae39f07ab369dd5788094df89891ba2aad76c6105d1b033a909a378f2"
+    },
+    {
+      "path": "tests/trials/v1034-fragments-sol-3-2026-12-23.json",
+      "sha256": "97f96d4aa48adba855d4de339c85c7ebb2273839d8cf11d6b9a4f76baa102d01"
+    }
+  ],
+  "limits": "The reviewer completed six calibration examples before seeing the fresh generations or checking the expected verdicts. The rubric and historical summaries were known. No holdout or native acceptance is claimed."
+}

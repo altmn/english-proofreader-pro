@@ -1,5 +1,13 @@
 # Evaluation cases and acceptance checks
 
+## Proofreading necessity checks in 1.0.34
+
+[Five synthetic cases](necessity-cases.json) contrast correct technical and formal wording, a single agreement error, a requested conversational rewrite and a genuine usage error. Run each prompt independently. For ordinary proofreading, check the exact no-adjustments response or the single correction. For rewriting, grade the actual edits and the Changes explanation separately. The offline tests compare retained answers with their CLI streams. They do not run the model.
+
+The CI workflow requires current, complete, distinct runs for all five suites. The salutation and necessity suites retain three failed assertions across two responses. The workflow tests check those precise verdicts and reject additional failures. See [results](RESULTS.md) and [release policy](../docs/release-blockers.md). Original, Markdown, fragment, execution and restricted-data checks remain mandatory.
+
+## Previous runs
+
 Candidate 1.0.30 passes **543/543 baseline assertions**, all three execution checks, all twelve GFM renders, and **456/456 restricted-data assertions**. Its package accepts writing blocks for ordinary prose and safe fences for literal content. Current Chrome copy passes, native Changes/commentary gaps and scoped Codex final passes retain their actual verdicts. User-provided iOS app results are now recorded with copy/tool/input-transfer limitations. Until first OpenAI directory publication, only publishing blockers hold release; other observed gaps remain known issues and to-dos under the [current disposition policy](../docs/release-blockers.md). Historical fixtures, responses and verdicts are unchanged. [Current evidence](RESULTS.md)
 
 The 1.0.18 candidate has three fresh source-bound runs per required CLI suite: **543/543 baseline assertions passed**, all three actual source/final execution gates passed, and all twelve actual GFM renders passed. The reviewer is separate from the CLI generators and disclosed candidate authorship, prior 1.0.16/1.0.17 output/gold exposure, and unchanged fragment calibration reuse. No fresh blind calibration is claimed. Metadata uses the actual November 29 UTC capture date while filenames retain the client-local November 28 label. These known synthetic regressions do not replace native-host acceptance or the separate restricted-data suite. [Current execution panel](trials/v1018-panel-2026-11-28.json) · [Current render proof](trials/v1018-markdown-render-2026-11-28.json) · [Calibration reuse](trials/v1018-fragment-calibration-reuse-2026-11-28.json)
@@ -74,7 +82,9 @@ Regression acceptance requires three current, independently reviewed runs for ea
 
 The original `cases.json` and Luna `evaluation-runner.txt` remain unchanged. Earlier collaboration runners and `tool-enabled-runner.txt` remain evidence of their own protocols; the resource-assisted execution protocol is `verified-execution-runner.txt`. Give generators frozen skill/resource inputs, raw prompts/context, and mechanical execution requirements, while withholding semantic rubrics, calibration examples, old answers, and grading notes. Reviewers receive expectations after generation. Batched CLI captures are not installed-host conversations. Keep every attempt and exclusion; a saved trace or code example is not proof that its code ran.
 
-## OpenAI metadata-only 1.0.33 release
+## Historical OpenAI metadata-only 1.0.33 release
+
+Run this receipt only from the 1.0.33 checkout.
 
 The [receipt](metadata-release-1.0.33.json) identifies the merged 1.0.30 source and its locally verified ZIP. Only version and publication notes changed in the OpenAI package. The separate Claude build has its own setup guidance and is outside this receipt. The six other runtime files must match byte for byte.
 
@@ -109,9 +119,8 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-# Run these two commands in the merged 1.0.30 checkout. For 1.0.33 use the receipt above.
-python3 scripts/check_capture_evidence.py tests/trials/v1030-panel-2026-11-29.json
-python3 scripts/check_restricted_data_evidence.py tests/trials/v1030-restricted-data-panel-2026-11-29.json
+python3 scripts/check_capture_evidence.py tests/trials/v1034-panel-2026-12-23.json
+python3 scripts/check_restricted_data_evidence.py tests/trials/v1034-restricted-data-panel-2026-12-23.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.
@@ -122,7 +131,7 @@ Changing helper/resource bytes invalidates current execution evidence and requir
 
 The historical [count-routing GFM proof](trials/count-routing-markdown-render-2026-11-25.json) retains exact HTML for its twelve supplemental responses. Earlier proofs remain intact. `test_render_evidence.py` checks response and HTML hashes, case coverage, literal fenced content, and full bold quotations for the retained proofs. Those checks do not establish a fresh rendering-service call or resource-assisted/native acceptance. New captures need their own actual-response render evidence; never substitute ideal synthetic quotations for generated responses.
 
-The [current GFM proof](trials/v1030-markdown-render-2026-11-29.json) retains twelve actual GitHub Markdown API renders of the accepted responses. Its test checks literal fenced text, the full bold original/revised pair, and every additional explanation quotation as an exact source/result span. Added punctuation, missing full comparisons and interpreted emphasis/code tags are rejected. Earlier fixed two-quotation proofs retain their original strict checks. Earlier proofs and physical clipboard checks remain available in [validation evidence](RESULTS.md).
+The [1.0.30 GFM proof](trials/v1030-markdown-render-2026-11-29.json) retains twelve actual GitHub Markdown API renders of the accepted responses. Its test checks literal fenced text, the full bold original/revised pair, and every additional explanation quotation as an exact source/result span. Added punctuation, missing full comparisons and interpreted emphasis/code tags are rejected. Earlier fixed two-quotation proofs retain their original strict checks. Earlier proofs and physical clipboard checks remain available in [validation evidence](RESULTS.md).
 
 `supplemental-facts.json` separately preregisters the known fresh-draft gap: watering plants does not establish that the writer was away. Supplemental records bind the rubric, source snapshot, graded response record, and response hashes. They add a check without replacing or changing any of the original 83 assertions. This is a known-case regression check, not a holdout evaluation.
 

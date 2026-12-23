@@ -50,6 +50,7 @@ class PublicRepositoryTests(unittest.TestCase):
             "tests/host-behavior-cases.json",
             "tests/fragment-calibration-cases.json",
             "tests/salutation-cases.json",
+            "tests/necessity-cases.json",
         ):
             with self.subTest(fixture=relative):
                 fixture = json.loads((ROOT / relative).read_text(encoding="utf-8"))

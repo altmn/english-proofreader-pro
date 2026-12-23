@@ -1,5 +1,14 @@
 # Known issues and to-do list
 
+## 1.0.34 proofreading review — December 22, 2026
+
+- [ ] **Explain every change in a requested rewrite.** In [necessity run 1](tests/trials/v1034-necessity-sol-1-2026-12-23.json), the model quoted both complete sentences but grouped the predicate edits into one replacement. Check for an explanation of deleted and moved words when retesting. All three runs preserved the two correct originals and made only the needed corrections.
+- [ ] **Retest the courteous greeting.** [Salutation run 2](tests/trials/v1034-salutations-sol-2-2026-12-23.json) inserted the vocative comma but kept the period. The expected exclamation point was absent from the result and the Changes explanation. Both assertions remain failed.
+
+These quality findings follow the [prepublication release policy](docs/release-blockers.md). See [validation evidence](tests/RESULTS.md) for the scope of the checks.
+
+## Earlier status
+
 Updated November 29, 2026. Published baseline **1.0.15**. The canonical source and directory candidate remain **1.0.30**; the existing private ChatGPT plugin now has an icon-delivery diagnostic **1.0.31**, differing only in version/release notes. Its six other runtime files and effective configuration match 1.0.30. Individual verification is approved and the directory draft shows the intended icon, but new skills-only submissions are blocked. The private detail response now supplies valid icon URLs while the installed response omits them; the visible private icon remains unresolved. Real mobile Safari stays deferred. Until first OpenAI directory publication, only publishing blockers hold releases; other failures and unverified checks remain known issues and to-dos. Earlier verdicts remain unchanged. See [publishing disposition](docs/release-blockers.md), [private icon diagnostic](tests/trials/private-icon-v1031-2026-11-29.json), [directory observations](tests/trials/directory-draft-v1030-2026-11-29.json), [iOS results](tests/trials/native-ios-v1030-2026-11-28.json), and [published releases](https://github.com/altmn/english-proofreader-pro/releases).
 
 ## Release and CI policy

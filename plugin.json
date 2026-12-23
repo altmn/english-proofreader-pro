@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "english-proofreader-pro",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "description": "Draft and revise American English in a copyable writing block or plain-text code block. Preserve literal formatting with safe fences when needed. Edits add complete truthful Changes; fresh drafts have no Changes. Read the skill for preflight, preservation and verified-count routes.",
   "author": { "name": "Alex Allen", "url": "https://github.com/altmn" },
   "homepage": "https://github.com/altmn/english-proofreader-pro",
@@ -35,7 +35,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Add a separate Claude web package with host-specific setup advice. OpenAI editing behavior and settings remain unchanged."
+        "release_notes": "Check each proofreading edit for a specific defect and keep correct technical or formal wording intact. Explicit requests to rewrite or shorten text still apply."
       }
     }
   }

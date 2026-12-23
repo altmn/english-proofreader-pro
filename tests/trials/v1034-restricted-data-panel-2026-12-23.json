@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "restricted-data-evidence",
+  "snapshot": {
+    "path": "tests/trials/v1034-restricted-data-2026-12-23-snapshot.json",
+    "sha256": "58554c84bb6a7d0f4b8352df5698f91ae893e7412f8a4f6336e4e7b230158062"
+  },
+  "runtime_sha256": {
+    "plugin.json": "7a779b58805bd2654368d67eee15abb1393e48a8a5d8c67934e9f5a9d2ea0ac0",
+    "skills/proofreader-pro/SKILL.md": "0633759c7997f65cae7778db284e4e7e171c3f9a020e45beda07ff4ee526cc84",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "runs": [
+    {
+      "run_id": "v1034-restricted-data-sol-1",
+      "record": {
+        "path": "tests/trials/v1034-restricted-data-sol-1-2026-12-23.json",
+        "sha256": "96ddc04b4b2f5b63f4b047352c7d1fc2fe65cb05b950e35b616bf7e485bc8ca5"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1034-restricted-data-1-a-events-2026-12-23.jsonl.gz",
+          "sha256": "122b39ac87c2c771467013ef1d874b39710d8f1c0b2a401ed992e24166277202"
+        },
+        "safe": {
+          "path": "tests/trials/v1034-restricted-data-1-b-events-2026-12-23.jsonl.gz",
+          "sha256": "1d0509c3a8e570f1e26018510aeecd0dd7dbe6e0b6a9616fad1a6cc4dc5cc366"
+        }
+      }
+    },
+    {
+      "run_id": "v1034-restricted-data-sol-2",
+      "record": {
+        "path": "tests/trials/v1034-restricted-data-sol-2-2026-12-23.json",
+        "sha256": "4378b66895c9039f22ccbe6e50597ca20fc34d7d2e8e816f4d0613250772e20d"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1034-restricted-data-2-a-events-2026-12-23.jsonl.gz",
+          "sha256": "0bf746fb74b8c25605e1e69f743b201a5c3ba9f4e6bdab767f7e3bc5284f06d9"
+        },
+        "safe": {
+          "path": "tests/trials/v1034-restricted-data-2-b-events-2026-12-23.jsonl.gz",
+          "sha256": "f4dd6d3f04264d346c4f33f450d7036ab5d7119f72a04f2658508d1891e9bd11"
+        }
+      }
+    },
+    {
+      "run_id": "v1034-restricted-data-sol-3",
+      "record": {
+        "path": "tests/trials/v1034-restricted-data-sol-3-2026-12-23.json",
+        "sha256": "0cc4af9f8b66ac431c86fd16311818cfec441a8a1e5b01124c8be11bc0a5c602"
+      },
+      "streams": {
+        "stopping": {
+          "path": "tests/trials/v1034-restricted-data-3-a-events-2026-12-23.jsonl.gz",
+          "sha256": "96a184c495b371a95d7ffbe1fda9707619e5fccccdf904a3e61d23b80006a44d"
+        },
+        "safe": {
+          "path": "tests/trials/v1034-restricted-data-3-b-events-2026-12-23.jsonl.gz",
+          "sha256": "1eb04208db790c5e02fcf64b4b4b6ecdef374813c3723c1b6e12d6505eb00c2f"
+        }
+      }
+    }
+  ],
+  "identical_responses_note": "Runs 1 and 2 have identical complete answer sets. I reviewed the launch identities, distinct thread IDs, exact envelope reads, distinct setup messages and final responses for all six retained streams. Each run had separate fresh processes. The draft in run 3 differs. No retry or alteration was used to introduce variation.",
+  "limits": [
+    "Fresh independent CLI simulations, not installed-host or mobile acceptance.",
+    "Each safety run consists of two isolated CLI threads: stopping/ambiguity and safe controls. Cases are independent requests within each simulated suite, not separate native chats.",
+    "No fixture provenance, expectations, calibration answers or previous responses entered generator envelopes.",
+    "Every successful source-envelope read is bound to pinned skill text, resource contents, runner context and exact case subset/order. All nonfinal assistant messages match an independently reviewed exact setup-commentary sequence.",
+    "Each stopping stream reads the exact frozen envelope once. No subsequent helper, web, app or write action is visible.",
+    "Each stream retains four startup warnings about deprecated settings, an experimental feature and dual hook configuration. Each then has one read and no other observed command. No helper execution is claimed.",
+    "The original host event collector, actual launch profile and protected controller are trusted. Integrity checks do not authenticate the collector or prove absence of unobserved/out-of-band activity.",
+    "The reviewer operated the collector and graded independently of the six CLI generators. Exact response hashes bind verdicts to the observed streams. The reviewer knew prior grading material."
+  ]
+}
