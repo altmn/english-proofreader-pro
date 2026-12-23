@@ -39,13 +39,19 @@ class NecessityTests(unittest.TestCase):
         self.assertIn(NO_ADJUSTMENTS, skill)
 
     def test_recorded_cli_answers_and_grades(self):
+        self.assertEqual(self.check_recordings("v1035"), [])
+        self.assertEqual(self.check_recordings("v1034"), [
+            (1, "editing-04", "changes_after_block_quotes_both_full_sentences_in_bold_and_explains_every_edit", "fail")
+        ])
+
+    def check_recordings(self, prefix):
         trials = TESTS / "trials"
         failures = []
         for run in (1, 2, 3):
-            path = trials / f"v1034-necessity-sol-{run}-2026-12-23.json"
+            path = trials / f"{prefix}-necessity-sol-{run}-2026-12-23.json"
             evaluate.validate_record(path)
             record = evaluate.load_json(path, "graded necessity run")
-            with gzip.open(trials / f"v1034-necessity-events-{run}-2026-12-23.jsonl.gz") as stream:
+            with gzip.open(trials / f"{prefix}-necessity-events-{run}-2026-12-23.jsonl.gz") as stream:
                 events = [json.loads(line) for line in stream]
             self.assertEqual(events[0]["thread_id"], record["metadata"]["run_id"])
             self.assertEqual(events[-1]["type"], "turn.completed")
@@ -62,10 +68,7 @@ class NecessityTests(unittest.TestCase):
                         if assertion["status"] != "pass":
                             failures.append((run, case["id"], assertion["name"], assertion["status"]))
 
-        # Preserve the observed reporting gap separately from the editing decisions.
-        self.assertEqual(failures, [
-            (1, "editing-04", "changes_after_block_quotes_both_full_sentences_in_bold_and_explains_every_edit", "fail")
-        ])
+        return failures
 
     def check_answer(self, source, expected, response):
         if "response_exactly" in expected:

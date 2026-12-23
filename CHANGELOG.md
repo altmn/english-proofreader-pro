@@ -4,6 +4,13 @@ This file records notable changes to the repository's distributable package. An 
 
 ## [Unreleased]
 
+## [1.0.35] - 2026-12-22
+
+### Changed
+
+- Request silence from skill selection through delivery, including during checks and tool use. Keep required replies, questions, limitations and Changes lists intact.
+- Test intermediate assistant messages separately from the final reply and host activity indicators.
+
 ## [1.0.34] - 2026-12-22
 
 ### Changed

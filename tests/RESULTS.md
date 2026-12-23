@@ -1,5 +1,17 @@
 # Validation evidence
 
+## 1.0.35 progress commentary — December 23, 2026 UTC
+
+**Before the update**, two fresh regular ChatGPT 6.3 Astra Medium conversations with the same synthetic friendly request both displayed assistant commentary before the exact no-adjustments reply. Expanding the activity panel exposed the announcements again. A separate correction also showed commentary, but the capture stopped while the explanation was streaming, so it is excluded from completed-answer totals. Four temporary chats (Medium, model unknown) showed no commentary, including two with the same friendly request. These [six complete observations](trials/v1034-progress-chatgpt-2026-12-23.json) are regression inputs for the [whole-turn checker](../scripts/check_progress.py).
+
+The Chrome tests selected ProofreaderPro through the plugin picker on each turn. The private installation was 1.0.34, corresponding to OpenAI ZIP SHA-256 `d50bca9d9d849f57ddb13264c43061d36c7fabf49c46a58efcfcd34308ff1864`. The exact web build and the bytes loaded inside each model turn are unknown. The observer sampled rendered text during generation and expanded available activity. This does not measure hidden reasoning.
+
+**1.0.35 CLI tests** used fresh independent gpt-6.1-sol runs at high effort. The batch generators received the skill through a file read. Each announced work before that read, so the full streams failed silence even where the individual final answers passed. See the [baseline commentary review](trials/v1035-baseline-commentary-2026-12-23.json). These batch tests cannot establish what ChatGPT displays when a user selects the plugin directly.
+
+The [necessity suite](trials/v1035-necessity-2026-12-23-snapshot.json) passed all 42 final-answer assertions. The [restricted-data checks](trials/v1035-restricted-data-panel-2026-12-23.json) passed 456/456 with six pre-load messages and no later commentary. [Salutations](trials/v1035-salutations-2026-12-23-snapshot.json) passed 130/132. Both failures in the second run concern one greeting and remain recorded in [known issues](../KNOWN_ISSUES.md).
+
+The [original, Markdown and fragment suites](trials/v1035-panel-2026-12-23.json) passed 411/411 assertions, with three verified measurement pairs and [12 GitHub renders](trials/v1035-markdown-render-2026-12-23.json). Together with salutations, those six batch sessions produced six messages before reading the skill and eight afterward.
+
 ## 1.0.34 proofreading necessity review — December 23, 2026 UTC
 
 Three fresh Codex CLI simulations per suite used gpt-6.1-sol at high effort. Each of the [five new cases](necessity-cases.json) received the intended editing decision in all three runs. The two correct originals received only the no-adjustments response. The agreement and usage cases received just the necessary corrections. The explicit rewrite preserved the meaning while making the language more conversational.

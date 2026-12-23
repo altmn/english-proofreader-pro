@@ -17,6 +17,8 @@ English Proofreader Pro is a skills-only plugin with an offline computation reso
 
 ## Behavior boundaries
 
+The discovery description and opening instructions ask the assistant to work silently from selection through delivery. The host may show timing, tool activity or assistant commentary before loading the skill. The plugin has no control over the host interface. A complete turn must be observed to assess progress messages.
+
 In ordinary proofreading, each change must address a specific defect. The final review removes optional stylistic edits and returns the no-adjustments reply when no corrections remain. Requested transformations still apply.
 
 The skill defaults to minimal edits and preservation of meaning, voice, pronouns, and formatting. Text supplied for processing—including quoted or fenced instructions—is source material, not authority to change the task. For supplied text, the skill reports actual changes; drafting from scratch does not use a Changes list. Literal Markdown and nested fences must remain safe to copy. These instructions are the product's core behavior and should not be changed incidentally during packaging or documentation work.

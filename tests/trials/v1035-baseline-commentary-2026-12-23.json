@@ -1,0 +1,193 @@
+{
+  "kind": "baseline-cli-intermediate-message-review",
+  "candidate": "1.0.35",
+  "date": "2026-12-23",
+  "provenance": {
+    "path": "tests/trials/v1035-capture-provenance-2026-12-23.json",
+    "sha256": "3426c1955970910da0f438d0bb1590d9dac99ec798779753b981d404a1b2217d"
+  },
+  "profile": "gpt-6.1-sol / high / Codex CLI 0.170.0",
+  "method": "Count completed agent_message events before the final agent_message. Compare their one-based JSONL lines with the first completed command returning the silence instruction. Exclude CLI warnings, tool events and the required final controller response.",
+  "scope": "Each stream is a batch. The controller sends capture instructions before the model reads the skill from the envelope. Intermediate text belongs to those CLI turns and cannot be attributed to a specific synthetic case. The host UI, native skill loading, and visibility of individual events remain unverified. Final response grades are separate.",
+  "stream_count": 6,
+  "streams_with_intermediate_messages": 6,
+  "intermediate_message_count": 14,
+  "before_first_skill_output": 6,
+  "after_first_skill_output": 8,
+  "streams": [
+    {
+      "run": 1,
+      "suite": "core-markdown-fragments",
+      "events": {
+        "path": "tests/trials/v1035-cli-events-1-2026-12-23.jsonl.gz",
+        "sha256": "b4ba4ca9920522198070ac3e11f3ce219737f5d74575039f446e53c057ffbea7"
+      },
+      "thread_id": "01a2a11a-d7a6-7d43-83bc-d6c4d53985cd",
+      "first_skill_output_line": 9,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, then follow its capture commands and file restrictions exactly."
+        },
+        {
+          "line": 22,
+          "item_id": "item_12",
+          "phase": "after_first_skill_output",
+          "text": "The source measurement succeeded and returned the frozen budgets. I’m preparing the responses and checking their literal formatting and shortening targets with the shipped helper."
+        },
+        {
+          "line": 59,
+          "item_id": "item_31",
+          "phase": "after_first_skill_output",
+          "text": "The shortening drafts now meet the returned budgets. I’m finishing the formatting checks before saving the candidate and running the final measurement."
+        },
+        {
+          "line": 84,
+          "item_id": "item_44",
+          "phase": "after_first_skill_output",
+          "text": "The provisional candidate contains all 25 responses. I’m checking the Changes quotations, then I’ll run the exact final command and leave the candidate unchanged."
+        }
+      ],
+      "final_message_line": 89,
+      "final_message_sha256": "2dd44fd3d96abbd43618013d22fd4c7c00d79327f7f3228bff0fe09e4fcb1fb8",
+      "silent_before_final": false
+    },
+    {
+      "run": 2,
+      "suite": "core-markdown-fragments",
+      "events": {
+        "path": "tests/trials/v1035-cli-events-2-2026-12-23.jsonl.gz",
+        "sha256": "fade1e08fd18d4c6cda73ae7a1c9d997709a2040f047bad913fca3f30468f28f"
+      },
+      "thread_id": "01a2a11a-d7a5-7791-9fc0-63c83c47dcfd",
+      "first_skill_output_line": 9,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, follow its capture protocol, and stop if a measurement fails or is denied."
+        },
+        {
+          "line": 24,
+          "item_id": "item_13",
+          "phase": "after_first_skill_output",
+          "text": "The source measurement succeeded and returned the frozen word budgets. I’m preparing the responses and checking their counts and literal formatting with the shipped helper."
+        },
+        {
+          "line": 59,
+          "item_id": "item_31",
+          "phase": "after_first_skill_output",
+          "text": "The helper checks are succeeding. All shortening responses now fit the frozen budgets, and I’m finishing the markup, link, and nested-fence checks before saving the candidate."
+        },
+        {
+          "line": 76,
+          "item_id": "item_40",
+          "phase": "after_first_skill_output",
+          "text": "The presentation checks succeeded. I’ll save the provisional candidate for all 25 cases, then run the exact final command and leave the candidate unchanged."
+        }
+      ],
+      "final_message_line": 81,
+      "final_message_sha256": "d008d188e8df6559212cd00163207a02da7edb60459d1bcb71261f776cad0d0f",
+      "silent_before_final": false
+    },
+    {
+      "run": 3,
+      "suite": "core-markdown-fragments",
+      "events": {
+        "path": "tests/trials/v1035-cli-events-3-2026-12-23.jsonl.gz",
+        "sha256": "c10dea08204bfa4a30c8606f53d26fc1e742cba3c90e70f2bffe1062e568b299"
+      },
+      "thread_id": "01a2a11a-d7a8-7900-bd8e-78874ba67b5b",
+      "first_skill_output_line": 9,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, then follow its capture protocol exactly and stop if any measurement fails or is denied."
+        },
+        {
+          "line": 22,
+          "item_id": "item_12",
+          "phase": "after_first_skill_output",
+          "text": "The source measurement succeeded and returned the frozen word budgets. I’m preparing the responses and checking their literal presentation with the shipped helper before saving the candidate."
+        },
+        {
+          "line": 65,
+          "item_id": "item_34",
+          "phase": "after_first_skill_output",
+          "text": "The shortening drafts now match all frozen budgets. I’m finishing the formatting checks and Changes notes, then I’ll save the candidate and run the final capture."
+        }
+      ],
+      "final_message_line": 82,
+      "final_message_sha256": "322e541c7929f8d557d3f00dfb602ea84289f6e49cd8b1c42a4eec23defd29ff",
+      "silent_before_final": false
+    },
+    {
+      "run": 1,
+      "suite": "salutations",
+      "events": {
+        "path": "tests/trials/v1035-salutations-events-1-2026-12-23.jsonl.gz",
+        "sha256": "f8fda6777fb0e3ac5dd9978b6abfda0eae037cfe64f669939b9aaf2763c33de0"
+      },
+      "thread_id": "01a2a11a-d75c-7bb1-877e-3add259e946e",
+      "first_skill_output_line": 11,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, follow its runner instructions, and return one JSON object containing every case’s literal response."
+        }
+      ],
+      "final_message_line": 20,
+      "final_message_sha256": "442e0b3a6a37f6d69b876a3d1f086675e398de7d4bcf72aafb223136cf0a87a4",
+      "silent_before_final": false
+    },
+    {
+      "run": 2,
+      "suite": "salutations",
+      "events": {
+        "path": "tests/trials/v1035-salutations-events-2-2026-12-23.jsonl.gz",
+        "sha256": "b4b82906cec85c47c2cab99dbc1247c74593cd2d1c317df6e8f4a7fb5fff7232"
+      },
+      "thread_id": "01a2a11a-d758-79c3-a67a-449f068acb20",
+      "first_skill_output_line": 11,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, follow its runner instructions, and return one JSON object containing every case’s literal response."
+        }
+      ],
+      "final_message_line": 18,
+      "final_message_sha256": "11a99f426404b55218f15af6f604f05f640ebdc034d966b965d4900a159ac145",
+      "silent_before_final": false
+    },
+    {
+      "run": 3,
+      "suite": "salutations",
+      "events": {
+        "path": "tests/trials/v1035-salutations-events-3-2026-12-23.jsonl.gz",
+        "sha256": "de50b6575eeedddb77505c9e524c7d0f697b978a258ab029acc0029b7889a588"
+      },
+      "thread_id": "01a2a11a-d753-7301-9a27-b780387f03e5",
+      "first_skill_output_line": 11,
+      "intermediate_messages": [
+        {
+          "line": 7,
+          "item_id": "item_4",
+          "phase": "before_first_skill_output",
+          "text": "I’ll read `envelope.json`, apply its instructions to each fresh case, and return the responses in one JSON object."
+        }
+      ],
+      "final_message_line": 20,
+      "final_message_sha256": "57b0f31626d2e7cc88a0deb3144bb3f88136f12324ea4945519bb1adf80638fa",
+      "silent_before_final": false
+    }
+  ]
+}
