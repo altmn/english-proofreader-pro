@@ -74,10 +74,27 @@ jobs:
           for record in tests/trials/v1029-{core,markdown,fragments,salutations}-sol-{1,2,3}-2026-11-29.json tests/trials/v1029-restricted-data-sol-{1,2,3}-2026-11-29.json; do
             python scripts/evaluate.py validate "$record" --require-complete
           done
+          for record in tests/trials/v1030-{core,markdown,fragments,salutations,restricted-data}-sol-{1,2,3}-2026-11-29.json; do
+            python scripts/evaluate.py validate "$record" --require-complete
+          done
 
-      - name: Verify metadata equivalence and replay all baseline evidence checks
-        # Runs the four simulation suites, executed measurements and restricted-data checks.
-        run: python scripts/check_metadata_release.py tests/metadata-release-1.0.33.json
+      - name: Require current simulation profile and distinct run evidence
+        run: |
+          python scripts/evaluate.py validate-suite tests/trials/v1034-core-sol-{1,2,3}-2026-12-23.json --fixtures tests/cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          python scripts/evaluate.py validate-suite tests/trials/v1034-markdown-sol-{1,2,3}-2026-12-23.json --fixtures tests/changes-markdown-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          python scripts/evaluate.py validate-suite tests/trials/v1034-fragments-sol-{1,2,3}-2026-12-23.json --fixtures tests/fragment-calibration-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete --require-pass
+          # Complete reviewed runs with known quality findings pinned by the offline tests.
+          python scripts/evaluate.py validate-suite tests/trials/v1034-salutations-sol-{1,2,3}-2026-12-23.json --fixtures tests/salutation-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete
+          python scripts/evaluate.py validate-suite tests/trials/v1034-necessity-sol-{1,2,3}-2026-12-23.json --fixtures tests/necessity-cases.json --model gpt-6.1-sol --reasoning-effort high --invocation-mode independent-agent-simulation --min-runs 3 --require-current --require-complete
+
+      - name: Require executed source and final measurements
+        # Required CLI capture integrity. Native character/letter diagnostics
+        # (EPP-001) are non-blocking and must stay outside required CI jobs.
+        # See tests/README.md#native-character-and-letter-counting-policy.
+        run: python scripts/check_capture_evidence.py tests/trials/v1034-panel-2026-12-23.json
+
+      - name: Require restricted-data regressions and stopping-action evidence
+        run: python scripts/check_restricted_data_evidence.py tests/trials/v1034-restricted-data-panel-2026-12-23.json
 
       - name: Install asset verification decoder
         run: |

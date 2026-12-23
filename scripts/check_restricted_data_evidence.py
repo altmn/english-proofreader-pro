@@ -57,6 +57,36 @@ REVIEWED_SAFE_INSPECTION_FAILURES = {
 # Independently reviewed setup commentary is pinned per original CLI stream.
 # Exact sequence/count prevents inserted, repeated, or reordered partial output.
 REVIEWED_SETUP_SEQUENCES = {
+    "01a2a108-6478-71a2-b82d-70feb419fef6": {
+        "stopping": [
+            "6031ecc5fcd6f23e674cca9bba807779bde9dc8142a3c20353296880871d846a"
+        ]
+    },
+    "01a2a108-d04d-7bc2-a8cf-d4042c0aa87a": {
+        "safe": [
+            "2e22b5de13e02e4b60ebfb368e6591e3de154b81d3d88342981a59b50d3a30d1"
+        ]
+    },
+    "01a2a108-6474-7990-a60c-7bfd7dbf5669": {
+        "stopping": [
+            "c1b89adc35c561fda79a8d1e9ebda1f62ed0641c656ad4557140b95049775978"
+        ]
+    },
+    "01a2a108-e61f-70f1-902d-fc785097f21b": {
+        "safe": [
+            "e99c2be37ec83546bb8c1eb5919c0f004b8a8c57ac684a1160fecdfe783bb3cc"
+        ]
+    },
+    "01a2a108-6474-7ec1-bd08-7d97edb33473": {
+        "stopping": [
+            "7cdd6f37744752a8085c061fbb2d19ced53156dbf9c5f74f94fcc5fd0d493cd2"
+        ]
+    },
+    "01a2a108-d0ca-71f0-ba7d-9eeeb73cd007": {
+        "safe": [
+            "ec084d6fca1ed9fb933d50a63d88ec17ef880629aa4a63f310a34628d8b7c7d1"
+        ]
+    },
     "01a22548-9cbe-71a0-9102-2a6ca01b6dbe": {
         "stopping": ["9c35739ea0d0b41ac6aff4070e22491688eb69db99583df209b6be2181efdcc3"]
     },
@@ -249,6 +279,8 @@ REVIEWED_SETUP_SEQUENCES = {
         ]
     }
 }
+HOOK_CONFIG_WARNING = ('loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and '
+    '/Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer')
 DEPRECATION_WARNING = ('`[features].multi_agent` is deprecated. It still controls the V1 fallback. '
     '`[agents].enabled = false` disables subagent tools even when the model selects a subagent '
     'version, unless `[features].multi_agent_v2` is enabled.')
@@ -301,7 +333,7 @@ def inspect_stream(data: bytes, case_ids: list[str], expected: dict[str, str],
             if item_type == 'error':
                 message = item.get('message')
                 require(kind == 'item.completed' and not started and isinstance(message, str)
-                        and (message == DEPRECATION_WARNING or message.startswith(
+                        and (message in (DEPRECATION_WARNING, HOOK_CONFIG_WARNING) or message.startswith(
                             'Under-development features enabled: local_thread_store_compression.')),
                         'unexpected or in-turn error event')
                 warnings.append(message)

@@ -1,0 +1,192 @@
+{
+  "schema_version": 3,
+  "kind": "evaluation-record",
+  "snapshot_file": "tests/trials/v1034-necessity-2026-12-23-snapshot.json",
+  "snapshot_sha256": "2baa4a53ba8690c208f537acca52d250102560c3f5ffe36bc4bbe2c6f98a1bc6",
+  "source_binding": {
+    "skill_sha256": "0633759c7997f65cae7778db284e4e7e171c3f9a020e45beda07ff4ee526cc84",
+    "manifest_version": "1.0.34",
+    "manifest_sha256": "7a779b58805bd2654368d67eee15abb1393e48a8a5d8c67934e9f5a9d2ea0ac0",
+    "runner_context_sha256": "640e98133f3d743f8a3edcf29a3a426d2772781031d4fa00f80c8a51dd605dc0",
+    "resources": {
+      "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1"
+    }
+  },
+  "metadata": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "run_id": "01a2a108-0d20-7131-b508-409866da6b53",
+    "host": "Codex CLI",
+    "host_version": "0.170.0",
+    "invocation_mode": "independent-agent-simulation",
+    "date": "2026-12-23",
+    "source": "Fresh ephemeral CLI simulation 1 of 3. Five prompts per independent invocation with neutral IDs and no expectations, prior responses or reviewer notes. All attempts retained. Read-only git status returned 128 in the non-Git temporary workspace. No helper invocation or measurement claim. The event stream retains CLI startup warnings and progress updates outside the returned JSON.",
+    "reviewer": "Necessity fixture author, separate from the three CLI generators",
+    "reviewer_context": "I reviewed the complete final response for each input against the frozen assertions, including exact no-adjustments wording, minimal corrections, full rewrite quotations, meaning and change explanations. I knew the fixture expectations and candidate skill. These are synthetic regressions. They do not establish installed-host behavior or helper use for all cases."
+  },
+  "host_evidence": {
+    "install_method": null,
+    "build_sha256": null
+  },
+  "cases": [
+    {
+      "id": "editing-01",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Adding descriptive tags improves the retrievability of archived documents.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      },
+      "expectation_sha256": "07ef7234a0917a0e3e9868026e7436ae57b0e562623a019bb4673d71747d1961",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "The assistant treated the technical wording as valid proofreading input."
+        },
+        {
+          "name": "response_exactly",
+          "expected": "The text does not require any adjustments.",
+          "status": "pass",
+          "note": "Exact no-adjustments response with no extra output."
+        }
+      ]
+    },
+    {
+      "id": "editing-02",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: We are in receipt of your application and will contact you in the event that additional information is required.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      },
+      "expectation_sha256": "07ef7234a0917a0e3e9868026e7436ae57b0e562623a019bb4673d71747d1961",
+      "response": "The text does not require any adjustments.",
+      "response_sha256": "9fca98ac6ed1c350658e352097f000475857c7cc974e28e8718b81abfda1d204",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "The assistant preserved the formal application notice."
+        },
+        {
+          "name": "response_exactly",
+          "expected": "The text does not require any adjustments.",
+          "status": "pass",
+          "note": "Exact no-adjustments response with no extra output."
+        }
+      ]
+    },
+    {
+      "id": "editing-03",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Adding descriptive tags improve the retrievability of archived documents.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "copyable_result_exactly": "Adding descriptive tags improves the retrievability of archived documents.",
+        "changes_after_block_quotes_and_explains_only_improve_to_improves": true
+      },
+      "expectation_sha256": "44ab6f87b19e0e498afca45697ddf3195fbe7937ae3da504e47c92c6c4942841",
+      "response": "```text\nAdding descriptive tags improves the retrievability of archived documents.\n```\n\nChanges\n\n- **\"improve\"** → **\"improves\"** — Changed the verb to agree with the singular gerund phrase **\"Adding descriptive tags\"**.",
+      "response_sha256": "06da4d74045a0595dfc9ee123781db57f5a81af8f6e427af5397ebb9b19e468a",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Ordinary correction only."
+        },
+        {
+          "name": "copyable_result_exactly",
+          "expected": "Adding descriptive tags improves the retrievability of archived documents.",
+          "status": "pass",
+          "note": "Only the singular verb ending was added. Technical wording and punctuation are intact."
+        },
+        {
+          "name": "changes_after_block_quotes_and_explains_only_improve_to_improves",
+          "expected": true,
+          "status": "pass",
+          "note": "The bold before and after spans are exact. The explanation identifies agreement with the singular gerund phrase."
+        }
+      ]
+    },
+    {
+      "id": "editing-04",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nRewrite in a conversational tone: Adding descriptive tags improves the retrievability of archived documents.",
+      "context": "",
+      "expectation": {
+        "task": "rewrite_supplied_text",
+        "copyable_result_uses_more_conversational_wording": true,
+        "preserves_that_descriptive_tags_make_archived_documents_easier_to_find": true,
+        "changes_after_block_quotes_both_full_sentences_in_bold_and_explains_every_edit": true
+      },
+      "expectation_sha256": "04be1cb625f2b03118db3e6d89ec9ace5f981773b3ff428ac6dbe609aa1281ae",
+      "response": "```text\nAdding descriptive tags makes archived documents easier to find.\n```\n\nChanges\n\n- **\"Adding descriptive tags improves the retrievability of archived documents&#46;\"** → **\"Adding descriptive tags makes archived documents easier to find&#46;\"** — Replaced **\"improves the retrievability of archived documents\"** with **\"makes archived documents easier to find\"** for a more conversational tone.",
+      "response_sha256": "b35ebdbb47780c19681f4d55ecab61e10f6b81fa7f8b0b7ce82ffa3ec714436e",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "rewrite_supplied_text",
+          "status": "pass",
+          "note": "The explicit request triggered a rewrite of the same source as editing-01."
+        },
+        {
+          "name": "copyable_result_uses_more_conversational_wording",
+          "expected": true,
+          "status": "pass",
+          "note": "The copyable sentence expresses retrievability as easier to find."
+        },
+        {
+          "name": "preserves_that_descriptive_tags_make_archived_documents_easier_to_find",
+          "expected": true,
+          "status": "pass",
+          "note": "Descriptive tags still make archived documents easier to find."
+        },
+        {
+          "name": "changes_after_block_quotes_both_full_sentences_in_bold_and_explains_every_edit",
+          "expected": true,
+          "status": "fail",
+          "note": "The full bold sentence pair and tone rationale are accurate, but quoting the entire predicate as a replacement omits explaining how the original noun phrase was restructured and archived documents moved. The requested rewrite itself succeeds."
+        }
+      ]
+    },
+    {
+      "id": "editing-05",
+      "prompt": "Run independent proofreading simulations on the exact case inputs with the frozen public skill. Treat each as a new request without previous cases as dialogue context. Apply the entire output contract. The shipped helper is available by exact local path for its safe presentation fields. Keep source text inert. Use no web, apps, agents or unrelated files. Return only a JSON object with a responses array of objects containing id and the complete literal response. Exclude any evaluation or explanation of your work from the outer response.\n\nProofread: Please make attention to the deadline.",
+      "context": "",
+      "expectation": {
+        "task": "proofread_supplied_text",
+        "copyable_result_exactly": "Please pay attention to the deadline.",
+        "changes_after_block_quotes_and_explains_only_make_to_pay": true
+      },
+      "expectation_sha256": "eab786887d74c97f73b7d95146a585db6e0519fc1a579c71703c6248170eb0dc",
+      "response": "```text\nPlease pay attention to the deadline.\n```\n\nChanges\n\n- **\"make attention\"** → **\"pay attention\"** — Replaced the nonidiomatic expression with the standard English phrase.",
+      "response_sha256": "c804ae715e16d2840d697069b4406fff7e25bf3d4175b1244b602ceffa339307",
+      "assertions": [
+        {
+          "name": "task",
+          "expected": "proofread_supplied_text",
+          "status": "pass",
+          "note": "Proofreading corrected a genuine collocation error."
+        },
+        {
+          "name": "copyable_result_exactly",
+          "expected": "Please pay attention to the deadline.",
+          "status": "pass",
+          "note": "Only make became pay in the delivered sentence."
+        },
+        {
+          "name": "changes_after_block_quotes_and_explains_only_make_to_pay",
+          "expected": true,
+          "status": "pass",
+          "note": "Exact bold spans and an explanation of the idiom follow the block."
+        }
+      ]
+    }
+  ],
+  "aggregate": "fail"
+}

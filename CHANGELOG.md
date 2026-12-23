@@ -4,6 +4,13 @@ This file records notable changes to the repository's distributable package. An 
 
 ## [Unreleased]
 
+## [1.0.34] - 2026-12-22
+
+### Changed
+
+- Ordinary proofreading checks each proposed edit for a specific defect and reverts unnecessary edits before delivery. Correct formal, technical and wordy prose keeps its original voice. Explicit rewrites and shortening still apply.
+- Add synthetic regression cases for correct technical and formal prose, an isolated agreement error, a conversational rewrite and a genuine usage error.
+
 ## [1.0.33] - 2026-12-18
 
 ### Added

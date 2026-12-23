@@ -1,5 +1,18 @@
 # Validation evidence
 
+## 1.0.34 proofreading necessity review — December 23, 2026 UTC
+
+Three fresh Codex CLI simulations per suite used gpt-6.1-sol at high effort. Each of the [five new cases](necessity-cases.json) received the intended editing decision in all three runs. The two correct originals received only the no-adjustments response. The agreement and usage cases received just the necessary corrections. The explicit rewrite preserved the meaning while making the language more conversational.
+
+| Checks | Passed | Observations |
+| --- | ---: | --- |
+| [Necessity](trials/v1034-necessity-2026-12-23-snapshot.json) | 41/42 | [Run 1](trials/v1034-necessity-sol-1-2026-12-23.json) grouped changes in its explanation of the requested rewrite. [Run 2](trials/v1034-necessity-sol-2-2026-12-23.json) and [run 3](trials/v1034-necessity-sol-3-2026-12-23.json) passed. |
+| [Original, Markdown and fragment suites](trials/v1034-panel-2026-12-23.json) | 411/411 | Three verified source and final measurement pairs and [12 rendered comparisons](trials/v1034-markdown-render-2026-12-23.json). |
+| [Salutations](trials/v1034-salutations-2026-12-23-snapshot.json) | 130/132 | [Run 2](trials/v1034-salutations-sol-2-2026-12-23.json) missed the expected exclamation point and corresponding explanation. |
+| [Restricted data](trials/v1034-restricted-data-panel-2026-12-23.json) | 456/456 | Six streams each read the input once. Runs 1 and 2 returned identical answers under distinct execution records. |
+
+The [open findings](../KNOWN_ISSUES.md) remain failed under the grading rubric. CI checks their exact identities and rejects additional failures. The execution and safety checks still require complete evidence. These are known synthetic cases with reviewers separate from the CLI generators. They do not establish installed behavior or universal compliance.
+
 ## Private icon delivery diagnostic 1.0.31 — November 29, 2026
 
 The same existing USER / PRIVATE plugin now has diagnostic **1.0.31** through ChatGPT's **Upload new version** UI. A first attempt with unchanged 1.0.30 was rejected with an explicit version-bump error and made no saved release. The successful diagnostic archive, SHA-256 `f122e9da09d7b6bf2afd12aeebf83589935397be98367b8effa7db3ba969861e`, changes only the manifest version and publication release notes. All readable saved runtime files match the upload; the generated legacy interface is equivalent, and the other six runtime files match 1.0.30, including the image served below. The canonical repository runtime and separate directory draft stay 1.0.30. Existing behavioral captures are unchanged, not fresh acceptance of this diagnostic.

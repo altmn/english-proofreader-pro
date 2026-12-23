@@ -30,6 +30,8 @@ If the skill is missing, start with [setup help](#get-started).
 
 ### Proofreading prompt examples
 
+Use `Proofread:` to correct errors while keeping the original style, including formal and technical language. To change the style, ask directly. For example, use `Rewrite in a conversational tone:` before the text.
+
 **In ChatGPT web or desktop app:** select the entry through `@`, type `Proofread:`, then paste the text to proofread. For example:
 
 ```text

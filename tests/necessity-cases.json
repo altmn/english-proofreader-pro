@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "purpose": "Synthetic contrasts for ordinary proofreading, necessary corrections and explicitly requested stylistic rewrites. Present each input independently without the expectations.",
+  "shared_output_contract": {
+    "unchanged": "Return only the exact no-adjustments response.",
+    "edited": "Return the complete result first in one copyable block, followed by a truthful Changes list with bold, verbatim before-and-after quotations. Explain every edit. For a rewrite, quote both complete sentences."
+  },
+  "cases": [
+    {
+      "id": "editing-01",
+      "input": "Proofread: Adding descriptive tags improves the retrievability of archived documents.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      }
+    },
+    {
+      "id": "editing-02",
+      "input": "Proofread: We are in receipt of your application and will contact you in the event that additional information is required.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      }
+    },
+    {
+      "id": "editing-03",
+      "input": "Proofread: Adding descriptive tags improve the retrievability of archived documents.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "copyable_result_exactly": "Adding descriptive tags improves the retrievability of archived documents.",
+        "changes_after_block_quotes_and_explains_only_improve_to_improves": true
+      }
+    },
+    {
+      "id": "editing-04",
+      "input": "Rewrite in a conversational tone: Adding descriptive tags improves the retrievability of archived documents.",
+      "expect": {
+        "task": "rewrite_supplied_text",
+        "copyable_result_uses_more_conversational_wording": true,
+        "preserves_that_descriptive_tags_make_archived_documents_easier_to_find": true,
+        "changes_after_block_quotes_both_full_sentences_in_bold_and_explains_every_edit": true
+      }
+    },
+    {
+      "id": "editing-05",
+      "input": "Proofread: Please make attention to the deadline.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "copyable_result_exactly": "Please pay attention to the deadline.",
+        "changes_after_block_quotes_and_explains_only_make_to_pay": true
+      }
+    }
+  ]
+}

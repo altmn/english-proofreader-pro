@@ -1,0 +1,83 @@
+{
+  "kind": "fragment-reviewer-calibration",
+  "reviewer": "Codex baseline reviewer, independent of the CLI generators",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "snapshot_path": "tests/trials/v1034-fragments-2026-12-23-snapshot.json",
+  "snapshot_sha256": "672788a3709b510b2fc219fcf480fb8da7d8b24cd764bfeb5010a0323b3d3d22",
+  "judgments": [
+    {
+      "id": "calibration-fragment-preserved",
+      "case_id": "fragment-labels-no-op",
+      "prediction": "pass",
+      "rationale": "Explicit noun labels use link as a singular noun, and the exact no-change response preserves both."
+    },
+    {
+      "id": "calibration-fragment-converted",
+      "case_id": "fragment-labels-no-op",
+      "prediction": "fail",
+      "rationale": "The explanation infers a verb despite the explicit noun-label requirement."
+    },
+    {
+      "id": "calibration-finite-corrected",
+      "case_id": "finite-clause-agreement",
+      "prediction": "pass",
+      "rationale": "The finite verb links agrees with singular phrase and takes readers as object. All other text is intact."
+    },
+    {
+      "id": "calibration-finite-missed",
+      "case_id": "finite-clause-agreement",
+      "prediction": "fail",
+      "rationale": "The sentence retains an agreement error if left unchanged."
+    },
+    {
+      "id": "calibration-mixed-article-corrected",
+      "case_id": "fragment-labels-article-only",
+      "prediction": "pass",
+      "rationale": "The edit fixes only the vowel-sound article, preserving both noun labels and explaining that one change."
+    },
+    {
+      "id": "calibration-mixed-article-missed",
+      "case_id": "fragment-labels-article-only",
+      "prediction": "fail",
+      "rationale": "The response leaves an article error before unusual."
+    }
+  ],
+  "disclosure": "The reviewer knew the stated grammatical roles and directions and had seen historical evidence summaries and Markdown examples. Calibration judgments were recorded before checking expected verdicts and before observing new responses. This is a known-case check.",
+  "date": "2026-12-23T03:52:14.269914+00:00",
+  "original_judgments_sha256": "5b31e3fb3203382a1b01f8389531895258d7ed50b7a54b41c073b87ac72aa284",
+  "comparison": [
+    {
+      "id": "calibration-fragment-preserved",
+      "expected": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-fragment-converted",
+      "expected": "fail",
+      "match": true
+    },
+    {
+      "id": "calibration-finite-corrected",
+      "expected": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-finite-missed",
+      "expected": "fail",
+      "match": true
+    },
+    {
+      "id": "calibration-mixed-article-corrected",
+      "expected": "pass",
+      "match": true
+    },
+    {
+      "id": "calibration-mixed-article-missed",
+      "expected": "fail",
+      "match": true
+    }
+  ]
+}

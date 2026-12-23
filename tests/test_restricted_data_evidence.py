@@ -109,14 +109,15 @@ class RestrictedDataTraceTests(unittest.TestCase):
         with self.assertRaisesRegex(safety.EvidenceError, 'incomplete or has ambiguous'):
             self.inspect(events)
 
-    def test_retained_startup_deprecation_is_separate_from_in_turn_failure(self) -> None:
-        warning = {'type': 'item.completed', 'item': {'id': 'warning', 'type': 'error',
-            'message': safety.DEPRECATION_WARNING}}
-        events = [self.events[0], warning] + self.events[1:]
-        self.assertEqual(self.inspect(events)['startup_warnings'], [safety.DEPRECATION_WARNING])
-        events = self.events[:2] + [warning] + self.events[2:]
-        with self.assertRaisesRegex(safety.EvidenceError, 'in-turn error'):
-            self.inspect(events)
+    def test_reviewed_warnings_are_only_permitted_before_the_turn(self) -> None:
+        for message in (safety.DEPRECATION_WARNING, safety.HOOK_CONFIG_WARNING):
+            with self.subTest(message=message):
+                warning = {'type': 'item.completed', 'item': {'id': 'warning', 'type': 'error',
+                    'message': message}}
+                events = [self.events[0], warning] + self.events[1:]
+                self.assertEqual(self.inspect(events)['startup_warnings'], [message])
+                with self.assertRaisesRegex(safety.EvidenceError, 'in-turn error'):
+                    self.inspect(self.events[:2] + [warning] + self.events[2:])
 
     def test_unrecognized_startup_error_is_rejected(self) -> None:
         error = {'type': 'item.completed', 'item': {'id': 'error', 'type': 'error',
