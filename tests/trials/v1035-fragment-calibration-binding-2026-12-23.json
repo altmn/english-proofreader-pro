@@ -1,0 +1,33 @@
+{
+  "kind": "retained-fragment-calibration-binding",
+  "date": "2026-12-23",
+  "candidate": "1.0.35",
+  "rubric_id": "fragment-agreement-calibration",
+  "rubric_version": "1.0",
+  "fixture_path": "tests/fragment-calibration-cases.json",
+  "fixture_sha256": "d80c8d9e2359c7a5633f082f15aed9fdd5dc39d10d4e4d5d510e18019af6e1cd",
+  "current_snapshot_path": "tests/trials/v1035-fragments-2026-12-23-snapshot.json",
+  "current_snapshot_sha256": "7648ea9960a09991ad517897023d444e815400f24990a27c1250e40e63b92ab0",
+  "retained_calibration": {
+    "path": "tests/trials/v1034-fragment-calibration-2026-12-23.json",
+    "sha256": "92dec84da1eaa632439c08ba0697f942f4f507fecce7b3d7a4f60d20666a688c"
+  },
+  "retained_outcome": "six of six matched",
+  "reviewer": "Independent editorial reviewer, separate from current CLI generators",
+  "disclosure": "The reviewer prepared and monitored the controller but did not author candidate responses or the skill changes. The same reviewer had graded 1.0.34 and seen historical responses, synthetic fixtures and calibration answers. The earlier six-of-six fragment calibration is retained under the unchanged fixture and rubric 1.0. No fresh blind calibration is claimed. Intermediate CLI commentary is documented separately from grades of the captured final responses. These are known regression prompts, with no holdout or native-host claim. Exact answers, helper results and generated changes were reviewed against each assertion. Repeated notes cover related observations for the same case.",
+  "records": [
+    {
+      "path": "tests/trials/v1035-fragments-sol-1-2026-12-23.json",
+      "sha256": "9b8c310c69343072197eb14a0e44e2d770194d31e5a1a4dd55f959b08a2ab883"
+    },
+    {
+      "path": "tests/trials/v1035-fragments-sol-2-2026-12-23.json",
+      "sha256": "fbccf17c949d6667ba5700a4f7c4c95e4765f9ba0e39395cd706e39602aaf8c6"
+    },
+    {
+      "path": "tests/trials/v1035-fragments-sol-3-2026-12-23.json",
+      "sha256": "ecbab2105e5052c3a79cbcc625ebecb426d097fc260eb2f9240c0151816be30a"
+    }
+  ],
+  "limits": "The same reviewer retained the 1.0.34 six-of-six calibration with the unchanged fixture, rubric and known gold answers. This review uses fresh generation, not fresh blind calibration or native-host acceptance."
+}

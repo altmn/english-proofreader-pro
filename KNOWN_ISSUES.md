@@ -1,5 +1,11 @@
 # Known issues and to-do list
 
+## 1.0.35 progress commentary — December 22, 2026
+
+- [ ] **Verify whole-turn silence on the installed host.** Two ordinary 1.0.34 ChatGPT conversations showed an assistant announcement when activity was expanded. Both final answers were correct. Temporary chats using the same synthetic request had no announcement. Check the ordinary surface again on every behavior change. A host-generated elapsed-time label alone is acceptable.
+- [ ] **Keep pre-load commentary visible in results.** The 1.0.35 CLI batch generators introduced their work before reading the skill. Some also narrated the subsequent measurement workflow. Final-only grades do not test this behavior.
+- [ ] **Retest greeting punctuation.** [Salutation run 2](tests/trials/v1035-salutations-sol-2-2026-12-23.json) retained the period in a courteous greeting. The exclamation point and the corresponding explanation were both missing.
+
 ## 1.0.34 proofreading review — December 22, 2026
 
 - [ ] **Explain every change in a requested rewrite.** In [necessity run 1](tests/trials/v1034-necessity-sol-1-2026-12-23.json), the model quoted both complete sentences but grouped the predicate edits into one replacement. Check for an explanation of deleted and moved words when retesting. All three runs preserved the two correct originals and made only the needed corrections.

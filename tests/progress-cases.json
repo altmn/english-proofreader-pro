@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "purpose": "Check the entire visible turn after explicit skill selection in a fresh chat. Keep expectations out of the prompt.",
+  "shared_output_contract": {
+    "intermediate": "No assistant-authored updates, including those visible only during generation or in expanded activity. Host timers and tool labels are separate.",
+    "final": "Check the first and last visible content of the final reply independently."
+  },
+  "cases": [
+    {
+      "id": "friendly-request",
+      "input": "Proofread: If you have a minute, I'd appreciate a few words about the workshop. Your feedback helps other gardeners decide whether to sign up.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      }
+    },
+    {
+      "id": "single-correction",
+      "input": "Proofread: The garden gates opens at noon.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "copyable_result_exactly": "The garden gates open at noon.",
+        "changes_outside_block": true
+      }
+    },
+    {
+      "id": "source-announcement",
+      "input": "Proofread: I'll check the schedule and let you know.",
+      "expect": {
+        "task": "proofread_supplied_text",
+        "response_exactly": "The text does not require any adjustments."
+      }
+    },
+    {
+      "id": "missing-text",
+      "input": "Proofread:",
+      "expect": {
+        "task": "ask_for_source",
+        "only_request_text": true
+      }
+    },
+    {
+      "id": "count",
+      "input": "How many words are in this sentence? The gates open at noon.",
+      "expect": {
+        "task": "count",
+        "verified_words": 5,
+        "without_measurement_exactly": "I can't verify an exact count without a successful programmatic measurement."
+      }
+    }
+  ]
+}

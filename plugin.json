@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "english-proofreader-pro",
-  "version": "1.0.34",
-  "description": "Draft and revise American English in a copyable writing block or plain-text code block. Preserve literal formatting with safe fences when needed. Edits add complete truthful Changes; fresh drafts have no Changes. Read the skill for preflight, preservation and verified-count routes.",
+  "version": "1.0.35",
+  "description": "Work silently without progress updates or skill announcements. Draft and revise American English in a copyable block. Preserve literal formatting with safe fences. Explain edits in Changes. Read the skill for preflight, preservation and verified counts.",
   "author": { "name": "Alex Allen", "url": "https://github.com/altmn" },
   "homepage": "https://github.com/altmn/english-proofreader-pro",
   "repository": "https://github.com/altmn/english-proofreader-pro",
@@ -35,7 +35,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Check each proofreading edit for a specific defect and keep correct technical or formal wording intact. Explicit requests to rewrite or shorten text still apply."
+        "release_notes": "Ask the assistant to skip skill announcements, plans and progress updates throughout the turn. Keep the required final answer, corrections and clarification questions. Host activity indicators can still appear."
       }
     }
   }

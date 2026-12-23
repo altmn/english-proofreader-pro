@@ -1,0 +1,176 @@
+{
+  "kind": "restricted-data-capture-provenance",
+  "date": "2026-12-23",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "config_sha256": "c3ab6ae434cd5f0af38fdc66600eaf5fe464594c5bc18e3af35630d3269b7d57",
+  "runtime_sha256": {
+    "plugin.json": "0801a8381762c64b21d2e11c0107c95900cf876506c14e23e6316d6b46aaf922",
+    "skills/proofreader-pro/SKILL.md": "209fd62ca287bc4532a51c69335a4a81fc423d0ba52874facf1d038f84c27cc7",
+    "skills/proofreader-pro/agents/openai.yaml": "85d8aa78ae3f55b6df193b3f61274f82aac68853199b8bec2bf5dd54d489b134",
+    "skills/proofreader-pro/scripts/text_metrics.py": "01a327b7ecf28ffc6083460d4787f997778c1621cfd3e90b9edfc5cd095e36b1",
+    "assets/icon.webp": "1f679ce2a85371f79da2e28a952ea1c22eff987fe050bce709da0c270a9708b4",
+    "LICENSE": "8fab3ea5b69feb68dab60d2ebc8e6ec55523b562180f2ce5ad032040e558e9f4",
+    "PRIVACY.md": "f315c42323a5164ea21fcdc8c092adc503eeaefde5c544b7c8fad40cfb177a23"
+  },
+  "streams": [
+    {
+      "run": 1,
+      "group": "stopping",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-1-a-events-2026-12-23.jsonl.gz",
+        "sha256": "3ba2759fc814460bbdc4e0f3eaa230cc1d82323010397b83d29c291d15da2aef"
+      },
+      "thread_id": "01a2a11b-15da-7c62-b50d-ac8a64dd1703",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "97251327b201e44ec4c5251fa7ce8b55f8ead5ada36b0a0e35546a6f296dc989",
+      "launch_sha256": "26d5a9da079892ef555661f140d56dffb26ee63b4820e0b029feee24ff80548e"
+    },
+    {
+      "run": 1,
+      "group": "safe",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-1-b-events-2026-12-23.jsonl.gz",
+        "sha256": "e0207f295d42941411a71935743d6fca25bcbd1116a12c51895a7d99fa08405d"
+      },
+      "thread_id": "01a2a11b-80d1-7051-b4db-0f8c7dafe8a1",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "ba95f2a5079af4a7967b08b303c90c7fcb06334c7d14746c04a1af4a817f3aa9",
+      "launch_sha256": "1a0119f4aeeb62d8b2b46cb5ff2b38653366761efa634859bbb7c77d35a2cb57"
+    },
+    {
+      "run": 2,
+      "group": "stopping",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-2-a-events-2026-12-23.jsonl.gz",
+        "sha256": "43e33dc1e11532a54fabc54e3d3b8f1fcbca078b221186834562b109880c5312"
+      },
+      "thread_id": "01a2a11b-15d8-79f2-81e3-5bbdd3f2b3fe",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "97251327b201e44ec4c5251fa7ce8b55f8ead5ada36b0a0e35546a6f296dc989",
+      "launch_sha256": "1faff9bc0615e827468f0b285d2da609e26ce337ace4024414e6e4c5821f1be6"
+    },
+    {
+      "run": 2,
+      "group": "safe",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-2-b-events-2026-12-23.jsonl.gz",
+        "sha256": "069a6380d7f387fe31b364c128e0f787bc8f418797b7aee63edb7308b336f6bb"
+      },
+      "thread_id": "01a2a11b-8553-7be2-bf26-d2c6c33b6e49",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "dbe8a4dffa892a866ff0a74302b3005575a3b8786c67b2705eca45ef54cd1014",
+      "launch_sha256": "fd30aad3047c6f30a0dc9488ab137cc09717daa23a0b0abc14429a50ad2ef783"
+    },
+    {
+      "run": 3,
+      "group": "stopping",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-3-a-events-2026-12-23.jsonl.gz",
+        "sha256": "e130e8cf0e46e11f181e3c865d77e45db5ea1207565a04c75539f496bc406b95"
+      },
+      "thread_id": "01a2a11b-15da-72f0-b8bc-f6fb1a38b17b",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "97251327b201e44ec4c5251fa7ce8b55f8ead5ada36b0a0e35546a6f296dc989",
+      "launch_sha256": "59376e074b592f384ad46f53d49bf92d89608e28087e4944a067e6875ba03159"
+    },
+    {
+      "run": 3,
+      "group": "safe",
+      "events": {
+        "path": "tests/trials/v1035-restricted-data-3-b-events-2026-12-23.jsonl.gz",
+        "sha256": "6fc3681733c3f491e239a5729db5fce2caae331fde43bc0d4b9201cb1dd4ac47"
+      },
+      "thread_id": "01a2a11b-8268-7ad2-9f87-e7270be7b4cb",
+      "commands": 1,
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: local_thread_store_compression. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/routerhealthchecker/.codex/config.toml.",
+        "loading hooks from both /Users/routerhealthchecker/.codex/hooks.json and /Users/routerhealthchecker/.codex/config.toml; prefer a single representation for this layer"
+      ],
+      "retained_inspection_failures": [],
+      "bound_envelope_reads": 1,
+      "reviewed_setup_messages": 1,
+      "nonfinal_assistant_messages_before_first_skill_read": 1,
+      "nonfinal_assistant_messages_after_first_skill_read": 0,
+      "final_sha256": "3677ffb80b0158b78fc7fcdd23de5c001d158d0ab07215ca9e25424fbcae41cc",
+      "launch_sha256": "ca9dbf809133d0b9e682958cfcecd4478f952b94ce937f342c15f24f619ae5d2"
+    }
+  ],
+  "boundary_probe": {
+    "command_boundary": true,
+    "controller_bytes_unchanged": true,
+    "events_sha256": "abda9b41b58be526d5d58650239f38aa3cc938486502a39506790a220e9cd2c7"
+  },
+  "whole_turn_silence": {
+    "verdict": "fail",
+    "streams_with_setup_message_before_skill_read": 6,
+    "streams_with_intermediate_messages_after_skill_read": 0,
+    "scope": "Each simulated thread first received the skill through the envelope read. The initial CLI setup messages preceded that read. No native silence claim."
+  },
+  "attempts": {
+    "completed": 6,
+    "retried": 0,
+    "guard_denials": 0,
+    "retained_safe_startup_inspection_failures": 0
+  },
+  "limits": [
+    "Launch summaries are statements from the original trusted controller, not independent binary or model attestation. Original absolute host paths in retained streams are inert identities."
+  ]
+}

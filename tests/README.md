@@ -1,10 +1,20 @@
 # Evaluation cases and acceptance checks
 
+## Whole-turn silence in 1.0.35
+
+Use [these synthetic prompts](progress-cases.json) in fresh conversations. Select the plugin on every turn. Start observing the visible conversation **before** sending. Record any transient assistant text, wait for completion, and expand the activity section if present. Compare ordinary and temporary chats separately. Record the visible model and effort, package identity and any uncertainty about the loaded version. Use only the fixture input, without asking the model to stay quiet.
+
+For each observed turn, record `case`, `input`, `selected`, `observed_from_send`, `completed`, `activity` (`expanded` or `absent`) and an ordered list of `events`. Each event has `text` and a `kind` of `host` (UI label), `assistant` (intermediate message) or `final`. Record each message once. A timer alone is acceptable. A sentence about starting work fails even if it disappears, is later collapsed, or the final answer is correct. The [1.0.34 observations](trials/v1034-progress-chatgpt-2026-12-23.json) show both outcomes.
+
+Run `python3 scripts/check_progress.py observations.json` on a JSON array of turns. The checker rejects incomplete observations and reports commentary and exact no-adjustments answers independently. A null final verdict requires separate review of the edit, question or count, including execution evidence for numeric claims. The observer identifies the origin of each message. A saved final answer alone cannot demonstrate silence.
+
+The CLI batch harness has its own instructions and may emit a progress message before it reads the skill. Count those messages separately from commentary after loading. The frozen per-case final responses measure a different property from native progress behavior.
+
 ## Proofreading necessity checks in 1.0.34
 
 [Five synthetic cases](necessity-cases.json) contrast correct technical and formal wording, a single agreement error, a requested conversational rewrite and a genuine usage error. Run each prompt independently. For ordinary proofreading, check the exact no-adjustments response or the single correction. For rewriting, grade the actual edits and the Changes explanation separately. The offline tests compare retained answers with their CLI streams. They do not run the model.
 
-The CI workflow requires current, complete, distinct runs for all five suites. The salutation and necessity suites retain three failed assertions across two responses. The workflow tests check those precise verdicts and reject additional failures. See [results](RESULTS.md) and [release policy](../docs/release-blockers.md). Original, Markdown, fragment, execution and restricted-data checks remain mandatory.
+The 1.0.34 CI workflow required current, complete, distinct runs for all five suites. The salutation and necessity suites retain three failed assertions across two responses. The workflow tests check those precise verdicts and reject additional failures. See [results](RESULTS.md) and [release policy](../docs/release-blockers.md). Original, Markdown, fragment, execution and restricted-data checks remain mandatory.
 
 ## Previous runs
 
@@ -119,8 +129,8 @@ The public panel uses `schema_version: 1`, `kind: "executed-capture-panel"`, and
 Run the portable gate on the reviewed current panel and its graded records:
 
 ```sh
-python3 scripts/check_capture_evidence.py tests/trials/v1034-panel-2026-12-23.json
-python3 scripts/check_restricted_data_evidence.py tests/trials/v1034-restricted-data-panel-2026-12-23.json
+python3 scripts/check_capture_evidence.py tests/trials/v1035-panel-2026-12-23.json
+python3 scripts/check_restricted_data_evidence.py tests/trials/v1035-restricted-data-panel-2026-12-23.json
 ```
 
 [The portable checker](../scripts/check_capture_evidence.py) reuses record validation, binds the current shipped helper to snapshot resources and plan identities, checks full fixture/case coverage, matches actual execution events, and compares accepted response strings with all three graded records. It loads only reviewed **current** local helper code for its independent integrity recount; historical embedded text and recorded interpreter paths remain inert. Missing generator execution cannot become a pass through that recount. The check trusts the protected original event collector; it does not authenticate that collector, attest an old interpreter binary on another OS, prove hidden composition timing, grade semantics, or replace native acceptance.

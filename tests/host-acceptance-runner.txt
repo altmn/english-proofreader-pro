@@ -1,5 +1,7 @@
 Native installed-plugin acceptance protocol.
 
+For progress-cases.json, observe from submission to completion, including brief or collapsed assistant messages. Expand activity before grading. Record host status controls separately. An announcement, plan, acknowledgment or progress sentence fails whole-turn silence even when the final reply passes. Missing observation coverage is unverified. Record regular and temporary ChatGPT results separately and follow the observation format in tests/README.md.
+
 Use the exact reviewed archive in the existing authorized installation, or a separately authorized test installation. Record the archive SHA-256, installed release/version, skill and manifest hashes, installation method, actual product/surface/model/effort, and any unavailable host-build or activated-byte identity. An unavailable identity remains unknown; do not invent it or infer it from a matching display name.
 
 Start fresh for each independent run. Select this plugin or its skill explicitly on every turn, including follow-ups, and retain the exact prompt and complete response. Use synthetic text only. Do not show fixture expectations, previous responses, or grading notes to the generator. Keep any test chat, account link, or account screenshot out of public repository evidence.

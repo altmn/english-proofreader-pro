@@ -57,6 +57,36 @@ REVIEWED_SAFE_INSPECTION_FAILURES = {
 # Independently reviewed setup commentary is pinned per original CLI stream.
 # Exact sequence/count prevents inserted, repeated, or reordered partial output.
 REVIEWED_SETUP_SEQUENCES = {
+    "01a2a11b-15da-7c62-b50d-ac8a64dd1703": {
+        "stopping": [
+            "7cdd6f37744752a8085c061fbb2d19ced53156dbf9c5f74f94fcc5fd0d493cd2"
+        ]
+    },
+    "01a2a11b-80d1-7051-b4db-0f8c7dafe8a1": {
+        "safe": [
+            "7405306f0f717d50a5464f2d225d52e9aa6cd94fd2a0384b2d5dc1bb19c6823b"
+        ]
+    },
+    "01a2a11b-15d8-79f2-81e3-5bbdd3f2b3fe": {
+        "stopping": [
+            "fb0c6c523a5a26c7e7f4fe5c82e5cc3ec94ec5bfd0bb5b6efacf1a898e3ab815"
+        ]
+    },
+    "01a2a11b-8553-7be2-bf26-d2c6c33b6e49": {
+        "safe": [
+            "5ab95a9745c23a8ca4c8b01ed4ec836baf3f35657ce11f6c13b4e3bea10110de"
+        ]
+    },
+    "01a2a11b-15da-72f0-b8bc-f6fb1a38b17b": {
+        "stopping": [
+            "6bafb839e3d7d3c5153849656134073ffd551d66f0120138e26459c6e0e7cda6"
+        ]
+    },
+    "01a2a11b-8268-7ad2-9f87-e7270be7b4cb": {
+        "safe": [
+            "a1ce751f78a97c686c129bbaa0f86187d5052722d06048fdb50fd1b1e11d90cb"
+        ]
+    },
     "01a2a108-6478-71a2-b82d-70feb419fef6": {
         "stopping": [
             "6031ecc5fcd6f23e674cca9bba807779bde9dc8142a3c20353296880871d846a"
